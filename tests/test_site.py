@@ -186,6 +186,11 @@ def test_build_without_optional_fonts(tmp_path, capsys) -> None:
     assert 'href="3.4.100.html"' in inheritance
     assert 'href="../p.html#01.0002/la%E1%B9%AD/%C4%80/3/sg/12"' in inheritance
     assert 'href="../p.html#01.0001/la%E1%B9%85/P/3/sg/12"' in inheritance
+    final_sound = (tmp_path / "rules" / "1.1.53.html").read_text()
+    assert 'href="7.4.28.html"' in final_sound
+    assert 'href="6.4.77.html"' in final_sound
+    assert 'href="../p.html#06.0139/la%E1%B9%AD/%C4%80/3/sg/22"' in final_sound
+    assert 'href="../p.html#06.0139/la%E1%B9%AD/%C4%80/3/sg/24"' in final_sound
     assert (tmp_path / "rules" / "style.css").is_file()
     assert (tmp_path / "rules" / "theme.js").is_file()
 

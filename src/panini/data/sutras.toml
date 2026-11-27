@@ -378,6 +378,10 @@ gloss = "Short a (not at the end of a word) and a following {full-grade|guṇa} 
 text = "akaḥ savarṇe dīrghaḥ"
 gloss = "A {simple syllabic|ak} ([[a]], [[i]], [[u]], [[ṛ]], [[ḷ]]) and a following syllabic of the same kind are together replaced by the long syllabic."
 
+["6.1.107"]
+text = "ami pūrvaḥ"
+gloss = "A {simple syllabic|ak} and the initial vowel of the case ending [[am]] merge into one vowel with the form of the first."
+
 ["6.1.108"]
 text = "samprasāraṇāc ca"
 gloss = "After a {vowel-weakening|samprasāraṇa} vowel, a following vowel and it are replaced by the first of the two."
@@ -502,7 +506,7 @@ gloss = "Before yak and a {suffix|pratyaya} beginning with y that is neither a k
 
 ["7.4.28"]
 text = "riṅ śayagliṅkṣu"
-gloss = "Before śa, yak and the benedictive liṅ, a root's final ṛ is replaced by ri (riṅ)."
+gloss = "Final short [[ṛ]] of the {base|aṅga} is replaced by [[ri]] before [[śa]], [[yak]], or the [[y]]-initial benedictive [[liṅ]]."
 
 ["8.1.16"]
 text = "padasya"

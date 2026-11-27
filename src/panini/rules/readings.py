@@ -175,8 +175,11 @@ READS: dict[str, tuple[tuple[str, str], ...]] = {
     ),
     "7.4.28": (
         (BASE, "an operation on the {base|aṅga} (heading)"),
-        ("7.4.27", "ṛtaḥ ‘of ṛ’ and akṛtsārvadhātukayoḥ carry over"),
-        (LOC, "śa…ṣu (locative): before śa, yak or liṅ"),
+        ("7.4.27", "[[ṛtaḥ]] ‘of short [[ṛ]]’ carries over"),
+        (
+            LOC,
+            "[[śayagliṅkṣu]] (locative): before [[śa]], [[yak]], or the [[y]]-initial {non-present|ārdhadhātuka} form of [[liṅ]]",
+        ),
         ("1.1.53", "riṅ is marked ṅ, so it replaces only the last sound"),
     ),
     "6.1.16": (
@@ -188,6 +191,7 @@ READS: dict[str, tuple[tuple[str, str], ...]] = {
     ),
     "6.1.108": (
         ("6.1.84", "ekaḥ pūrvaparayoḥ ‘one sound for both’ (heading)"),
+        ("6.1.107", "[[pūrvaḥ]] ‘the first vowel’ supplies the form of the substitute"),
         ("1.1.45", "samprasāraṇa = the vowel that replaced a semivowel"),
     ),
     "7.1.100": (

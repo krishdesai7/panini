@@ -60,6 +60,21 @@ def test_substitution_article_shows_the_effect_of_both_inherited_markers() -> No
     assert imperfect["step"]["after"][-1]["iast"] == "t"
 
 
+def test_samprasarana_articles_show_vocalization_and_merger_in_order() -> None:
+    rules = build_catalog()["rules"]
+    vocalization = rules.get("6.1.16")
+    assert vocalization is not None
+    (first,) = vocalization["examples"]
+    (second,) = rules["6.1.108"]["examples"]
+    assert first["request"]["key"] == second["request"]["key"]
+    assert first["step_number"] < second["step_number"]
+    assert first["step"]["before"][0]["iast"] == "prach"
+    assert first["step"]["after"][0]["iast"] == "pṛach"
+    assert second["step"]["before"][0]["iast"] == "pṛatch"
+    assert second["step"]["after"][0]["iast"] == "pṛtch"
+    assert second["result"] == "pṛcchati"
+
+
 def test_export_rejects_an_example_without_its_selected_step() -> None:
     with pytest.raises(
         ValueError, match=r"6\.1\.90\): expected one matching step, found 0"

@@ -16,6 +16,12 @@ title = "Paul Kiparsky, On the Architecture of Pāṇini’s Grammar"
 url = "https://web.stanford.edu/~kiparsky/Papers/hyderabad.pdf"
 path = "docs/papers/kiparsky-on-the-architecture-of-paninis-grammar.pdf"
 
+[sources.kiparsky_phonology]
+title = "Paul Kiparsky, Pāṇini"
+edition = "The Oxford Handbook of the History of Phonology"
+url = "https://web.stanford.edu/~kiparsky/Papers/panini_hist_of_phon_handbook.pdf"
+path = "docs/papers/kiparsky-panini-handbook-history-of-phonology.pdf"
+
 [articles."1.1.1"]
 kind = "definition"
 explanation = """
@@ -107,6 +113,7 @@ citations = [
 "1.1.3" = "Identifies the vowels that the prohibition protects."
 "1.2.4" = "Explains how an affix can count as marked [[ṅ]]."
 "3.1.77" = "Introduces [[śa]], which counts as marked [[ṅ]]."
+"6.4.77" = "Can replace a final vowel where full grade is blocked, as in [[mriyate]]."
 "7.3.84" = "Prescribes full grade of a final vowel."
 "7.3.86" = "Prescribes full grade of a light penultimate vowel."
 
@@ -118,6 +125,30 @@ note = "The penultimate [[u]] of [[tud]] stays [[u]] before [[śa]], leaving [[t
 request = { root = "06.0139", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
 occurrence = 1
 note = "The first application in [[mriyate]] protects the final [[ṛ]] of [[mṛ]] before [[śa]]. Later steps protect [[i]] after the shape of the root changes."
+
+[articles."1.1.45"]
+kind = "definition"
+explanation = """
+The genitive [[yaṇaḥ]] names the {approximants|yaṇ} that undergo
+replacement. The {close syllabics|ik} supply their vowel counterparts.
+The pairs are [[y → i]], [[v → u]], [[r → ṛ]] and [[l → ḷ]].
+Pāṇini calls a vowel obtained in this way
+{vowel weakening|samprasāraṇa}. Other rules specify where to make the change.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.45" },
+  { source = "kashika", role = "commentary", locator = "on 1.1.45" },
+]
+
+[articles."1.1.45".related]
+"1.1.49" = "Explains why the genitive identifies what is replaced."
+"6.1.16" = "Prescribes this replacement for a group of roots that includes [[prach]]."
+"6.1.108" = "Lets the resulting vowel merge with a following vowel."
+
+[[articles."1.1.45".examples]]
+request = { root = "06.0149", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+step_rule = "6.1.16"
+note = "The [[r]] of [[prach]] becomes syllabic [[ṛ]], giving [[pṛach]]. The new [[ṛ]] is the vowel referred to by 6.1.108."
 
 [articles."1.1.46"]
 kind = "operation"
@@ -195,6 +226,36 @@ note = "Full grade supplies [[a]] for final [[ṛ]] in [[smṛ]]. With [[r]] fol
 request = { root = "01.1086", tense = "laṅ", person = 3, number = "sg", voice = "active" }
 step_rule = "6.1.90"
 note = "When the past augment and [[ṛ]] combine in [[ārcchat]], the trace shows the substitute [[ār]], with [[r]] following the lengthened-grade [[ā]]."
+
+[articles."1.1.53"]
+kind = "operation"
+explanation = """
+Read [[alo 'ntyasya]] ‘in place of the final sound’ from 1.1.52.
+The marker [[ṅ]] on a {substitute|ādeśa} restricts its target to
+the last sound of the original. Even a substitute of several sounds,
+which would ordinarily replace the whole original under 1.1.55,
+replaces just that final sound.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.52–55" },
+  { source = "kashika", role = "commentary", locator = "on 1.1.53" },
+]
+
+[articles."1.1.53".related]
+"1.1.52" = "Supplies the reference to the final sound."
+"1.1.55" = "Gives the general treatment of substitutes of several sounds."
+"6.4.77" = "Prescribes [[iyaṅ]] and [[uvaṅ]] as substitutes for final vowels."
+"7.4.28" = "Prescribes [[riṅ]] as the substitute for final [[ṛ]]."
+
+[[articles."1.1.53".examples]]
+request = { root = "06.0139", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
+step_rule = "7.4.28"
+note = "The marker of [[riṅ]] limits [[ri]] to the final [[ṛ]] of [[mṛ]]. The initial [[m]] remains, giving [[mri]]."
+
+[[articles."1.1.53".examples]]
+request = { root = "06.0139", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
+step_rule = "6.4.77"
+note = "The marker of [[iyaṅ]] limits [[iy]] to the final [[i]] of [[mri]]. The initial [[mr]] remains, giving [[mriy]]."
 
 [articles."1.1.56"]
 kind = "operation"
@@ -426,7 +487,9 @@ citations = [
 "3.1.68" = "The general rule prescribes [[śap]]."
 "1.2.4" = "Makes [[śa]] count as marked [[ṅ]]."
 "1.1.5" = "Keeps the root vowel from taking full grade before [[śa]]."
+"6.1.16" = "Uses the effective [[ṅ]] marking in [[pṛcchati]]."
 "7.1.59" = "Requires [[śa]] for nasal insertion in the [[muc]] group."
+"7.4.28" = "Gives [[ri]] for final [[ṛ]] before [[śa]] in [[mriyate]]."
 
 [[articles."3.1.77".examples]]
 request = { root = "06.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
@@ -665,6 +728,31 @@ request = { root = "01.0001", tense = "laṭ", person = 3, number = "sg", voice 
 occurrence = 2
 note = "The stem suffix [[a]] comes from [[śap]] and receives the designation by virtue of its marker [[ś]]."
 
+[articles."6.1.16"]
+kind = "operation"
+explanation = """
+The genitive list identifies the roots eligible for
+{vowel weakening|samprasāraṇa}, including [[prach]]. Rule 6.1.15
+supplies the condition ‘before an affix marked [[k]]’, and [[ṅiti ca]]
+extends it to affixes marked [[ṅ]]. In class 6, [[śa]] counts as
+[[ṅ]]-marked under 1.2.4.
+"""
+scope = "The explorer applies the rule to the listed class 6 roots in its present and imperfect derivations."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.45, 6.1.15–16" },
+  { source = "kashika", role = "commentary", locator = "on 6.1.16" },
+]
+
+[articles."6.1.16".related]
+"1.1.45" = "Defines which vowels count as the result of weakening."
+"1.2.4" = "Makes the stem suffix [[śa]] count as marked [[ṅ]]."
+"6.1.15" = "Supplies the [[k]]-marked affix condition."
+"6.1.108" = "Merges the new [[ṛ]] and the following [[a]]."
+
+[[articles."6.1.16".examples]]
+request = { root = "06.0149", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "Before [[śa]], the [[r]] of [[prach]] becomes [[ṛ]]. This step gives [[pṛach]], with two adjacent vowels still inside the root."
+
 [articles."6.1.73"]
 kind = "operation"
 explanation = """
@@ -681,6 +769,7 @@ citations = [
 [articles."6.1.73".related]
 "1.1.46" = "Determines which side of the vowel receives the augment."
 "6.1.75" = "Prescribes [[tuk]] after a long vowel before [[ch]]."
+"6.1.108" = "Merges the vowels after the explorer inserts [[tuk]] in [[pṛcchati]]."
 "7.3.77" = "Supplies the [[ch]] in the derivation of [[gacchati]]."
 "8.4.40" = "Turns the inserted dental [[t]] into palatal [[c]]."
 
@@ -756,6 +845,32 @@ note = "The [[a]] from [[śap]] and the first [[a]] of the ending [[anti]] merge
 request = { root = "01.1074", tense = "laṭ", person = 3, number = "sg", voice = "active" }
 note = "Here the vowels meet at a different boundary. The last [[a]] of the stem substitute [[piba]] and the [[a]] from [[śap]] merge before [[ti]]."
 
+[articles."6.1.108"]
+kind = "operation"
+explanation = """
+When a vowel produced by {vowel weakening|samprasāraṇa} is
+immediately followed by another vowel, one substitute takes the place
+of both (6.1.84). The word [[pūrvaḥ]] carries over from 6.1.107
+and specifies that the first vowel supplies the form of the substitute
+[@kiparsky_phonology].
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "6.1.84, 6.1.107–108" },
+  { source = "kashika", role = "commentary", locator = "on 6.1.108" },
+  { source = "kiparsky_phonology", role = "analysis", locator = "§2.2, discussion of (16)", label = "Kiparsky, example (16)" },
+]
+
+[articles."6.1.108".related]
+"1.1.45" = "Defines the first vowel by how it was produced."
+"6.1.16" = "Produces the [[ṛ]] that the merger retains in [[pṛcchati]]."
+"6.1.73" = "Inserts [[tuk]] before the merger in the explorer's trace."
+"6.1.107" = "Supplies [[pūrvaḥ]], specifying the first vowel."
+"8.4.40" = "Changes [[t]] to [[c]] next to [[ch]] after the merger."
+
+[[articles."6.1.108".examples]]
+request = { root = "06.0149", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The trace has already inserted [[tuk]], so the root is [[pṛatch]]. The vowels [[ṛ]] and [[a]] merge as [[ṛ]], giving [[pṛtch]]. The suffix [[a]] stays in place."
+
 [articles."6.4.24"]
 kind = "operation"
 explanation = """
@@ -825,6 +940,33 @@ citations = [
 request = { root = "01.1086", tense = "laṅ", person = 3, number = "sg", voice = "active" }
 note = "The root begins with the vowel [[ṛ]], so the trace inserts [[āṭ]]. Once [[ṭ]] disappears, [[ā]] and [[ṛ]] combine to give [[ār]]."
 
+[articles."6.4.77"]
+kind = "operation"
+explanation = """
+The locative [[aci]] places the change before a vowel-initial affix.
+In the root clause, final [[i]] or [[ī]] takes [[iyaṅ]], and final
+[[u]] or [[ū]] takes [[uvaṅ]]. Each substitute has the marker [[ṅ]],
+so it takes the place of just the final vowel under 1.1.53. The
+substitutes appear as [[iy]] and [[uv]] in the derived form.
+
+The rule also names a base ending in [[śnu]] and the form [[bhrū]].
+"""
+scope = "The explorer applies the root clause. In [[mriyate]], 1.1.5 blocks full grade before [[śa]], allowing the final [[i]] to undergo this substitution."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.53, 6.4.77" },
+  { source = "kashika", role = "commentary", locator = "on 6.4.77" },
+]
+
+[articles."6.4.77".related]
+"1.1.5" = "Blocks full grade before [[śa]] in the example."
+"1.1.53" = "Limits the substitution to the final sound."
+"7.3.84" = "Prescribes full grade in forms such as [[bhavati]], where the explorer applies it ahead of this substitution."
+"7.4.28" = "Produces the final [[i]] to which this rule applies in [[mriyate]]."
+
+[[articles."6.4.77".examples]]
+request = { root = "06.0139", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
+note = "After 7.4.28 gives [[mri]], its final [[i]] becomes [[iy]] before the [[a]] of [[śa]]. The resulting [[mriy]] combines with [[a]] and [[te]]."
+
 [articles."7.1.3"]
 kind = "operation"
 explanation = """
@@ -889,6 +1031,28 @@ citations = [{ source = "kashika", role = "commentary", locator = "on 7.1.59", l
 [[articles."7.1.59.1".examples]]
 request = { root = "06.0031", tense = "laṭ", person = 3, number = "sg", voice = "active" }
 note = "The selected step inserts [[n]] after [[ṛ]] in [[tṛph]]. Rules 8.3.24 and 8.4.58 give the labial [[m]] of [[tṛmphati]]."
+
+[articles."7.1.100"]
+kind = "operation"
+explanation = """
+The genitive [[ṝtaḥ]] identifies the long syllabic [[ṝ]] for
+replacement. [[Dhātoḥ]] restricts the rule to a {root|dhātu}, and
+[[it]] supplies short [[i]]. Rule 1.1.51 puts an [[r]] after the
+substitute vowel, giving [[ir]].
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.51, 7.1.100" },
+  { source = "kashika", role = "commentary", locator = "on 7.1.100" },
+]
+
+[articles."7.1.100".related]
+"1.1.5" = "Blocks full grade before [[śa]], allowing this replacement in [[kirati]]."
+"1.1.51" = "Accounts for the [[r]] after the substitute vowel."
+"7.4.28" = "Prescribes [[ri]] for short final [[ṛ]] in specified affix environments."
+
+[[articles."7.1.100".examples]]
+request = { root = "06.0145", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "In [[kṝ]], final [[ṝ]] is replaced by [[i]] followed by [[r]]. The trace shows [[kir]] before the stem suffix [[a]] and the ending [[ti]]."
 
 [articles."7.3.77"]
 kind = "operation"
@@ -993,6 +1157,32 @@ citations = [
 [[articles."7.3.86".examples]]
 request = { root = "01.0016", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
 note = "The short penultimate [[u]] of [[mud]] takes its full grade [[o]] before [[śap]], giving [[modate]]. Compare [[tudati]], where 1.1.5 blocks the same grade change before [[śa]]."
+
+[articles."7.4.28"]
+kind = "operation"
+explanation = """
+Read [[ṛtaḥ]] ‘of [[ṛ]]’ from 7.4.27. The locative [[śayagliṅkṣu]]
+names three environments for the substitute [[riṅ]]. It applies
+before [[śa]], before the passive suffix [[yak]], and before the
+[[y]]-initial {non-present|ārdhadhātuka} form of [[liṅ]] used in
+the benedictive. The [[ṅ]] on [[riṅ]] limits the replacement to
+the final sound under 1.1.53.
+"""
+scope = "The explorer implements the [[śa]] environment in supported class 6 present and imperfect forms."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "7.4.22–28" },
+  { source = "kashika", role = "commentary", locator = "on 7.4.28" },
+]
+
+[articles."7.4.28".related]
+"1.1.53" = "Explains why [[ri]] replaces a single sound."
+"3.1.77" = "Supplies [[śa]] after class 6 roots."
+"6.4.77" = "Changes the resulting [[i]] to [[iy]] in [[mriyate]]."
+"7.1.100" = "Gives [[i]] followed by [[r]] for long final [[ṝ]]."
+
+[[articles."7.4.28".examples]]
+request = { root = "06.0139", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
+note = "Before [[śa]], [[ri]] replaces the [[ṛ]] of [[mṛ]], giving [[mri]]. The next sound change to the root is [[mri]] → [[mriy]] under 6.4.77."
 
 [articles."8.3.24"]
 kind = "operation"
