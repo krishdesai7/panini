@@ -190,6 +190,7 @@ ENGLISH = {
     "01.0047": "to strike, hurt, kill, suffer pain, be afflicted",
     "01.0048": "to churn, stir",
     "01.0049": "to go",
+    "01.0050": "to drive off, punish, ordain, turn out well",
     "01.0051": "to eat, chew",
     "01.0052": "to be steady, firm, strike, hurt, kill",
     "01.0053": "to be steady, firm",
