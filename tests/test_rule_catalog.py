@@ -46,6 +46,20 @@ def test_tudadi_articles_show_why_the_root_vowel_keeps_its_grade() -> None:
     assert blocking["result"] == "tudati"
 
 
+def test_substitution_article_shows_the_effect_of_both_inherited_markers() -> None:
+    article = build_catalog()["rules"].get("1.1.56")
+    assert article is not None
+    present, imperfect = article["examples"]
+    assert present["step_rule"] == "3.4.79"
+    assert present["result"] == "edhate"
+    assert present["step"]["before"][-1]["iast"] == "ta"
+    assert present["step"]["after"][-1]["iast"] == "te"
+    assert imperfect["step_rule"] == "3.4.100"
+    assert imperfect["result"] == "abhavat"
+    assert imperfect["step"]["before"][-1]["iast"] == "ti"
+    assert imperfect["step"]["after"][-1]["iast"] == "t"
+
+
 def test_export_rejects_an_example_without_its_selected_step() -> None:
     with pytest.raises(
         ValueError, match=r"6\.1\.90\): expected one matching step, found 0"

@@ -196,6 +196,63 @@ request = { root = "01.1086", tense = "laṅ", person = 3, number = "sg", voice 
 step_rule = "6.1.90"
 note = "When the past augment and [[ṛ]] combine in [[ārcchat]], the trace shows the substitute [[ār]], with [[r]] following the lengthened-grade [[ā]]."
 
+[articles."1.1.56"]
+kind = "operation"
+explanation = """
+A substitute ({substitute|ādeśa}) retains grammatical properties of the
+item it replaces ({original|sthānin}). When a rule is conditioned by a
+sound, [[analvidhau]] limits that inheritance. The sound condition is
+checked against the form currently in the derivation [@kiparsky_architecture].
+
+For the personal endings, this convention lets rules refer back to the
+tense affix replaced under 3.4.78. The [[ṭ]] of [[laṭ]] and the [[ṅ]]
+of [[laṅ]] remain available after [[l]] has been replaced. An ending's
+own markers have their own functions.
+"""
+scope = "For rules conditioned by a marker of the {tense or mood affix|lakāra}, the explorer follows the chain of substitutions back to that affix."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.56" },
+  { source = "kashika", role = "commentary", locator = "on 1.1.56" },
+  { source = "kiparsky_architecture", role = "analysis", locator = "discussion of (107) and §3.3.3", label = "Kiparsky, (107) and §3.3.3" },
+]
+
+[articles."1.1.56".related]
+"3.4.78" = "Replaces the tense or mood affix with a personal ending."
+"3.4.79" = "Reads the [[ṭ]] of the original tense or mood affix."
+"3.4.100" = "Reads the [[ṅ]] of the original affix and the final [[i]] of the current ending."
+"3.4.101" = "Also uses the original [[ṅ]] to condition the substitution of selected endings."
+
+[[articles."1.1.56".examples]]
+request = { root = "01.0002", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
+step_rule = "3.4.79"
+note = "The middle ending [[ta]] stands in place of [[laṭ]]. The inherited [[ṭ]] licenses [[ta]] → [[te]] in [[edhate]]."
+
+[[articles."1.1.56".examples]]
+request = { root = "01.0001", tense = "laṅ", person = 3, number = "sg", voice = "active" }
+step_rule = "3.4.100"
+note = "The ending [[ti]] stands in place of [[laṅ]]. The inherited [[ṅ]] supplies the condition for deleting the final [[i]] that is present in [[ti]]."
+
+[articles."1.1.64"]
+kind = "definition"
+explanation = """
+Find the last {syllabic|ac} in the form. [[Antyādi]] makes that vowel
+the start of the span called [[ṭi]]. The span includes every consonant
+after the vowel, and consists of the vowel alone when it ends the form.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.64" },
+  { source = "kashika", role = "commentary", locator = "on 1.1.64" },
+]
+
+[articles."1.1.64".related]
+"1.1.71" = "Explains the abbreviation for {all syllabics|ac}."
+"3.4.79" = "Replaces the span named [[ṭi]] with [[e]] in certain middle endings."
+
+[[articles."1.1.64".examples]]
+request = { root = "01.0002", tense = "laṭ", person = 3, number = "du", voice = "middle" }
+step_rule = "3.4.79"
+note = "In [[ātām]], the second [[ā]] and the final [[m]] form the [[ṭi]]. The selected step replaces [[ām]] with [[e]], giving [[āte]] on the way to [[edhete]]."
+
 [articles."1.2.4"]
 kind = "operation"
 explanation = """
@@ -375,6 +432,57 @@ citations = [
 request = { root = "06.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
 note = "The rule inserts [[śa]] between [[tud]] and [[ti]]. Its remaining vowel [[a]] is the stem suffix in [[tudati]]."
 
+[articles."3.2.111"]
+kind = "operation"
+explanation = """
+The heading [[bhūte]] (3.2.84) supplies the past-time condition.
+[[Anadyatane]] narrows it to a time outside the current day. The
+affix [[laṅ]] is added after the root under the headings 3.1.1,
+3.1.2 and 3.1.91.
+
+The final [[ṅ]] is identified as a marker and deleted from the
+pronounced form. The personal ending later inherits that marking
+through 1.1.56.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "3.2.84, 3.2.111" },
+  { source = "kashika", role = "commentary", locator = "on 3.2.111" },
+]
+
+[articles."3.2.111".related]
+"1.1.56" = "Allows the personal ending to inherit the [[ṅ]] marking."
+"3.2.123" = "Prescribes [[laṭ]] for present time."
+"3.4.78" = "Supplies the personal ending in place of [[l]]."
+"3.4.100" = "Uses the [[ṅ]] marking to remove final [[i]] from certain endings."
+"6.4.71" = "Supplies the past augment [[aṭ]] in the derivation of [[abhavat]]."
+
+[[articles."3.2.111".examples]]
+request = { root = "01.0001", tense = "laṅ", person = 3, number = "sg", voice = "active" }
+note = "The imperfect begins by adding [[lãṅ]] after [[bhū]]. The tilde shows the nasalized vowel of the {form as taught|upadeśa}."
+
+[articles."3.2.123"]
+kind = "operation"
+explanation = """
+[[Vartamāne]] sets the time of the action expressed by the root.
+The Kāśikā describes the present action as having begun and still
+being in progress. In this environment [[laṭ]] is added after the
+root, and 3.4.78 later supplies the personal ending.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "3.2.123" },
+  { source = "kashika", role = "commentary", locator = "on 3.2.123" },
+]
+
+[articles."3.2.123".related]
+"1.3.2" = "Identifies the nasalized vowel in the taught form as a marker."
+"3.2.111" = "Prescribes [[laṅ]] for past time outside the current day."
+"3.4.78" = "Supplies the personal ending in place of [[l]]."
+"3.4.79" = "Uses the [[ṭ]] of [[laṭ]] to determine the form of a middle ending."
+
+[[articles."3.2.123".examples]]
+request = { root = "01.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The trace adds [[lãṭ]] after [[bhū]]. The nasalized [[ã]] and final [[ṭ]] are markers. What remains is [[l]], for which 3.4.78 substitutes [[tip]]."
+
 [articles."3.4.78"]
 kind = "operation"
 explanation = """
@@ -388,9 +496,11 @@ second, first. Within a triplet, the order is singular, dual, plural
 citations = [{ source = "astadhyayi", role = "text", locator = "1.4.99–102, 3.4.77–78" }]
 
 [articles."3.4.78".related]
+"1.1.56" = "Lets the selected ending inherit the tense or mood affix's marking."
 "1.4.101" = "Names the persons in each set."
 "1.4.102" = "Names the numbers within a triplet."
-"3.4.79" = "Modifies the selected middle ending after a [[ṭ]]-marked tense or mood affix."
+"3.4.79" = "Modifies a middle ending that replaces a [[ṭ]]-marked tense or mood affix."
+"3.4.101" = "Prescribes special forms of four endings that replace a [[ṅ]]-marked affix."
 "3.4.113" = "Classifies the selected ending as a present-system affix."
 
 [[articles."3.4.78".examples]]
@@ -400,6 +510,134 @@ note = "The first ending in the active set, [[tip]], supplies the third-person s
 [[articles."3.4.78".examples]]
 request = { root = "01.0002", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
 note = "The corresponding ending in the middle set is [[ta]]. Rule 3.4.79 later gives [[te]] in [[edhate]]."
+
+[articles."3.4.79"]
+kind = "operation"
+explanation = """
+[[Ṭitaḥ]] refers to the {tense or mood affix|lakāra} that the
+{middle ending|ātmanepada} replaces. With a [[ṭ]]-marked affix such as
+[[laṭ]], the genitive [[ṭeḥ]] identifies the [[ṭi]] as the part to
+replace with [[e]]. Rule 1.1.64 defines that span, and 3.4.80 gives
+the special treatment of [[thās]].
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.64, 3.4.77–80" },
+  { source = "kashika", role = "commentary", locator = "on 3.4.79" },
+]
+
+[articles."3.4.79".related]
+"1.1.56" = "Preserves the [[ṭ]] condition after a personal ending replaces [[laṭ]]."
+"1.1.64" = "Defines the last vowel and the sounds after it as [[ṭi]]."
+"3.4.80" = "Gives a separate replacement for [[thās]]."
+
+[[articles."3.4.79".examples]]
+request = { root = "01.0002", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
+note = "The [[ṭi]] of [[ta]] consists of its final [[a]]. Replacing it with [[e]] gives [[te]] in [[edhate]]."
+
+[[articles."3.4.79".examples]]
+request = { root = "01.0002", tense = "laṭ", person = 3, number = "du", voice = "middle" }
+note = "The [[ṭi]] of [[ātām]] includes its final consonant. Replacing [[ām]] with [[e]] gives [[āte]], whose initial [[ā]] later changes under 7.2.81."
+
+[articles."3.4.80"]
+kind = "operation"
+explanation = """
+The condition [[ṭitaḥ]] carries over from 3.4.79. In that environment,
+the genitive [[thāsaḥ]] identifies the second-person singular
+{middle ending|ātmanepada} [[thās]]. This exception to 3.4.79
+replaces the whole ending with [[se]].
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "3.4.79–80" },
+  { source = "kashika", role = "commentary", locator = "on 3.4.80" },
+]
+
+[articles."3.4.80".related]
+"1.1.56" = "Preserves the [[ṭ]] marking of the affix that [[thās]] replaced."
+"3.4.78" = "Supplies [[thās]] as the second-person singular middle ending."
+"3.4.79" = "Gives the general rule for replacing the [[ṭi]] with [[e]]."
+
+[[articles."3.4.80".examples]]
+request = { root = "01.0002", tense = "laṭ", person = 2, number = "sg", voice = "middle" }
+note = "The trace shows [[thās]] → [[se]] in one step. The new ending follows the stem in [[edhase]]."
+
+[articles."3.4.99"]
+kind = "operation"
+explanation = """
+Read [[saḥ]] ‘of [[s]]’ and [[uttamasya]] ‘of the first person’
+from 3.4.98. [[Ṅitaḥ]] selects endings that replace a {tense
+or mood affix|lakāra} marked [[ṅ]]. In this environment, [[nityam]]
+makes deletion of the final [[s]] obligatory.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "3.4.97–99" },
+  { source = "kashika", role = "commentary", locator = "on 3.4.99" },
+]
+
+[articles."3.4.99".related]
+"1.1.56" = "Preserves the [[ṅ]] marking when a personal ending replaces [[laṅ]]."
+"1.3.4" = "Keeps final [[s]] in the ending during marker identification."
+"3.4.98" = "Supplies the reference to [[s]] of a first-person ending."
+"3.4.100" = "Prescribes deletion of final [[i]] in the same [[ṅ]] environment."
+
+[[articles."3.4.99".examples]]
+request = { root = "01.0001", tense = "laṅ", person = 1, number = "pl", voice = "active" }
+note = "The final [[s]] of the first-person plural [[mas]] disappears, giving [[ma]] in [[abhavāma]]. Rule 7.3.101 later lengthens the stem vowel before [[m]]."
+
+[articles."3.4.100"]
+kind = "operation"
+explanation = """
+[[Itaḥ]] identifies final [[i]] as the sound to delete. The [[ṅ]]
+condition carries over from 3.4.99. Deletion and the restriction to
+{active endings|parasmaipada} carry over from 3.4.97. Rule 3.4.101
+gives the special replacement for the first-person singular [[mip]].
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "3.4.97, 3.4.99–101" },
+  { source = "kashika", role = "commentary", locator = "on 3.4.100" },
+]
+
+[articles."3.4.100".related]
+"1.1.56" = "Preserves the [[ṅ]] marking of the tense or mood affix."
+"3.4.99" = "Supplies the [[ṅ]] condition and prescribes deletion of final [[s]]."
+"3.4.101" = "Replaces the whole first-person singular ending."
+"7.1.3" = "Later replaces the remaining [[jh]] of the plural ending with [[ant]]."
+
+[[articles."3.4.100".examples]]
+request = { root = "01.0001", tense = "laṅ", person = 3, number = "sg", voice = "active" }
+note = "After [[tip]] sheds its marker [[p]], the inherited [[ṅ]] of [[laṅ]] licenses [[ti]] → [[t]] on the way to [[abhavat]]."
+
+[[articles."3.4.100".examples]]
+request = { root = "01.0001", tense = "laṅ", person = 3, number = "pl", voice = "active" }
+note = "Deleting the [[i]] of [[jhi]] leaves [[jh]]. Rule 7.1.3 later gives [[ant]], and 8.2.23 removes its final [[t]], yielding [[abhavan]]."
+
+[articles."3.4.101"]
+kind = "operation"
+explanation = """
+The [[ṅ]] condition carries over from 3.4.99. The four endings
+[[tas]], [[thas]], [[tha]] and [[mip]] are paired in order with
+[[tām]], [[tam]], [[ta]] and [[am]] (1.3.10). Each substitute takes
+the place of the whole ending under 1.1.55. For [[mip]], this
+replacement takes precedence over the deletion of final [[i]].
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.55, 1.3.10, 3.4.99–101" },
+  { source = "kashika", role = "commentary", locator = "on 3.4.101" },
+]
+
+[articles."3.4.101".related]
+"1.1.55" = "Gives the convention for replacing a whole ending."
+"1.1.56" = "Preserves the [[ṅ]] marking of the tense or mood affix."
+"3.4.78" = "Supplies the four original endings."
+"3.4.100" = "Would delete final [[i]] from the first-person singular ending."
+"6.1.97" = "Merges the stem vowel with the [[a]] of [[am]] in [[abhavam]]."
+
+[[articles."3.4.101".examples]]
+request = { root = "01.0001", tense = "laṅ", person = 1, number = "sg", voice = "active" }
+note = "The first-person singular [[mip]] has already lost its marker [[p]] when this step replaces [[mi]] with [[am]]."
+
+[[articles."3.4.101".examples]]
+request = { root = "01.0001", tense = "laṅ", person = 3, number = "du", voice = "active" }
+note = "The first pair in the two lists gives [[tas]] → [[tām]], the ending of [[abhavatām]]."
 
 [articles."3.4.113"]
 kind = "definition"

@@ -238,6 +238,10 @@ gloss = "After the roots of the tud class the {stem suffix|vikaraṇa} śa is ad
 text = "dhātoḥ"
 gloss = "(Heading over the rest of book 3) The affixes introduced from here on are added after a root."
 
+["3.2.84"]
+text = "bhūte"
+gloss = "(Heading) The following affixes are prescribed when the root denotes an action in past time."
+
 ["3.2.111"]
 text = "anadyatane laṅ"
 gloss = "To denote past time not of today, laṅ is added to a root (as an affix, 3.1.1, placed after it, 3.1.2, after a root, 3.1.91)."
@@ -261,6 +265,14 @@ gloss = "In place of a lakāra marked with ṭ (e.g. laṭ), the ṭi of a {midd
 ["3.4.80"]
 text = "thāsaḥ se"
 gloss = "In place of a lakāra marked with ṭ, the ending thās is replaced by se."
+
+["3.4.97"]
+text = "itaś ca lopaḥ parasmaipadeṣu"
+gloss = "Optionally delete final [[i]] in an active ending that replaces the Vedic subjunctive affix [[leṭ]]."
+
+["3.4.98"]
+text = "sa uttamasya"
+gloss = "Optionally delete final [[s]] in a first-person ending that replaces the Vedic subjunctive affix [[leṭ]]."
 
 ["3.4.99"]
 text = "nityaṃ ṅitaḥ"

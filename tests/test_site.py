@@ -181,6 +181,11 @@ def test_build_without_optional_fonts(tmp_path, capsys) -> None:
     supplement = (tmp_path / "rules" / "7.1.59.1.html").read_text()
     assert '<h3><span lang="sa-Latn">tṛmphati</span></h3>' in supplement
     assert 'class="trace-link"' not in supplement
+    inheritance = (tmp_path / "rules" / "1.1.56.html").read_text()
+    assert 'href="3.4.79.html"' in inheritance
+    assert 'href="3.4.100.html"' in inheritance
+    assert 'href="../p.html#01.0002/la%E1%B9%AD/%C4%80/3/sg/12"' in inheritance
+    assert 'href="../p.html#01.0001/la%E1%B9%85/P/3/sg/12"' in inheritance
     assert (tmp_path / "rules" / "style.css").is_file()
     assert (tmp_path / "rules" / "theme.js").is_file()
 
