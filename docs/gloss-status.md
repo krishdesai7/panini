@@ -7,9 +7,9 @@ and which were reviewed (including via UChicago DSAL Apte/Macdonell) and intenti
 
 | Section | Total | Glossed | Reviewed & left unglossed | Not yet reviewed |
 | --- | ---: | ---: | ---: | ---: |
-| Bhvādi (`01.*`) | 1156 | 978 | 178 | 0 |
-| Tudādi (`06.*`) | 174 | 145 | 29 | 0 |
-| **Total** | **1330** | **1123** | **207** | **0** |
+| Bhvādi (`01.*`) | 1156 | 993 | 163 | 0 |
+| Tudādi (`06.*`) | 174 | 147 | 27 | 0 |
+| **Total** | **1330** | **1140** | **190** | **0** |
 
 - All `FEATURED` roots (23) are glossed.
 - Both Bhvādi (`01.0001`–`01.1166`) and Tudādi (`06.0001`–`06.0174`) are fully reviewed.
@@ -29,16 +29,10 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 
 | Code | Upadeśa | Traditional *artha* |
 | --- | --- | --- |
-| `01.0021` | kurdã\ | krīḍāyām eva |
-| `01.0023` | gurdã\ | krīḍāyām eva |
 | `01.0050` | ṣidhū̃ | śāstre (śāsane) māṅgalye ca |
 | `01.0066` | bidĩ | avayave |
 | `01.0067` | bhidĩ | avayave |
-| `01.0082` | śrekṛ̃\ | gatau |
-| `01.0088` | srakĩ\ | gatau |
-| `01.0105` | ṣvaṣkã\ | gatau |
 | `01.0114` | ṣvakkã\ | gatau |
-| `01.0117` | maghĩ\ | gatyākṣepe gatyārambhe kaitave ca |
 | `01.0143` | ṇakhĩ | gatau |
 | `01.0160` | śvelṛ̃ | calane |
 | `01.0164` | rigĩ | gatau |
@@ -120,9 +114,6 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `01.0498` | ṣibhũ | hiṃsāyām |
 | `01.0499` | ṣinbhũ | hiṃsāyām |
 | `01.0500` | śubhã | bhāṣaṇe bhāsane hiṃsāyāṃ ca |
-| `01.0502` | ghiṇĩ\ | grahaṇe |
-| `01.0503` | ghuṇĩ\ | grahaṇe |
-| `01.0504` | ghṛṇĩ\ | grahaṇe |
 | `01.0527` | paiṇṛ̃ | gatipreraṇaśleṣaṇeṣu |
 | `01.0528` | praiṇṛ̃ | gatipreraṇaśleṣaṇeṣu |
 | `01.0530` | baṇã | śabde |
@@ -133,7 +124,6 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `01.0612` | tilã | gatau |
 | `01.0613` | tillã | gatau |
 | `01.0620` | cellã | calane |
-| `01.0632` | kholṛ̃ | gatipratighāte |
 | `01.0633` | khorṛ̃ | gatipratighāte |
 | `01.0648` | kṣivũ | nirasane |
 | `01.0649` | kṣevũ | nirasane |
@@ -142,8 +132,6 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `01.0673` | ṇivĩ | sevane secane saṃsrane ca |
 | `01.0675` | hivĩ | prīṇane |
 | `01.0677` | dhivĩ | prīṇane |
-| `01.0679` | rivĩ | gatau |
-| `01.0680` | ravĩ | gatau |
 | `01.0681` | dhavĩ | gatau |
 | `01.0682` | kṛvĩ | gatau hiṃsākaraṇayośca |
 | `01.0697` | varṣã\ | snehane |
@@ -166,7 +154,6 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `01.0820` | piśṛ̃ | gatau |
 | `01.0821` | peśṛ̃ | gatau |
 | `01.0839` | duhĩr | ardane |
-| `01.0846` | ñikṣvidā̃\ | snehanamocanayoḥ |
 | `01.0852` | vṛhã | vṛddhau |
 | `01.0856` | tubhã\ | hiṃsāyām |
 | `01.0870` | prasã\ | vistāre |
@@ -175,7 +162,6 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `01.0883` | kladã\ | vaiklavye |
 | `01.0899` | ṣṭagẽ | saṃvaraṇe |
 | `01.0911` | knathã | hiṃsāyām |
-| `01.0913` | klathã | hiṃsāyām |
 | `01.0914` | canã | hiṃsāyām |
 | `01.0923` | jñā | māraṇatoṣaṇaniśāmaneṣu |
 | `01.0925` | chadã | ūrjane |
@@ -191,7 +177,6 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `01.0959` | ṭubhlāśṛ̃\ | dīptau |
 | `01.0975` | pulã | mahattve |
 | `01.0980` | kṣalã | sañcalane |
-| `01.0987` | dvṛ\ | sthagane |
 | `01.1007` | medṛ̃^ | medhāhiṃsanayoḥ saṅgame ca |
 | `01.1010` | midhṛ̃^ | medhāhiṃsanayoḥ |
 | `01.1011` | medhṛ̃^ | medhāhiṃsanayoḥ saṅgame ca |
@@ -220,9 +205,7 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `06.0034` | tuphã | hiṃsāyām |
 | `06.0035` | tunphã | hiṃsāyām |
 | `06.0037` | stṛnhū̃ | hiṃsāyām |
-| `06.0039` | dṛnphã | utkleśe |
 | `06.0073` | vṛhū̃ | udyamane |
-| `06.0076` | stṛhū̃ | hiṃsāyām |
 | `06.0080` | kilã | śvaityakrīḍanayoḥ |
 | `06.0081` | tilã | snehane |
 | `06.0083` | calã | vilasane vikasane ca |
