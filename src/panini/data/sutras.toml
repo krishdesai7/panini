@@ -24,7 +24,7 @@ gloss = "{Vowel weakening|samprasāraṇa} is the replacement of a semivowel (y 
 
 ["1.1.46"]
 text = "ādyantau ṭakitau"
-gloss = "An augment marked with ṭ is placed at the beginning of what it is added to; one marked with k, at the end."
+gloss = "An {augment|āgama} marked [[ṭ]] goes at the beginning of what receives it. One marked [[k]] goes at the end."
 
 ["1.1.47"]
 text = "mid aco 'ntyāt paraḥ"
@@ -218,13 +218,17 @@ gloss = "(Heading over books 3–5) What is introduced from here on is an {affix
 text = "paraś ca"
 gloss = "(Heading) And it is placed after what it is added to."
 
+["3.1.22"]
+text = "dhātor ekāco halādeḥ kriyāsamabhihāre yaṅ"
+gloss = "The intensive suffix [[yaṅ]] is added after a consonant-initial {root|dhātu} with one vowel to express repeated or intense action. [[Dhātoḥ]] ‘after a root’ carries forward as a heading."
+
 ["3.1.67"]
 text = "sārvadhātuke yak"
 gloss = "Before a {present-system affix|sārvadhātuka} in the passive or impersonal, the {stem suffix|vikaraṇa} yak is added."
 
 ["3.1.68"]
 text = "kartari śap"
-gloss = "When a {present-system affix|sārvadhātuka} denoting the agent follows, the {stem suffix|vikaraṇa} śap is added to the root (as an affix, 3.1.1, placed after it, 3.1.2, after a root, 3.1.91)."
+gloss = "When a {present-system affix|sārvadhātuka} denoting the agent follows, the {stem suffix|vikaraṇa} [[śap]] is added after the root (3.1.1, 3.1.2, 3.1.22)."
 
 ["3.1.77"]
 text = "tudādibhyaḥ śaḥ"
@@ -474,7 +478,7 @@ gloss = "Before a {present-system|sārvadhātuka} or {non-present|ārdhadhātuka
 
 ["7.3.86"]
 text = "pugantalaghūpadhasya ca"
-gloss = "Before a {present-system|sārvadhātuka} or {non-present|ārdhadhātuka} affix, a light penultimate {close syllabic|ik} of the {base|aṅga} also takes {full grade|guṇa}."
+gloss = "Before a {present-system|sārvadhātuka} or {non-present|ārdhadhātuka} affix, {full grade|guṇa} also applies to a {base|aṅga} ending in [[puk]] or containing a light penultimate {close syllabic|ik}."
 
 ["7.3.101"]
 text = "ato dīrgho yañi"

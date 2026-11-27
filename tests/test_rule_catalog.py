@@ -19,7 +19,7 @@ def test_catalog_keeps_a_definition_distinct_from_its_worked_example() -> None:
     assert example["result"] == "ārcchat"
     assert "6.1.90" in catalog["rules"]
     assert "1.1.3" in definition["related"]
-    assert "1.1.3" not in catalog["rules"]
+    assert "1.1.3" in catalog["rules"]
 
 
 def test_operation_article_includes_its_scope_and_engine_evidence() -> None:
@@ -32,6 +32,18 @@ def test_operation_article_includes_its_scope_and_engine_evidence() -> None:
     assert example["step"]["before"][0]["iast"] == "bhū"
     assert example["step"]["after"][0]["iast"] == "bho"
     assert example["result"] == "bhavati"
+
+
+def test_tudadi_articles_show_why_the_root_vowel_keeps_its_grade() -> None:
+    rules = build_catalog()["rules"]
+    assert "3.1.68" in rules["3.1.77"]["engine"]["blocks"]
+    assert "7.3.86" in rules["1.1.5"]["engine"]["blocks"]
+    (marker,) = rules["1.2.4"]["examples"]
+    blocking = rules["1.1.5"]["examples"][0]
+    assert marker["request"]["key"] == blocking["request"]["key"]
+    assert marker["step_number"] < blocking["step_number"]
+    assert blocking["step"]["before"] == blocking["step"]["after"]
+    assert blocking["result"] == "tudati"
 
 
 def test_export_rejects_an_example_without_its_selected_step() -> None:
@@ -54,6 +66,6 @@ def test_rules_cli_exports_a_single_article() -> None:
     assert catalog["schema_version"] == 1
     assert list(catalog["rules"]) == ["1.1.1"]
 
-    result = runner.invoke(app, ["rules", "1.1.3"])
+    result = runner.invoke(app, ["rules", "1.1.71"])
     assert result.exit_code == 2
-    assert "no rule article for 1.1.3" in result.stderr
+    assert "no rule article for 1.1.71" in result.stderr

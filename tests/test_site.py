@@ -93,6 +93,8 @@ def test_api_root_and_404() -> None:
         assert 'href="1.1.1.html"' in index
         article = urlopen(base + "/rules/1.1.1.html").read().decode()
         assert 'href="../#01.1086/la%E1%B9%85/P/3/sg/23"' in article
+        supplement = urlopen(base + "/rules/7.1.59.1.html").read().decode()
+        assert 'href="../#06.0031/la%E1%B9%AD/P/3/sg/22"' in supplement
         assert (
             urlopen(base + "/rules/style.css").headers.get_content_type() == "text/css"
         )
@@ -101,7 +103,7 @@ def test_api_root_and_404() -> None:
             == "text/javascript"
         )
         with pytest.raises(HTTPError) as e:
-            urlopen(base + "/rules/1.1.3.html")
+            urlopen(base + "/rules/1.1.71.html")
         assert e.value.code == 404
     finally:
         srv.shutdown()
@@ -150,10 +152,10 @@ def test_build_without_optional_fonts(tmp_path, capsys) -> None:
     assert 'data-tip-kind="iast" data-tip="aic">long diphthongs</span>' in index
     assert '<script defer src="tooltip.js"></script>' in index
     definition = (tmp_path / "rules" / "1.1.1.html").read_text()
-    assert 'data-tip="1.1.51 uraṇ raparaḥ' in definition
-    assert 'href="1.1.51.html"' not in definition
+    assert 'data-tip="1.1.71 ādir antyena sahetā' in definition
+    assert 'href="1.1.71.html"' not in definition
     assert (
-        'iko guṇavṛddhī</span></span><p class="rule-reference-note">Which vowel'
+        'iko guṇavṛddhī</span></a><p class="rule-reference-note">Which vowel'
         in definition
     )
     assert 'data-tip="vṛddhi">lengthened-grade</span> vowel' in definition
@@ -162,7 +164,7 @@ def test_build_without_optional_fonts(tmp_path, capsys) -> None:
     assert '<span lang="sa-Latn">bhū + a + ti</span>' in article
     assert '<span lang="sa-Latn">bho + a + ti</span>' in article
     assert 'href="1.1.2.html"' in article
-    assert 'href="1.1.3.html"' not in article
+    assert 'href="1.1.3.html"' in article
     assert '<h3><span lang="sa-Latn">bhavati</span></h3>' in article
     assert 'data-tip-kind="iast" data-tip="ik">close syllabic</span>' in article
     assert 'possible in <span lang="sa-Latn">bhavati</span>.' in article
@@ -173,6 +175,12 @@ def test_build_without_optional_fonts(tmp_path, capsys) -> None:
         '<li id="source-3"><a href="https://web.stanford.edu/~kiparsky/Papers/hyderabad.pdf">'
         in article
     )
+    nasal = (tmp_path / "rules" / "7.1.59.html").read_text()
+    assert 'href="7.1.59.1.html"' in nasal
+    assert 'href="../p.html#06.0166/la%E1%B9%AD/P/3/sg/21"' in nasal
+    supplement = (tmp_path / "rules" / "7.1.59.1.html").read_text()
+    assert '<h3><span lang="sa-Latn">tṛmphati</span></h3>' in supplement
+    assert 'class="trace-link"' not in supplement
     assert (tmp_path / "rules" / "style.css").is_file()
     assert (tmp_path / "rules" / "theme.js").is_file()
 

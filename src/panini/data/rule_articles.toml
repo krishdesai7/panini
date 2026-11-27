@@ -64,6 +64,415 @@ request = { root = "01.0001", tense = "laṭ", person = 3, number = "sg", voice 
 step_rule = "7.3.84"
 note = "In [[bhavati]], 7.3.84 first replaces the [[ū]] of [[bhū]] with its {full-grade|guṇa} vowel [[o]]. The [[o]] becomes [[av]] in the next step, by 6.1.78."
 
+[articles."1.1.3"]
+kind = "operation"
+explanation = """
+The genitive [[ikaḥ]] identifies the vowel to be replaced (1.1.49). When a
+rule prescribes {full grade|guṇa} or {lengthened grade|vṛddhi} without naming
+its target, look for a {close syllabic|ik} in the position specified by that
+rule. Other rules determine the position and the choice of substitute.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.3" },
+  { source = "kashika", role = "commentary", locator = "on 1.1.3" },
+]
+
+[articles."1.1.3".related]
+"1.1.1" = "Defines the vowels of the lengthened grade."
+"1.1.2" = "Defines the vowels of the full grade."
+"1.1.5" = "Blocks the grade change in a particular affix environment."
+"7.3.84" = "Uses the rule to identify the target of full grade at the end of a base."
+"7.3.86" = "Also allows full grade in the penultimate position."
+
+[[articles."1.1.3".examples]]
+request = { root = "01.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+step_rule = "7.3.84"
+note = "The final [[ū]] of [[bhū]] belongs to {close syllabics|ik} and takes its {full-grade|guṇa} counterpart [[o]]."
+
+[articles."1.1.5"]
+kind = "operation"
+explanation = """
+Read [[ikaḥ]] and [[guṇavṛddhī]] from 1.1.3. When an affix marked [[k]]
+or [[ṅ]] would itself trigger a grade change of a {close syllabic|ik},
+this rule blocks that change. An affix treated as [[ṅ]]-marked under 1.2.4
+can trigger the same prohibition.
+"""
+scope = "The explorer uses this prohibition to block final and penultimate full grade under 7.3.84 and 7.3.86."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.3–5" },
+  { source = "kashika", role = "commentary", locator = "on 1.1.5" },
+]
+
+[articles."1.1.5".related]
+"1.1.3" = "Identifies the vowels that the prohibition protects."
+"1.2.4" = "Explains how an affix can count as marked [[ṅ]]."
+"3.1.77" = "Introduces [[śa]], which counts as marked [[ṅ]]."
+"7.3.84" = "Prescribes full grade of a final vowel."
+"7.3.86" = "Prescribes full grade of a light penultimate vowel."
+
+[[articles."1.1.5".examples]]
+request = { root = "06.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The penultimate [[u]] of [[tud]] stays [[u]] before [[śa]], leaving [[tud]] as the root in [[tudati]]."
+
+[[articles."1.1.5".examples]]
+request = { root = "06.0139", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
+occurrence = 1
+note = "The first application in [[mriyate]] protects the final [[ṛ]] of [[mṛ]] before [[śa]]. Later steps protect [[i]] after the shape of the root changes."
+
+[articles."1.1.46"]
+kind = "operation"
+explanation = """
+The two positions and the two markers are paired in order (1.3.10).
+An {augment|āgama} marked [[ṭ]] goes at the beginning of the item receiving
+it. One marked [[k]] goes at the end of that item, which can be a single vowel.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.46" },
+  { source = "kashika", role = "commentary", locator = "on 1.1.46" },
+]
+
+[articles."1.1.46".related]
+"1.1.47" = "Gives a different position for an augment marked [[m]]."
+"6.1.73" = "Supplies the [[k]]-marked augment [[tuk]] after a short vowel."
+"6.4.71" = "Supplies the [[ṭ]]-marked past augment [[aṭ]]."
+"6.4.72" = "Supplies [[āṭ]] for a vowel-initial base."
+
+[[articles."1.1.46".examples]]
+request = { root = "01.0001", tense = "laṅ", person = 3, number = "sg", voice = "active" }
+step_rule = "6.4.71"
+note = "The marker [[ṭ]] places [[aṭ]] before [[bhū]] in the derivation of [[abhavat]]."
+
+[[articles."1.1.46".examples]]
+request = { root = "01.1137", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+step_rule = "6.1.73"
+note = "The marker [[k]] places [[tuk]] right after the [[a]] of [[gach]], ahead of [[ch]]."
+
+[articles."1.1.47"]
+kind = "operation"
+explanation = """
+The marker [[m]] places an {augment|āgama} immediately after the final
+vowel of the item receiving it. Any consonants after that vowel stay to
+the right of the augment. With [[num]], the material inserted is [[n]].
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.47" },
+  { source = "kashika", role = "commentary", locator = "on 1.1.47" },
+]
+
+[articles."1.1.47".related]
+"1.1.46" = "Places augments marked [[ṭ]] or [[k]] at the edges of their host."
+"7.1.58" = "Introduces the augment [[num]]."
+"7.1.59" = "Adds the augment to [[muc]] and related roots before [[śa]]."
+
+[[articles."1.1.47".examples]]
+request = { root = "06.0166", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+step_rule = "7.1.59"
+note = "The last vowel of [[muc]] is [[u]], so the [[n]] goes between [[u]] and [[c]], giving [[munc]]."
+
+[articles."1.1.51"]
+kind = "operation"
+explanation = """
+The word [[raparaḥ]] makes [[r]] follow an {aṇ vowel|aṇ} substituted for
+[[ṛ]] or [[ṝ]]. This accounts for the [[r]] in [[ar]] and [[ār]] when
+a grade rule supplies [[a]] or [[ā]].
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.1.51" },
+  { source = "kashika", role = "commentary", locator = "on 1.1.51" },
+]
+
+[articles."1.1.51".related]
+"6.1.90" = "Uses this convention in the lengthened-grade substitute [[ār]]."
+"7.3.84" = "Uses it in the full-grade substitute [[ar]]."
+"7.1.100" = "Provides another example with the substitute [[ir]]."
+
+[[articles."1.1.51".examples]]
+request = { root = "01.0919", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+step_rule = "7.3.84"
+note = "Full grade supplies [[a]] for final [[ṛ]] in [[smṛ]]. With [[r]] following that vowel, the trace shows [[smar]]."
+
+[[articles."1.1.51".examples]]
+request = { root = "01.1086", tense = "laṅ", person = 3, number = "sg", voice = "active" }
+step_rule = "6.1.90"
+note = "When the past augment and [[ṛ]] combine in [[ārcchat]], the trace shows the substitute [[ār]], with [[r]] following the lengthened-grade [[ā]]."
+
+[articles."1.2.4"]
+kind = "operation"
+explanation = """
+A {present-system affix|sārvadhātuka} that lacks the marker [[p]] is
+treated as [[ṅ]]-marked where that property matters. The rule changes how
+the affix behaves and leaves its sounds in place. In particular, 1.1.5
+can now block a grade change before it.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.2.4" },
+  { source = "kashika", role = "commentary", locator = "on 1.2.4" },
+]
+
+[articles."1.2.4".related]
+"1.1.5" = "Uses the [[ṅ]] marking to block grade changes."
+"3.1.68" = "Introduces [[śap]], which has the marker [[p]]."
+"3.1.77" = "Introduces [[śa]], whose lack of [[p]] makes this rule applicable."
+"3.4.113" = "Determines which affixes are present-system affixes."
+
+[[articles."1.2.4".examples]]
+request = { root = "06.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The suffix [[a]] in this step comes from [[śa]]. It counts as [[ṅ]]-marked, and the next step keeps the [[u]] of [[tud]] unchanged."
+
+[articles."1.3.2"]
+kind = "definition"
+explanation = """
+Nasalization on a vowel in the {form as taught|upadeśa} identifies it as a
+{marker|it}. The marker can convey grammatical information about the root
+or affix. Rule 1.3.9 deletes the marked sound from the form being derived.
+"""
+citations = [{ source = "astadhyayi", role = "text", locator = "1.3.2" }]
+
+[articles."1.3.2".related]
+"1.3.3" = "Identifies a final consonant in the taught form as a marker."
+"1.3.9" = "Deletes the sounds identified as markers."
+"1.3.12" = "Uses the accent of a marker vowel in choosing a set of endings."
+
+[[articles."1.3.2".examples]]
+request = { root = "01.0381", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+occurrence = 1
+note = "The final nasalized [[ã]] of [[paṭhã]] is marked here. The trace capitalizes the sound to show its new status."
+
+[articles."1.3.3"]
+kind = "definition"
+explanation = """
+Read {form as taught|upadeśa} and {marker|it} from 1.3.2. The position
+[[antyam]] is the end of the taught form. A consonant there is eligible
+to be marked, subject to the restriction on inflectional endings in 1.3.4.
+"""
+citations = [{ source = "astadhyayi", role = "text", locator = "1.3.2–4" }]
+
+[articles."1.3.3".related]
+"1.3.4" = "Keeps certain final consonants of inflectional endings."
+"1.3.9" = "Deletes the final consonant once it is marked."
+"3.1.68" = "Supplies the suffix [[śap]] with its final marker [[p]]."
+
+[[articles."1.3.3".examples]]
+request = { root = "01.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+occurrence = 3
+note = "The last sound in [[śap]] is [[p]], shown as [[P]] after it is classified as a marker."
+
+[articles."1.3.4"]
+kind = "operation"
+explanation = """
+The final [[t]], [[th]], [[d]], [[dh]], [[n]], [[s]], or [[m]] of an
+{inflectional ending|vibhakti} is kept out of the marker class. The
+restriction overrides 1.3.3 at that sound, leaving it available for
+later rules.
+"""
+scope = "The explorer applies this restriction to personal endings."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "1.3.3–4" },
+  { source = "kashika", role = "commentary", locator = "on 1.3.4" },
+]
+
+[articles."1.3.4".related]
+"1.3.3" = "The general rule for final consonants in the taught form."
+"1.4.104" = "Identifies the groups of endings called [[vibhakti]]."
+"3.4.78" = "Lists the personal endings, including [[tas]]."
+"8.3.15" = "Accounts for the eventual visarga in the example."
+
+[[articles."1.3.4".examples]]
+request = { root = "01.0001", tense = "laṭ", person = 3, number = "du", voice = "active" }
+note = "The [[s]] of the dual ending [[tas]] survives marker identification. Later rules turn it into the [[ḥ]] of [[bhavataḥ]]."
+
+[articles."1.3.8"]
+kind = "definition"
+explanation = """
+Read [[ādiḥ]] ‘initial’ from 1.3.5 and [[pratyayasya]] ‘of an affix’ from
+1.3.6. Initial [[l]], [[ś]] and the {velar stops|ku} can serve as
+{markers|it} on affixes. The word [[ataddhite]] excludes secondary
+nominal suffixes.
+"""
+scope = "The explorer retains the [[l]] of the tense and mood affix for replacement under 3.4.77–78."
+citations = [{ source = "astadhyayi", role = "text", locator = "1.3.5–8, 3.4.77–78" }]
+
+[articles."1.3.8".related]
+"1.3.9" = "Deletes the sounds identified as markers."
+"3.1.68" = "Introduces [[śap]], which starts with the marker [[ś]]."
+"3.1.77" = "Introduces [[śa]], which has the same initial marker."
+"3.4.113" = "Uses the marker [[ś]] to classify an affix."
+
+[[articles."1.3.8".examples]]
+request = { root = "06.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The initial [[ś]] of [[śa]] is marked here. It will identify the remaining [[a]] as a {present-system affix|sārvadhātuka}."
+
+[articles."1.3.9"]
+kind = "operation"
+explanation = """
+[[Tasya]] ‘of it’ refers to the {marker|it}. The marked sound disappears
+from the form under derivation (1.1.60). Rules can still inspect the
+affix's marker properties after the sounds themselves have disappeared.
+"""
+citations = [{ source = "astadhyayi", role = "text", locator = "1.1.60, 1.3.2–9" }]
+
+[articles."1.3.9".related]
+"1.3.2" = "Marks a nasalized vowel in the taught form."
+"1.3.3" = "Marks a final consonant in the taught form."
+"1.3.8" = "Marks certain affix-initial consonants."
+"3.4.113" = "Uses an affix's [[ś]] marking after deletion."
+
+[[articles."1.3.9".examples]]
+request = { root = "01.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+occurrence = 3
+note = "Deleting initial [[ś]] and final [[p]] leaves [[a]] from [[śap]]. The affix still counts as carrying both markers."
+
+[articles."3.1.68"]
+kind = "operation"
+explanation = """
+[[Kartari]] specifies that the following {present-system affix|sārvadhātuka}
+denotes the agent. The rule supplies the default {stem suffix|vikaraṇa}
+[[śap]] after the root in that environment. Its [[ś]] gives it
+present-system status under 3.4.113, and its [[p]] keeps it outside 1.2.4.
+
+The condition concerns what the ending denotes. It can hold with either
+the {active endings|parasmaipada} or the {middle endings|ātmanepada}.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "3.1.67–68" },
+  { source = "kashika", role = "commentary", locator = "on 3.1.68" },
+]
+
+[articles."3.1.68".related]
+"3.1.77" = "Prescribes [[śa]] in the same environment for roots of the [[tud]] class."
+"3.4.113" = "Classifies the ending and the [[ś]]-marked stem suffix."
+"7.3.84" = "Prescribes full grade before [[śap]] for a final close syllabic."
+
+[[articles."3.1.68".examples]]
+request = { root = "01.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The ending [[ti]] licenses the insertion of [[śap]] between [[bhū]] and [[ti]] in [[bhavati]]."
+
+[[articles."3.1.68".examples]]
+request = { root = "01.0002", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
+note = "The middle ending [[te]] likewise denotes the agent in [[edhate]] and licenses the same stem suffix after [[edh]]."
+
+[articles."3.1.77"]
+kind = "operation"
+explanation = """
+The ablative [[tudādibhyaḥ]] selects roots of the class beginning with
+[[tud]]. Before a {present-system affix|sārvadhātuka} denoting the
+agent, these roots take [[śa]] as an exception to 3.1.68.
+Both [[śa]] and [[śap]] surface as [[a]]. The absence of [[p]] in
+[[śa]] gives it a different effect on the root through 1.2.4 and 1.1.5.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "3.1.67–68, 3.1.77" },
+  { source = "kashika", role = "commentary", locator = "on 3.1.77" },
+]
+
+[articles."3.1.77".related]
+"3.1.68" = "The general rule prescribes [[śap]]."
+"1.2.4" = "Makes [[śa]] count as marked [[ṅ]]."
+"1.1.5" = "Keeps the root vowel from taking full grade before [[śa]]."
+"7.1.59" = "Requires [[śa]] for nasal insertion in the [[muc]] group."
+
+[[articles."3.1.77".examples]]
+request = { root = "06.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The rule inserts [[śa]] between [[tud]] and [[ti]]. Its remaining vowel [[a]] is the stem suffix in [[tudati]]."
+
+[articles."3.4.78"]
+kind = "operation"
+explanation = """
+The heading [[lasya]] (3.4.77) identifies the tense or mood affix as
+the item to be replaced. The eighteen {personal endings|tiṅ} come in
+two sets of nine, {active|parasmaipada} and {middle|ātmanepada}.
+Within each set, there is a triplet for each person in the order third,
+second, first. Within a triplet, the order is singular, dual, plural
+(1.4.101–102).
+"""
+citations = [{ source = "astadhyayi", role = "text", locator = "1.4.99–102, 3.4.77–78" }]
+
+[articles."3.4.78".related]
+"1.4.101" = "Names the persons in each set."
+"1.4.102" = "Names the numbers within a triplet."
+"3.4.79" = "Modifies the selected middle ending after a [[ṭ]]-marked tense or mood affix."
+"3.4.113" = "Classifies the selected ending as a present-system affix."
+
+[[articles."3.4.78".examples]]
+request = { root = "01.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The first ending in the active set, [[tip]], supplies the third-person singular. Deleting [[p]] gives [[ti]]."
+
+[[articles."3.4.78".examples]]
+request = { root = "01.0002", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
+note = "The corresponding ending in the middle set is [[ta]]. Rule 3.4.79 later gives [[te]] in [[edhate]]."
+
+[articles."3.4.113"]
+kind = "definition"
+explanation = """
+Two kinds of affix receive the designation
+{present-system affix|sārvadhātuka}. One is a {personal ending|tiṅ}
+from 3.4.78, and the other is an affix with the marker [[ś]].
+The designation supplies a condition for operations such as full grade.
+"""
+citations = [{ source = "astadhyayi", role = "text", locator = "3.4.78, 3.4.113" }]
+
+[articles."3.4.113".related]
+"1.2.4" = "Uses this designation together with the absence of [[p]]."
+"3.1.68" = "Uses the ending's designation to license [[śap]]."
+"3.4.78" = "Lists the personal endings that receive the designation."
+"7.3.84" = "Uses the designation as a condition for full grade."
+
+[[articles."3.4.113".examples]]
+request = { root = "01.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+occurrence = 1
+note = "The ending [[ti]] comes from [[tip]] in the list of personal endings, so it receives the designation."
+
+[[articles."3.4.113".examples]]
+request = { root = "01.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+occurrence = 2
+note = "The stem suffix [[a]] comes from [[śap]] and receives the designation by virtue of its marker [[ś]]."
+
+[articles."6.1.73"]
+kind = "operation"
+explanation = """
+The preceding rules supply [[hrasvasya]] ‘of a short vowel’ and the
+{augment|āgama} [[tuk]]. The locative [[che]] puts [[ch]] immediately
+after that vowel. The marker [[k]] places the remaining [[t]] at the
+right edge of the vowel (1.1.46).
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "6.1.71–73" },
+  { source = "kashika", role = "commentary", locator = "on 6.1.73" },
+]
+
+[articles."6.1.73".related]
+"1.1.46" = "Determines which side of the vowel receives the augment."
+"6.1.75" = "Prescribes [[tuk]] after a long vowel before [[ch]]."
+"7.3.77" = "Supplies the [[ch]] in the derivation of [[gacchati]]."
+"8.4.40" = "Turns the inserted dental [[t]] into palatal [[c]]."
+
+[[articles."6.1.73".examples]]
+request = { root = "01.1137", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "After 7.3.77 gives [[gach]], the short [[a]] receives [[t]], giving [[gatch]]. The cluster becomes [[cch]] under 8.4.40."
+
+[articles."6.1.78"]
+kind = "operation"
+explanation = """
+Read [[aci]] ‘before a vowel’ from 6.1.77. The genitive [[ecaḥ]] names
+the four {diphthongs|ec} as the sounds to replace. The substitutes
+[[ay]], [[av]], [[āy]] and [[āv]] correspond in order to [[e]], [[o]],
+[[ai]] and [[au]]. The following vowel remains in place.
+"""
+citations = [{ source = "astadhyayi", role = "text", locator = "6.1.77–78" }]
+
+[articles."6.1.78".related]
+"1.1.50" = "Gives the convention for choosing the closest substitute."
+"6.1.77" = "Supplies the vowel environment and gives the substitution for the close syllabics."
+"7.3.84" = "Produces the [[o]] and [[e]] in the examples below."
+
+[[articles."6.1.78".examples]]
+request = { root = "01.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The [[o]] of [[bho]] becomes [[av]] before the stem suffix [[a]], giving the beginning of [[bhavati]]."
+
+[[articles."6.1.78".examples]]
+request = { root = "01.1049", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The [[e]] of [[ne]], from [[nī]], becomes [[ay]] before [[a]], giving the beginning of [[nayati]]."
+
 [articles."6.1.90"]
 kind = "operation"
 explanation = """
@@ -81,6 +490,215 @@ citations = [{ source = "astadhyayi", role = "text", locator = "6.1.84, 6.1.88, 
 [[articles."6.1.90".examples]]
 request = { root = "01.1086", tense = "laṅ", person = 3, number = "sg", voice = "active" }
 note = "The past imperfective of [[ṛ]] receives [[āṭ]]. The augment vowel [[ā]] and the root vowel [[ṛ]] merge into [[ār]] on the way to [[ārcchat]]."
+
+[articles."6.1.97"]
+kind = "operation"
+explanation = """
+A short [[a]] inside a word and a following {full-grade vowel|guṇa}
+([[a]], [[e]] or [[o]]) are replaced by one vowel, with the form of
+the second vowel ({form of the second|pararūpa}). The [[t]] in
+[[ataḥ]] restricts the first vowel to short [[a]] by 1.1.70.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "6.1.84, 6.1.94–97" },
+  { source = "kashika", role = "commentary", locator = "on 6.1.97" },
+]
+
+[articles."6.1.97".related]
+"6.1.84" = "Supplies the convention that one substitute replaces both sounds."
+"6.1.101" = "Would otherwise lengthen two vowels of the same kind."
+"7.1.3" = "Supplies the initial [[a]] of the plural ending in [[bhavanti]]."
+"7.3.78" = "Supplies the final [[a]] of the stem [[piba]]."
+
+[[articles."6.1.97".examples]]
+request = { root = "01.0001", tense = "laṭ", person = 3, number = "pl", voice = "active" }
+note = "The [[a]] from [[śap]] and the first [[a]] of the ending [[anti]] merge into a single short [[a]] in [[bhavanti]]."
+
+[[articles."6.1.97".examples]]
+request = { root = "01.1074", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "Here the vowels meet at a different boundary. The last [[a]] of the stem substitute [[piba]] and the [[a]] from [[śap]] merge before [[ti]]."
+
+[articles."6.4.24"]
+kind = "operation"
+explanation = """
+The deletion of [[n]] carries over from 6.4.23. It applies to a
+{penultimate|upadhā} nasal in a consonant-final root before an affix
+marked [[k]] or [[ṅ]]. A root marked [[i]] is exempt. Rule 1.2.4
+brings the stem suffix [[śa]] into this environment in class 6.
+"""
+scope = "In the explorer, the deletion targets a penultimate [[n]] from the taught root. An [[n]] supplied by [[num]] survives."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "6.4.23–24" },
+  { source = "kashika", role = "commentary", locator = "on 6.4.24 and 7.1.59" },
+]
+
+[articles."6.4.24".related]
+"1.1.65" = "Defines the penultimate sound."
+"1.2.4" = "Makes [[śa]] count as marked [[ṅ]]."
+"7.1.59.1" = "Restores a nasal to the [[tṛmph]] group before [[śa]]."
+
+[[articles."6.4.24".examples]]
+request = { root = "06.0031", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The trace writes the taught nasal as [[n]] at this stage. It drops out before [[śa]], yielding [[tṛph]] until the next step inserts [[num]]."
+
+[articles."6.4.71"]
+kind = "operation"
+explanation = """
+The three tense and mood terms [[luṅ]], [[laṅ]] and [[lṛṅ]] supply the
+environment for the past {augment|āgama} [[aṭ]]. Its marker [[ṭ]]
+places it at the beginning of the {base|aṅga}, by 1.1.46.
+The vowel of the augment bears the high accent in the traditional rule.
+"""
+scope = "The explorer shows the augment with [[laṅ]] and leaves accent implicit."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "6.4.71" },
+  { source = "kashika", role = "commentary", locator = "on 6.4.71" },
+]
+
+[articles."6.4.71".related]
+"1.1.46" = "Places an augment marked [[ṭ]] at the beginning."
+"3.2.111" = "Prescribes [[laṅ]] for past time outside the current day."
+"6.4.72" = "Prescribes [[āṭ]] for a vowel-initial base."
+
+[[articles."6.4.71".examples]]
+request = { root = "01.0001", tense = "laṅ", person = 3, number = "sg", voice = "active" }
+note = "The trace inserts [[aṭ]] before [[bhū]]. After marker deletion, [[a]] is the initial vowel of [[abhavat]]."
+
+[articles."6.4.72"]
+kind = "operation"
+explanation = """
+The tense and mood conditions of 6.4.71 carry over. [[Ajādīnām]]
+selects bases beginning with a vowel and gives them the long
+{augment|āgama} [[āṭ]]. Its [[ṭ]] places it before the base, where
+its vowel can combine with the initial vowel under 6.1.90.
+"""
+scope = "The explorer shows the augment with [[laṅ]] and leaves accent implicit."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "6.4.71–72" },
+  { source = "kashika", role = "commentary", locator = "on 6.4.72" },
+]
+
+[articles."6.4.72".related]
+"1.1.46" = "Places [[āṭ]] at the beginning of the base."
+"6.1.90" = "Combines the augment vowel and the following vowel."
+"6.4.71" = "Prescribes the general past augment [[aṭ]]."
+
+[[articles."6.4.72".examples]]
+request = { root = "01.1086", tense = "laṅ", person = 3, number = "sg", voice = "active" }
+note = "The root begins with the vowel [[ṛ]], so the trace inserts [[āṭ]]. Once [[ṭ]] disappears, [[ā]] and [[ṛ]] combine to give [[ār]]."
+
+[articles."7.1.3"]
+kind = "operation"
+explanation = """
+Read [[pratyayādīnām]] ‘at the start of an affix’ from 7.1.2.
+Initial [[jh]] in an affix is replaced by [[ant]]. In a
+{middle ending|ātmanepada} after a base ending in a sound other than
+short [[a]], 7.1.5 instead prescribes [[at]].
+"""
+citations = [{ source = "astadhyayi", role = "text", locator = "7.1.2–5" }]
+
+[articles."7.1.3".related]
+"3.4.78" = "Supplies the endings [[jhi]] and [[jha]]."
+"6.1.97" = "Merges the thematic vowel with the initial vowel of the new ending."
+"7.1.5" = "Prescribes the shorter substitute [[at]] in a middle-voice environment."
+
+[[articles."7.1.3".examples]]
+request = { root = "01.0001", tense = "laṭ", person = 3, number = "pl", voice = "active" }
+note = "The [[jh]] of the plural ending [[jhi]] becomes [[ant]], yielding [[anti]]. Its initial [[a]] joins the preceding [[a]] under 6.1.97."
+
+[articles."7.1.59"]
+kind = "operation"
+explanation = """
+The locative [[śe]] requires the stem suffix [[śa]]. The genitive
+[[mucādīnām]] restricts the rule to the group beginning with [[muc]]
+within class 6. These roots receive the {augment|āgama} [[num]],
+carried over from 7.1.58. Its marker [[m]] places the inserted [[n]]
+just after the final vowel of the root under 1.1.47.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "7.1.58–59" },
+  { source = "kashika", role = "commentary", locator = "on 7.1.59" },
+]
+
+[articles."7.1.59".related]
+"1.1.47" = "Determines the position of the nasal augment."
+"3.1.77" = "Supplies the stem suffix [[śa]]."
+"7.1.59.1" = "Prescribes the same augment for the [[tṛmph]] group."
+"8.3.24" = "Changes the inserted nasal to [[ṃ]] before [[c]]."
+"8.4.58" = "Gives the palatal nasal [[ñ]] before [[c]]."
+
+[[articles."7.1.59".examples]]
+request = { root = "06.0166", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The selected step gives [[munc]]. The later steps [[munc]] → [[muṃc]] → [[muñc]] account for the nasal in [[muñcati]]."
+
+[articles."7.1.59.1"]
+kind = "operation"
+explanation = """
+This {supplement|vārttika} extends the insertion of [[num]] before
+[[śa]] to the [[tṛmph]] group. The Kāśikā explains that these roots
+already have a nasal as taught. Rule 6.4.24 deletes it, and the
+supplement inserts [[num]] in its place. The newly inserted nasal
+survives the deletion rule [@kashika].
+"""
+citations = [{ source = "kashika", role = "commentary", locator = "on 7.1.59", label = "Kāśikā on 7.1.59" }]
+
+[articles."7.1.59.1".related]
+"1.1.47" = "Places [[num]] after the root's last vowel."
+"6.4.24" = "Deletes the original penultimate nasal."
+"7.1.59" = "Supplies the model for inserting [[num]] before [[śa]]."
+"8.4.58" = "Accounts for the final labial nasal [[m]] before [[ph]]."
+
+[[articles."7.1.59.1".examples]]
+request = { root = "06.0031", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The selected step inserts [[n]] after [[ṛ]] in [[tṛph]]. Rules 8.3.24 and 8.4.58 give the labial [[m]] of [[tṛmphati]]."
+
+[articles."7.3.77"]
+kind = "operation"
+explanation = """
+The genitive names the three roots [[iṣ]], [[gam]] and [[yam]].
+Before an affix marked [[ś]], carried over from 7.3.75, the
+substitute [[ch]] takes the place of the final sound of each root
+under 1.1.52.
+"""
+citations = [{ source = "astadhyayi", role = "text", locator = "7.3.75–77" }]
+
+[articles."7.3.77".related]
+"1.1.52" = "Limits the substitution to the final sound."
+"3.1.68" = "Provides the affix marked [[ś]] in [[gacchati]]."
+"6.1.73" = "Adds [[tuk]] before the resulting [[ch]]."
+"7.3.78" = "Prescribes whole-root substitutes in the same affix environment."
+
+[[articles."7.3.77".examples]]
+request = { root = "01.1137", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+occurrence = 1
+note = "The final [[m]] of [[gam]] becomes [[ch]] before [[śap]], giving [[gach]]. The following insertion and palatalization steps give [[gacchati]]."
+
+[articles."7.3.78"]
+kind = "operation"
+explanation = """
+The first list names the roots, and the second gives their substitutes
+in corresponding order (1.3.10). The condition ‘before an affix
+marked [[ś]]’ carries over from 7.3.75. A substitute of more than
+one sound replaces the entire root under 1.1.55.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "7.3.75–78" },
+  { source = "kashika", role = "commentary", locator = "on 7.3.78" },
+]
+
+[articles."7.3.78".related]
+"1.1.55" = "Gives the convention for replacing the whole root."
+"1.3.10" = "Pairs the roots and substitutes in order."
+"6.1.97" = "Combines the final [[a]] of a substitute with the thematic [[a]]."
+"7.3.77" = "Gives a final-sound substitution before an affix marked [[ś]]."
+
+[[articles."7.3.78".examples]]
+request = { root = "01.1074", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The root [[pā]] ‘drink’ becomes [[piba]] before [[śap]]. Its final [[a]] and the suffix [[a]] combine under 6.1.97 to give [[pibati]]."
+
+[[articles."7.3.78".examples]]
+request = { root = "01.1143", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The substitute [[paśya]] replaces [[dṛś]] ‘see’ before [[śap]]. The same vowel merger yields [[paśyati]]."
 
 [articles."7.3.84"]
 kind = "operation"
@@ -112,3 +730,95 @@ citations = [
 [[articles."7.3.84".examples]]
 request = { root = "01.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
 note = "The final [[ū]] of [[bhū]] takes {full grade|guṇa} before the thematic suffix [[śap]]. After the markers of [[śap]] are removed, that suffix appears as [[a]]."
+
+[articles."7.3.86"]
+kind = "operation"
+explanation = """
+{Full grade|guṇa} and the two classes of following affix carry over
+from 7.3.82–84. The rule extends full grade to a light
+{penultimate|upadhā} {close syllabic|ik} of the base. The Kāśikā
+also reads [[puganta]] as identifying a base that ends in the
+augment [[puk]].
+"""
+scope = "The explorer implements the light penultimate vowel clause before a {present-system affix|sārvadhātuka} in [[laṭ]] and [[laṅ]]."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "7.3.82–86" },
+  { source = "kashika", role = "commentary", locator = "on 7.3.86" },
+]
+
+[articles."7.3.86".related]
+"1.1.3" = "Identifies the vowels eligible for full grade."
+"1.1.5" = "Blocks full grade before an affix marked [[k]] or [[ṅ]]."
+"1.1.65" = "Defines the penultimate sound."
+"7.3.84" = "Prescribes full grade for a final vowel."
+
+[[articles."7.3.86".examples]]
+request = { root = "01.0016", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
+note = "The short penultimate [[u]] of [[mud]] takes its full grade [[o]] before [[śap]], giving [[modate]]. Compare [[tudati]], where 1.1.5 blocks the same grade change before [[śa]]."
+
+[articles."8.3.24"]
+kind = "operation"
+explanation = """
+The locative [[jhali]] means ‘before an {obstruent|jhal}’.
+The substitute {nasal glide|anusvāra} carries over from 8.3.23,
+along with [[m]]. Within a word, both [[n]] and [[m]] can
+undergo the change. Another rule
+can then give the nasal the place of articulation of the following
+consonant.
+"""
+citations = [{ source = "astadhyayi", role = "text", locator = "8.3.23–24" }]
+
+[articles."8.3.24".related]
+"7.1.59" = "Supplies the [[n]] in [[munc]] before this change."
+"7.1.59.1" = "Supplies the [[n]] in [[tṛnph]] before this change."
+"8.4.58" = "Changes the resulting [[ṃ]] to a nasal of the following sound's class."
+
+[[articles."8.3.24".examples]]
+request = { root = "06.0166", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The [[n]] inserted in [[munc]] stands before [[c]], an obstruent. The trace shows [[muṃc]] before the next rule gives [[muñc]]."
+
+[articles."8.4.40"]
+kind = "operation"
+explanation = """
+Next to [[ś]] or a {palatal stop|cu}, a dental sibilant or stop
+takes its palatal counterpart. The correspondence in 1.3.10 pairs
+[[s]] with [[ś]], and pairs [[t]], [[th]], [[d]], [[dh]], [[n]]
+with [[c]], [[ch]], [[j]], [[jh]], [[ñ]] in order.
+"""
+citations = [{ source = "astadhyayi", role = "text", locator = "1.3.10, 8.4.40" }]
+
+[articles."8.4.40".related]
+"1.3.10" = "Pairs the original sounds and their substitutes in order."
+"6.1.73" = "Inserts the dental stop that becomes palatal in [[gacchati]]."
+"8.4.41" = "Prescribes the corresponding assimilation next to retroflex sounds."
+
+[[articles."8.4.40".examples]]
+request = { root = "01.1137", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The [[t]] of [[gatch]] takes the same place of articulation as the following [[ch]], producing [[gacch]] on the way to [[gacchati]]."
+
+[articles."8.4.58"]
+kind = "operation"
+explanation = """
+The substitute for {nasal glide|anusvāra} ([[ṃ]]) is a sound of the
+following sound's class. Before a stop this means a nasal with the
+same place of articulation. Thus a palatal [[c]] gives [[ñ]], and
+a labial [[ph]] gives [[m]].
+"""
+scope = "The explorer applies this rule before stops inside a word in the supported verb forms."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "8.4.58" },
+  { source = "kashika", role = "commentary", locator = "on 8.4.58" },
+]
+
+[articles."8.4.58".related]
+"7.1.59" = "Inserts the nasal in the [[muc]] group."
+"7.1.59.1" = "Inserts the nasal in the [[tṛmph]] group."
+"8.3.24" = "Produces the [[ṃ]] on which the rule operates."
+
+[[articles."8.4.58".examples]]
+request = { root = "06.0166", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "Before [[c]], the [[ṃ]] of [[muṃc]] takes palatal articulation, giving [[muñc]] in [[muñcati]]."
+
+[[articles."8.4.58".examples]]
+request = { root = "06.0031", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "Before [[ph]], the [[ṃ]] of [[tṛṃph]] takes labial articulation, giving [[tṛmph]] in [[tṛmphati]]."

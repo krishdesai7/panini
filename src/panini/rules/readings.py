@@ -36,8 +36,9 @@ SUBST = "1.1.56"  # sthānivad ādeśo 'nalvidhau
 AFFIX = (
     ("3.1.1", "the item introduced is an {affix|pratyaya}"),
     ("3.1.2", "it is placed after what it is added to"),
-    ("3.1.91", "it is added to a {root|dhātu}"),
 )
+LAKARA_AFFIX = (*AFFIX, ("3.1.91", "it is added to a {root|dhātu}"))
+STEM_AFFIX = (*AFFIX, ("3.1.22", "it is added to a {root|dhātu}"))
 SANDHI = ((CONTACT, "applies to sounds in close contact"),)
 
 READS: dict[str, tuple[tuple[str, str], ...]] = {
@@ -95,8 +96,8 @@ READS: dict[str, tuple[tuple[str, str], ...]] = {
         (GEN, "ṇaḥ (genitive): ṇ is what is replaced"),
     ),
     # -- tense, voice, ending, stem suffix --
-    "3.2.123": AFFIX,
-    "3.2.111": AFFIX,
+    "3.2.123": LAKARA_AFFIX,
+    "3.2.111": LAKARA_AFFIX,
     "1.3.12": (
         (ABL, "anudāttaṅitaḥ (ablative): the endings follow such a root"),
         ("1.4.100", "ātmanepadam names the {middle|ātmanepada} endings"),
@@ -121,14 +122,14 @@ READS: dict[str, tuple[tuple[str, str], ...]] = {
         ),
     ),
     "3.1.68": (
-        *AFFIX,
+        *STEM_AFFIX,
         (
             "3.1.67",
             "sārvadhātuke ‘before a {present-system affix|sārvadhātuka}’ carries over",
         ),
     ),
     "3.1.77": (
-        *AFFIX,
+        *STEM_AFFIX,
         (
             "3.1.67",
             "sārvadhātuke ‘before a {present-system affix|sārvadhātuka}’ carries over",

@@ -75,9 +75,11 @@ def test_lakara_note_explains_the_unwritten_nasal_and_the_placement() -> None:
 def test_affix_glosses_name_their_headings() -> None:
     from panini.rules.base import sutra_info
 
-    for rid in ("3.2.123", "3.2.111", "3.1.68"):
+    for rid in ("3.2.123", "3.2.111"):
         assert "3.1.91" in sutra_info(rid)[1]
         assert "3.1.2" in sutra_info(rid)[1]
+    assert "3.1.22" in sutra_info("3.1.68")[1]
+    assert "3.1.2" in sutra_info("3.1.68")[1]
     assert sutra_info("3.1.2")[0] == "paraś ca"
 
 
