@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import base64
 import json
 import os
 import subprocess  # ruff: ignore[suspicious-subprocess-import] -- runs the font script with a fixed argv
@@ -212,10 +213,26 @@ def _asset(name: str) -> str:
     return files("panini.site").joinpath(name).read_text(encoding="utf-8")
 
 
+def _iast_font_css() -> str:
+    font = files("panini.site").joinpath("fonts", "PaniniIAST.woff2").read_bytes()
+    data = base64.b64encode(font).decode("ascii")
+    return (
+        '@font-face{font-family:"Panini IAST";font-weight:200 800;font-style:normal;'
+        f'font-display:swap;src:url("data:font/woff2;base64,{data}") format("woff2")}}'
+    )
+
+
 def stylesheet(style_dir: Path | None) -> str:
     if style_dir is None:
         style_dir = Path(os.environ.get("PANINI_STYLE_DIR", DEFAULT_STYLE_DIR))
-    return "\n".join((_font_css(style_dir), _asset("base.css"), _asset("style.css")))
+    return "\n".join(
+        (
+            _font_css(style_dir),
+            _iast_font_css(),
+            _asset("base.css"),
+            _asset("style.css"),
+        )
+    )
 
 
 def rule_assets(

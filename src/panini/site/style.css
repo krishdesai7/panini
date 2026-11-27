@@ -7,7 +7,7 @@
 body { font: 400 var(--fs-18)/1.55 var(--serif); color: var(--ink); margin: 0; }
 
 :root {
-  --iast: "Monaspace Xenon", var(--serif);
+  --iast: "Panini IAST", "Monaspace Xenon", var(--serif);
   --iast-scale: 0.92;
 }
 [lang="sa-Latn"] {

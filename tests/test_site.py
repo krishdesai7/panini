@@ -118,10 +118,18 @@ def test_page_html_has_no_external_urls() -> None:
     }
 
 
-def test_build_without_fonts(tmp_path, capsys) -> None:
+def test_build_without_optional_fonts(tmp_path, capsys) -> None:
     out = build_site(tmp_path / "p.html", style_dir=tmp_path / "nope")
     html = out.read_text()
     assert "warning" in capsys.readouterr().err.lower()
+    iast_face = re.search(
+        r'@font-face\s*{\s*font-family:\s*"Panini IAST";[^}]*'
+        r'url\("data:font/woff2;base64,d09GMg[A-Za-z0-9+/=]*"\)[^}]*}',
+        html,
+    )
+    assert iast_face is not None, "the offline explorer must embed its IAST webfont"
+    rules_css = (tmp_path / "rules" / "style.css").read_text()
+    assert iast_face[0] in rules_css
     data = _embedded_data(html)
     assert data["derivations"]["01.0381|laṭ|P|3|sg"]["result"] == "paṭhati"
     urls = set(re.findall(r"https?://[^\s\"')]+", html)) - {
