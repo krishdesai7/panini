@@ -1,20 +1,18 @@
 # Root Glossing Status
 
 Tracks which Dhātupāṭha roots have English glosses in `src/panini/lexicon.py` (`ENGLISH`),
-which were reviewed and intentionally left with their traditional *artha*, and which
-sections have not been systematically reviewed yet.
+and which were reviewed and intentionally left with their traditional *artha*.
 
 ## Summary
 
 | Section | Total | Glossed | Reviewed & left unglossed | Not yet reviewed |
 | --- | ---: | ---: | ---: | ---: |
-| Bhvādi (`01.*`) | 1156 | 304 | 604 | 248 |
+| Bhvādi (`01.*`) | 1156 | 368 | 788 | 0 |
 | Tudādi (`06.*`) | 174 | 75 | 99 | 0 |
-| **Total** | **1330** | **379** | **703** | **248** |
+| **Total** | **1330** | **443** | **887** | **0** |
 
 - All `FEATURED` roots (23) are glossed.
-- Tudādi (`06.0001`–`06.0174`) is fully reviewed.
-- Bhvādi `01.0001`–`01.0800` is fully reviewed; `01.0801`–`01.1166` has core roots glossed and the rest pending review.
+- Both Bhvādi (`01.0001`–`01.1166`) and Tudādi (`06.0001`–`06.0174`) are fully reviewed.
 
 ## Left Unglossed to Respect Tests
 
@@ -27,7 +25,7 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 
 ## Reviewed & Left Unglossed (Uncertain / Obscure / Multi-Sense)
 
-### Bhvādi (`01.0001`–`01.0800`)
+### Bhvādi (`01.0001`–`01.1166`)
 
 | Code | Upadeśa | Traditional *artha* |
 | --- | --- | --- |
@@ -633,6 +631,190 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `01.0798` | śriṣũ | dāhe |
 | `01.0799` | śliṣũ | dāhe |
 | `01.0800` | pruṣũ | dāhe |
+| `01.0802` | pṛṣũ | secanahiṃsāsaṅkleśaneṣu |
+| `01.0806` | hṛṣũ | alīke |
+| `01.0807` | tusã | śabde |
+| `01.0808` | hrasã | śabde |
+| `01.0809` | hlasã | śabde |
+| `01.0813` | jarjã | paribhāṣaṇahiṃsātarjaneṣu |
+| `01.0814` | carcã | paribhāṣaṇahiṃsātarjaneṣu |
+| `01.0815` | jharjhã | paribhāṣaṇahiṃsātarjaneṣu |
+| `01.0816` | pisṛ̃ | gatau |
+| `01.0817` | pesṛ̃ | gatau |
+| `01.0818` | visṛ̃ | gatau |
+| `01.0819` | vesṛ̃ | gatau |
+| `01.0820` | piśṛ̃ | gatau |
+| `01.0821` | peśṛ̃ | gatau |
+| `01.0823` | ṇiśã | samādhau |
+| `01.0824` | miśã | śabde roṣakṛte gatau ca |
+| `01.0825` | maśã | śabde roṣakṛte gatau ca |
+| `01.0826` | śavã | gatau |
+| `01.0830` | cahã | parikalkane |
+| `01.0833` | rahĩ | gatau |
+| `01.0834` | dṛhã | vṛddhau |
+| `01.0835` | dṛhĩ | vṛddhau |
+| `01.0836` | bṛhã | vṛddhau |
+| `01.0837` | bṛhĩ | vṛddhau śabde ca |
+| `01.0838` | tuhĩr | ardane |
+| `01.0839` | duhĩr | ardane |
+| `01.0840` | uhĩr | ardane |
+| `01.0843` | śvitā̃\ | varṇe |
+| `01.0846` | ñikṣvidā̃\ | snehanamocanayoḥ |
+| `01.0849` | ruṭã\ | pratighāte |
+| `01.0850` | luṭã\ | pratighāte |
+| `01.0851` | luṭhã\ | pratighāte |
+| `01.0852` | vṛhã | vṛddhau |
+| `01.0855` | ṇabhã\ | hiṃsāyām abhāve ca |
+| `01.0856` | tubhã\ | hiṃsāyām |
+| `01.0864` | śṛdhũ\ | undane śabdakutsāyām ca |
+| `01.0870` | prasã\ | vistāre |
+| `01.0872` | skhadã\ | skhadane |
+| `01.0873` | kṣajĩ\ | gatidānayoḥ |
+| `01.0874` | dakṣã\ | gatihiṃsanaśāsanavṛddhiśīghrārtheṣu |
+| `01.0877` | vṛhĩ | vṛddhau śabde ca |
+| `01.0878` | kadĩ\ | vaiklavye |
+| `01.0879` | kradĩ\ | vaiklavye |
+| `01.0880` | kladĩ\ | vaiklavye |
+| `01.0881` | kadã\ | vaiklavye |
+| `01.0882` | kradã\ | vaiklavye |
+| `01.0883` | kladã\ | vaiklavye |
+| `01.0886` | gaḍã | secane |
+| `01.0887` | heḍã | veṣṭane |
+| `01.0888` | vaṭã | paribhāṣaṇe |
+| `01.0889` | bhaṭã | paribhāṣaṇe |
+| `01.0891` | ṣṭakã | pratighāte |
+| `01.0892` | cakã | tṛptau |
+| `01.0893` | kakhẽ | hasane |
+| `01.0894` | ragẽ | śaṅkāyām |
+| `01.0896` | hragẽ | saṃvaraṇe |
+| `01.0897` | hlagẽ | saṃvaraṇe |
+| `01.0898` | ṣagẽ | saṃvaraṇe |
+| `01.0899` | ṣṭagẽ | saṃvaraṇe |
+| `01.0900` | kagẽ | anekārthāḥ |
+| `01.0901` | akã | kuṭilāyāṃ gatau |
+| `01.0902` | agã | kuṭilāyāṃ gatau |
+| `01.0903` | kaṇã | gatau śabde ca |
+| `01.0904` | raṇã | gatau śabde ca |
+| `01.0905` | caṇã | dāne gatau ca |
+| `01.0906` | śaṇã | dāne gatau ca |
+| `01.0907` | śraṇã | dāne gatau ca |
+| `01.0908` | śrathã | hiṃsāyām |
+| `01.0910` | ślathã | hiṃsāyām |
+| `01.0911` | knathã | hiṃsāyām |
+| `01.0912` | krathã | hiṃsāyām |
+| `01.0913` | klathã | hiṃsāyām |
+| `01.0914` | canã | hiṃsāyām |
+| `01.0915` | vanã | hiṃsāyām |
+| `01.0917` | hvalã | calane |
+| `01.0918` | hmalã | calane |
+| `01.0923` | jñā | māraṇatoṣaṇaniśāmaneṣu |
+| `01.0925` | chadã | ūrjane |
+| `01.0926` | laḍã | vilāse jihvonmathane ca |
+| `01.0927` | madī̃ | harṣaglepanayoḥ |
+| `01.0929` | śamõ | darśane |
+| `01.0930` | yamã | apariveṣaṇe |
+| `01.0931` | skhadĩ\r | vidrāvaṇe vidāraṇe ca |
+| `01.0932` | svanã | avataṃsane |
+| `01.0942` | tṛhã | vṛddhau |
+| `01.0943` | tṛhĩ | vṛddhau |
+| `01.0945` | rugĩ | varjane |
+| `01.0946` | khuḍĩ | gativaikalye |
+| `01.0947` | mleḍṛ̃ | unmāde |
+| `01.0948` | meṭṛ̃ | unmāde |
+| `01.0949` | biḍã | ākrośe |
+| `01.0950` | makṣã | roṣe saṅghāte ca |
+| `01.0951` | vanũ | anekārthatve |
+| `01.0952` | vāhṛ̃\ | prayatne |
+| `01.0957` | ṭubhrājṛ̃\ | dīptau |
+| `01.0958` | ṭubhrāśṛ̃\ | dīptau |
+| `01.0959` | ṭubhlāśṛ̃\ | dīptau |
+| `01.0960` | syamũ | śabde |
+| `01.0963` | ṣamã | avaikalye |
+| `01.0964` | ṣṭamã | avaikalye |
+| `01.0967` | jalã | ghātane |
+| `01.0968` | ṭalã | vaiklavye |
+| `01.0969` | ṭvalã | vaikalye |
+| `01.0972` | ṇalã | gandhe bandhane ca |
+| `01.0973` | palã | gatau |
+| `01.0974` | balã | prāṇane dhānyāvarodhane ca |
+| `01.0975` | pulã | mahattve |
+| `01.0976` | kulã | saṃstyāne bandhuṣu ca |
+| `01.0977` | śalã | gatau |
+| `01.0978` | hulã | gatau hiṃsāyāṃ saṃvaraṇe ca |
+| `01.0980` | kṣalã | sañcalane |
+| `01.0987` | dvṛ\ | sthagane |
+| `01.0993` | kucã | samparcanakauṭilyapratiṣṭambhavilekhaneṣu |
+| `01.0996` | kasã | gatau |
+| `01.0998` | ancũ^ | gatau yācane ca |
+| `01.0999` | acũ^ | gatau yācane ca |
+| `01.1000` | acĩ^ | gatau yācane ca |
+| `01.1002` | reṭṛ̃^ | paribhāṣaṇe |
+| `01.1003` | catẽ^ | yācane |
+| `01.1004` | cadẽ^ | yācane |
+| `01.1005` | prothṛ̃^ | paryāptau |
+| `01.1006` | midṛ̃^ | medhāhiṃsanayoḥ |
+| `01.1007` | medṛ̃^ | medhāhiṃsanayoḥ saṅgame ca |
+| `01.1008` | mithṛ̃^ | medhāhiṃsanayoḥ |
+| `01.1009` | methṛ̃^ | medhāhiṃsanayoḥ |
+| `01.1010` | midhṛ̃^ | medhāhiṃsanayoḥ |
+| `01.1011` | medhṛ̃^ | medhāhiṃsanayoḥ saṅgame ca |
+| `01.1012` | ṇidṛ̃^ | kutsāsannikarṣayoḥ |
+| `01.1013` | ṇedṛ̃^ | kutsāsannikarṣayoḥ |
+| `01.1014` | śṛdhũ^ | undane |
+| `01.1015` | mṛdhũ^ | undane |
+| `01.1017` | ũbundĩ^r | niśāmane |
+| `01.1018` | veṇṛ̃^ | gatijñānacintāniśāmanavāditragrahaṇeṣu |
+| `01.1019` | venṛ̃^ | gatijñānacintāniśāmanavāditragrahaṇeṣu |
+| `01.1021` | cīvṛ̃^ | ādānasaṃvaraṇayoḥ |
+| `01.1022` | cīpṛ̃^ | ādānasaṃvaraṇayoḥ |
+| `01.1026` | bheṣṛ̃^ | bhaye |
+| `01.1027` | bhreṣṛ̃^ | gatau |
+| `01.1028` | bhleṣṛ̃^ | gatau |
+| `01.1029` | asã^ | gatidīptyādāneṣu |
+| `01.1030` | aṣã^ | gatidīptyādāneṣu |
+| `01.1032` | spaśã^ | bādhanasparśanayoḥ |
+| `01.1034` | caṣã^ | bhakṣaṇe |
+| `01.1035` | chaṣã^ | hiṃsāyām |
+| `01.1036` | jhaṣã^ | ādānasaṃvaraṇayoḥ |
+| `01.1037` | bhrakṣã^ | adane |
+| `01.1038` | bhlakṣã^ | ādānasaṃvaraṇayoḥ |
+| `01.1040` | plakṣã^ | adane |
+| `01.1042` | māhṛ̃^ | māne |
+| `01.1053` | dyai\ | nyakkaraṇe |
+| `01.1058` | styai\ | śabdasaṅghātayoḥ |
+| `01.1059` | ṣṭyai\ | śabdasaṅghātayoḥ |
+| `01.1060` | khai\ | khadane |
+| `01.1062` | jai\ | kṣaye |
+| `01.1063` | ṣai\ | kṣaye |
+| `01.1069` | pai\ | śoṣaṇe |
+| `01.1070` | õvai\ | śoṣaṇe |
+| `01.1071` | ṣṭai\ | veṣṭane śobhāyāṃ ca |
+| `01.1072` | ṣṇai\ | veṣṭane śobhāyāṃ ca |
+| `01.1084` | hvṛ\ | saṃvaraṇe |
+| `01.1089` | dhvṛ\ | hūrchane |
+| `01.1091` | ṣu\ | prasavaiśvaryayoḥ |
+| `01.1094` | du\ | gatau |
+| `01.1097` | jri\ | abhibhave (nyūnībhavane nyūnīkaraṇe ca) |
+| `01.1098` | jṛ\ | gatau |
+| `01.1100` | gu\ṅ | avyakte śabde |
+| `01.1102` | u\ṅ | śabde |
+| `01.1103` | ku\ṅ | śabde |
+| `01.1104` | khu\ṅ | śabde |
+| `01.1105` | gu\ṅ | śabde |
+| `01.1106` | ghu\ṅ | śabde |
+| `01.1107` | ṅu\ṅ | śabde |
+| `01.1109` | jyu\ṅ | gatau |
+| `01.1110` | chyu\ṅ | gatau |
+| `01.1111` | pru\ṅ | gatau |
+| `01.1113` | klu\ṅ | gatau |
+| `01.1114` | ru\ṅ | gatiroṣaṇayoḥ |
+| `01.1115` | dhṛ\ṅ | avabandhane vidhvaṃsane ca |
+| `01.1122` | mūṅ | bandhane |
+| `01.1133` | ñiṣvidā̃ | avyakte śabde |
+| `01.1148` | kitã | nivāse rogāpanayane vyādhipratīkāre nigrahe apanayane nāśane saṃśaye ca |
+| `01.1149` | dānã^ | khaṇḍane ārjave ca |
+| `01.1150` | śānã^ | tejane niśāne ca |
+| `01.1166` | ṛti | jugupsāyāṃ kṛpāyāṃ ca |
 
 ### Tudādi (`06.0001`–`06.0174`)
 
@@ -737,7 +919,3 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `06.0172` | khi\dã | parighāte |
 | `06.0173` | piśã | avayave |
 | `06.0174` | phulã | sañcalane |
-
-## Not Yet Reviewed
-
-- **Bhvādi `01.0801`–`01.1166`:** 248 unglossed roots remaining to review.
