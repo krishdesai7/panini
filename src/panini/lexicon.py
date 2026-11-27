@@ -206,6 +206,7 @@ ENGLISH = {
     "01.0063": "to bind",
     "01.0064": "to bind, fasten",
     "01.0065": "to be powerful",
+    "01.0066": "to split, divide, form a part",
     "01.0068": "to be rough",
     "01.0069": "to blame, censure",
     "01.0070": "to rejoice, thrive",
