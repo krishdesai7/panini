@@ -10,6 +10,8 @@ body { font: 400 var(--fs-18)/1.55 var(--serif); color: var(--ink); margin: 0; }
   --iast: "Panini IAST", "Monaspace Xenon", var(--serif);
   --iast-scale: 0.92;
 }
+/* Match Xenon's lowercase height to Cochineal on the Verbs page. */
+.verbs-page { --iast-scale: 0.83; }
 [lang="sa-Latn"] {
   font-family: var(--iast);
   font-size: calc(var(--iast-scale) * 1em);
