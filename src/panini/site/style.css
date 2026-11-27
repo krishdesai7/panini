@@ -169,7 +169,7 @@ ol.steps > li::before { content: counter(step); color: var(--faint); text-align:
   content: "";
   position: absolute;
   left: 50%;
-  bottom: -0.2em;
+  bottom: 0;
   width: 0.15em;
   height: 0.15em;
   border-radius: 50%;
