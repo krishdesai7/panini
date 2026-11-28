@@ -9,7 +9,7 @@ from panini.lexicon import middle_voice_markers, middle_voice_reason
 from panini.meta import substitute_term
 from panini.model import Coreference, Number, Site, State, Term, TermKind, Time
 from panini.rules.base import Find, Optionality, Rewrite, Rule, dhatu_index, is_pratyaya
-from panini.rules.readings import DIVADI_ASIDE, TUDADI_ASIDE
+from panini.rules.readings import DIVADI_ASIDE, HISTORY, TUDADI_ASIDE
 from panini.translit import slp1_to_iast
 
 PADA_TAGS = ("parasmaipada", "ātmanepada")
@@ -126,6 +126,20 @@ R_1_3_12 = Rule(
         "taking {middle|ātmanepada} endings; 3.4.78 will choose from that set"
     ),
 )
+
+
+def _note_1372(st: State, _site: Site) -> str:
+    reason = (
+        "the root's marker vowel is {falling-pitched|svarita}"
+        if _root(st).has_tag("svaritet")
+        else "the root is marked ñ"
+    )
+    return (
+        f"{reason} and the fruit of the action goes to the agent, so l is classed as taking "
+        "{middle|ātmanepada} endings. 3.4.78 will choose from that set"
+    )
+
+
 R_1_3_72 = Rule(
     "1.3.72",
     _pada_find(
@@ -136,10 +150,7 @@ R_1_3_72 = Rule(
     ),
     _tag_pada("ātmanepada", "1.3.72"),
     blocks=("1.3.78",),
-    note=lambda st, site: (
-        "the root's marker vowel is {falling-pitched|svarita} (or it is marked ñ) and the fruit of the action goes "
-        "to the agent, so l is classed as taking {middle|ātmanepada} endings; 3.4.78 will choose from that set"
-    ),
+    note=_note_1372,
 )
 R_1_3_78 = Rule(
     "1.3.78",
@@ -314,6 +325,7 @@ R_3_1_70 = Rule(
     blocks=("3.1.68",),
     optional=Optionality.VA,
     note=lambda st, site: f"{slp1_to_iast(_root(st).text)} can take either śyan or śap",
+    history=lambda st, site: HISTORY.get(_root(st).upadesha),
 )
 R_3_1_71 = Rule(
     "3.1.71",

@@ -3,7 +3,7 @@
 import pytest
 
 from panini.engine import derive
-from panini.lexicon import ROOTS, lookup_root
+from panini.lexicon import FEATURED, ROOTS, lookup_root
 from panini.request import availability, parse_request
 
 
@@ -14,6 +14,21 @@ def test_divadi_lexicon() -> None:
     assert root.upadesha == "divu~"
     assert sum(code.startswith("04.") for code in ROOTS) == 161
     assert ROOTS["04.0025"].name == "jṝ"
+
+
+def test_divadi_showcase_roots_have_english_glosses() -> None:
+    roots = [ROOTS[code] for code in FEATURED if code.startswith("04.")]
+    assert [root.name for root in roots] == [
+        "div",
+        "jṝ",
+        "cho",
+        "jan",
+        "rañj",
+        "vyadh",
+        "klam",
+        "mid",
+    ]
+    assert all(root.meaning_kind == "english" for root in roots)
 
 
 def test_div_trace() -> None:
@@ -30,6 +45,20 @@ def test_div_trace() -> None:
     )
     lengthening = next(step for step in d.steps if "8.2.77" in step.rule_ids)
     assert [term.iast() for term in lengthening.after] == ["dīv", "ya", "ti"]
+    assert lengthening.note is not None
+    assert "[[i → ī]]" in lengthening.note
+    assert "[[v]]" in lengthening.note
+    assert "[[y]]" in lengthening.note
+    assert lengthening.history is not None
+    assert "Ṛgveda 10.34.13" in lengthening.history
+
+
+def test_ranj_voice_step_cites_its_actual_marker() -> None:
+    d = derive(parse_request("04.0063", "laṭ", 3, "sg", "middle"))
+    step = next(step for step in d.steps if "1.3.72" in step.rule_ids)
+    assert step.note is not None
+    assert "{falling-pitched|svarita}" in step.note
+    assert "marked ñ" not in step.note
 
 
 @pytest.mark.parametrize(

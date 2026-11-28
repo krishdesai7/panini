@@ -117,6 +117,9 @@ _STRONG = (
 )
 _CARRIER_L = "carrier vowel: only there to make the l pronounceable"
 _AUGMENT = "ṭ: the augment goes at the beginning of what it is added to (1.1.46)"
+_PRESENT_PARTICIPLE = (
+    "ñi: allows a kta participle with present meaning (3.2.187), e.g. minna"
+)
 MARKER_NOTES: dict[str, str] = {
     "lãṭ|ṭ": "primary endings: the ṭ-marked lakāras, laṭ (present), liṭ (perfect), luṭ and lṛṭ "
     "(futures), leṭ (Vedic subjunctive) and loṭ (imperative), take middle endings in -e (3.4.79; "
@@ -130,6 +133,10 @@ MARKER_NOTES: dict[str, str] = {
     "(1.3.3); it also carries the root's pitch, here neither low nor falling, so the root "
     "is active (1.3.78)",
     "edhã|ã": "low-pitched (anudātta) marker vowel: the root takes only middle endings (1.3.12)",
+    "janī̃|ī̃": "ī̃ is low-pitched (anudātta), so jan takes middle endings (1.3.12)",
+    "ranjã|ã": "ã is falling-pitched (svarita), so rañj takes middle endings when the action benefits the agent (1.3.72)",
+    "ñimidā̃|ñ": _PRESENT_PARTICIPLE,
+    "ñimidā̃|i": _PRESENT_PARTICIPLE,
     "ḍupacãṣ|ã": "falling-pitched (svarita) marker vowel: the root takes both voices, the middle "
     "when the action benefits the agent (1.3.72)",
     "ḍupacãṣ|ḍ": "ḍu: the root forms nouns in -trima (3.3.88), e.g. paktrima",

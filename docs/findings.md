@@ -514,3 +514,42 @@ entries named in 3.1.70 retain their existing availability notices.
 The source distinguishes the two _iṣ_ entries. Divādi _iṣa_ gives _iṣyati_,
 while bhvādi _iṣu_ gives _icchati_ under 7.3.77. Dhātupāṭha codes select the
 intended entry where a citation name is shared.
+
+### Divādi showcase audit
+
+The explorer features eight roots. The representative traces below were read
+step by step, from the taught root and voice markers through stem formation,
+ending changes, and tripādī sandhi. The full showcase check compared all 162
+available laṭ and laṅ requests against the Vidyut reference and checked
+continuity across 4,316 recorded steps. All 18 forms in the alternate _śap_
+branch of _klam_ were also derived directly.
+
+| Root | Representative forms | What to look for |
+| --- | --- | --- |
+| _div_ (04.0001) | _dīvyati_, _dīvyanti_, _adīvyat_ | 1.1.5 blocks guṇa after _śyan_ is classified. 8.2.77 later gives _dīv_ before _y_. |
+| _jṝ_ (04.0025) | _jīryati_ | The taught _ṣ_ is a marker. 7.1.100 gives _jir_, and 8.2.77 lengthens its _i_ before _y_. |
+| _cho_ (04.0041) | _chyati_, _acchyat_ | 7.3.71 deletes _o_. In the imperfect, _aṭ_ supplies a short vowel before _ch_, triggering _tuk_ under 6.1.73. The resulting _t + ch_ becomes _cch_ under 8.4.40. |
+| _jan_ (04.0044) | _jāyate_, _jāyete_ | The low-pitched nasal marker licenses middle endings. 7.3.79 replaces the whole root with _jā_. In the dual, the ending starts as _ātām_ and goes through _āte_ before the vowel changes at the stem boundary. |
+| _rañj_ (04.0063) | _rajyati_, _rajyate_ | The falling-pitched nasal marker accounts for the middle option under 1.3.72. The taught stem is written _ranj_ in the trace. Both voices lose its _n_ under 6.4.24. |
+| _vyadh_ (04.0078) | _vidhyati_ | 6.1.16 first makes _viadh_. The adjacent vowels merge inside the root under 6.1.108, leaving _vidh_. |
+| _klam_ (04.0104) | _klāmyati_, _klāmati_, _aklāmyam_, _aklāmam_ | 3.1.70 offers two stems. 7.3.74 lengthens _klam_ in the _śyan_ branch, and 7.3.75 does so in the _śap_ branch. |
+| _mid_ (04.0158) | _medyati_ | 1.3.5 reads initial _ñi_ as a marker. 7.3.82 allows full grade before _śyan_ even after 1.2.4 gives the suffix effective _ṅ_ marking. |
+
+The imperfect of _rañj_ displays the engine's existing 6.4.22 warning
+because both nasal deletion (6.4.24) and augment insertion (6.4.71) are
+in the ābhīya section. One deletes a sound inside the root and the other
+adds an augment before it. Either order gives the same form.
+
+The asides for _div_, _jṝ_, and _jan_ refer to _dīvyaḥ_, _jūryati_,
+and _jāyate_ in the Ṛgveda. The note for _rañj_ compares Pāli _rajjati_.
+The forms _vivyādha_ and _caklame_ and the noun _médas_ come from
+Whitney's surveys of the respective roots. The Kāśikā gives prefixed
+_avacchyati_ for the _o_-deletion rule and uses _minna_ to illustrate the
+present meaning licensed by the marker _ñi_.
+[Ṛgveda 10.34.13](https://lrc.la.utexas.edu/books/rigveda/RV10),
+[1.128.2](https://lrc.la.utexas.edu/books/rigveda/RV01),
+[6.7.3](https://lrc.la.utexas.edu/books/rigveda/RV06),
+[Cūḷaniddesa 8](https://suttacentral.net/cnd8/pli/ms),
+[Whitney, Roots, Verb-Forms, and Primary Derivatives](https://gretil.sub.uni-goettingen.de/gretil_elib/Whi885__Whitney_Roots-ACCENTED.pdf),
+[Kāśikā on 7.3.71](https://sanskritdocuments.org/~sanskrit/learning_tools/ashtadhyayi/vyakhya/7/7.3.71.htm),
+[Kāśikā on 3.2.187](https://sanskritdocuments.org/~sanskrit/learning_tools/ashtadhyayi/vyakhya/3/3.2.187.htm).

@@ -262,6 +262,10 @@ gloss = "To denote past time not of today, laṅ is added to a root (as an affix
 text = "vartamāne laṭ"
 gloss = "To denote present (ongoing) time, laṭ is added to a root (as an affix, 3.1.1, placed after it, 3.1.2, after a root, 3.1.91)."
 
+["3.2.187"]
+text = "ñītaḥ ktaḥ"
+gloss = "After a root marked with [[ñi]], the participial suffix [[kta]] can express present time."
+
 ["3.4.77"]
 text = "lasya"
 gloss = "(Heading) In place of l, the general tense/mood affix:"

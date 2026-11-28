@@ -518,11 +518,12 @@ citations = [
 
 [articles."3.1.70".related]
 "3.1.69" = "Normally prescribes [[śyan]] for divādi roots."
-"7.3.74" = "Lengthens [[bhram]] when [[śyan]] is chosen."
+"7.3.74" = "Lengthens [[klam]] when [[śyan]] is chosen."
+"7.3.75" = "Lengthens [[klam]] in the [[śap]] branch."
 
 [[articles."3.1.70".examples]]
-request = { root = "04.0102", tense = "laṭ", person = 3, number = "sg", voice = "active" }
-note = "The preferred stem gives [[bhrāmyati]]. The [[śap]] branch gives [[bhramati]]."
+request = { root = "04.0104", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The preferred stem gives [[klāmyati]]. The [[śap]] branch also lengthens the root, giving [[klāmati]]."
 
 [articles."3.1.71"]
 kind = "operation"
@@ -828,6 +829,10 @@ citations = [
 request = { root = "06.0149", tense = "laṭ", person = 3, number = "sg", voice = "active" }
 note = "Before [[śa]], the [[r]] of [[prach]] becomes [[ṛ]]. This step gives [[pṛach]], with two adjacent vowels still inside the root."
 
+[[articles."6.1.16".examples]]
+request = { root = "04.0078", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "Before [[śyan]], the [[y]] of [[vyadh]] becomes [[i]], leaving [[viadh]]. The next step merges the two vowels."
+
 [articles."6.1.73"]
 kind = "operation"
 explanation = """
@@ -946,6 +951,10 @@ citations = [
 request = { root = "06.0149", tense = "laṭ", person = 3, number = "sg", voice = "active" }
 note = "The trace has already inserted [[tuk]], so the root is [[pṛatch]]. The vowels [[ṛ]] and [[a]] merge as [[ṛ]], giving [[pṛtch]]. The suffix [[a]] stays in place."
 
+[[articles."6.1.108".examples]]
+request = { root = "04.0078", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The new [[i]] and the following [[a]] merge as [[i]], giving [[vidh]]. General full grade is blocked before [[śyan]], so the result is [[vidhyati]]."
+
 [articles."6.4.24"]
 kind = "operation"
 explanation = """
@@ -968,6 +977,10 @@ citations = [
 [[articles."6.4.24".examples]]
 request = { root = "06.0031", tense = "laṭ", person = 3, number = "sg", voice = "active" }
 note = "The trace writes the taught nasal as [[n]] at this stage. It drops out before [[śa]], yielding [[tṛph]] until the next step inserts [[num]]."
+
+[[articles."6.4.24".examples]]
+request = { root = "04.0063", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
+note = "The taught [[ranj]] loses its [[n]] before [[śyan]]. The middle form [[rajyate]] shares this stem with active [[rajyati]]."
 
 [articles."6.4.71"]
 kind = "operation"
@@ -1191,10 +1204,16 @@ citations = [
 
 [articles."7.3.71".related]
 "3.1.69" = "Introduces [[śyan]] after the divādi roots."
+"6.1.73" = "Adds [[tuk]] between the past augment's short [[a]] and the initial [[ch]]."
+"8.4.40" = "Changes that [[t]] to [[c]] beside [[ch]]."
 
 [[articles."7.3.71".examples]]
-request = { root = "04.0040", tense = "laṭ", person = 3, number = "sg", voice = "active" }
-note = "The [[o]] of [[śo]] drops before [[ya]], giving [[śyati]]."
+request = { root = "04.0041", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The [[o]] of [[cho]] drops before [[ya]], giving [[chyati]]."
+
+[[articles."7.3.71".examples]]
+request = { root = "04.0041", tense = "laṅ", person = 3, number = "sg", voice = "active" }
+note = "The deletion also applies in the imperfect. The past augment supplies the short [[a]] that triggers [[tuk]], and 8.4.40 gives [[cch]] in [[acchyat]]."
 
 [articles."7.3.74"]
 kind = "operation"
@@ -1214,8 +1233,8 @@ citations = [
 "7.3.75" = "Also accounts for [[klam]] lengthening in the [[śap]] branch."
 
 [[articles."7.3.74".examples]]
-request = { root = "04.0098", tense = "laṭ", person = 3, number = "sg", voice = "active" }
-note = "[[Śam]] becomes [[śām]] before [[ya]], giving [[śāmyati]]."
+request = { root = "04.0104", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "[[Klam]] becomes [[klām]] before [[ya]], giving [[klāmyati]]."
 
 [articles."7.3.79"]
 kind = "operation"

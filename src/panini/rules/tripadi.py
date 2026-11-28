@@ -9,6 +9,7 @@ lazy from collections.abc import Iterator
 from panini.edits import DeleteSounds, ReplaceSounds
 from panini.model import Site, Sound, State, TermKind
 from panini.rules.base import Optionality, Rule
+from panini.rules.readings import HISTORY
 from panini.sounds import is_vowel, pratyahara
 from panini.translit import slp1_to_iast
 
@@ -225,14 +226,24 @@ def _lengthen_ik(st: State, site: Site) -> tuple[ReplaceSounds]:
     return _replace(sp.term, sp.start, _DIRGHA[st.terms[sp.term].sounds[sp.start].char])
 
 
+def _note_8277(st: State, site: Site) -> str:
+    sp = site.spans[0]
+    root = st.terms[sp.term]
+    vowel = root.sounds[sp.start].char
+    following = next(char for i, _, char in word_sounds(st) if i > sp.term)
+    return (
+        f"[[{slp1_to_iast(vowel)} → {slp1_to_iast(_DIRGHA[vowel])}]] before "
+        f"the root's final [[{slp1_to_iast(root.antya or '')}]], since the root is followed "
+        f"by the {{consonant|hal}} [[{slp1_to_iast(following)}]]"
+    )
+
+
 R_8_2_77 = Rule(
     "8.2.77",
     _find_8277,
     _lengthen_ik,
-    note=lambda st, site: (
-        "a {close syllabic|ik} before final r or v of the {root|dhātu} lengthens "
-        "when a {consonant|hal} follows the root"
-    ),
+    note=_note_8277,
+    history=lambda st, site: HISTORY.get(st.terms[site.spans[0].term].upadesha),
 )
 
 

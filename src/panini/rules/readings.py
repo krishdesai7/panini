@@ -547,7 +547,7 @@ DIVADI_ASIDE = Aside(
     "(accent is not shown in the derived forms)"
 )
 
-# Historical asides for the substituted present stems (7.3.77, 7.3.78), keyed by upadeśa.
+# Historical asides keyed by upadeśa, attached to the relevant stem-building steps.
 HISTORY: dict[str, Aside] = {
     "pA": Aside(f"{REDUPLICATED}, cf. Latin bibit", ("bibit",)),
     "GrA": Aside(REDUPLICATED),
@@ -559,4 +559,20 @@ HISTORY: dict[str, Aside] = {
     "dAR": Aside("a different root, yam ‘hold out’"),
     "f": Aside(SK_PRESENT),
     "gamx~": Aside(f"{SK_PRESENT}, cf. Greek báskō", ("báskō",)),
+    "divu~": Aside(
+        "Ṛgveda 10.34.13 uses dīvyaḥ in a warning against gambling with dice"
+    ),
+    "jFz": Aside("Ṛgveda 1.128.2 has the variant jūryati, with ū before r"),
+    "Co": Aside(
+        "the Kāśikā illustrates this deletion with prefixed avacchyati ‘cuts off’"
+    ),
+    "janI~": Aside("in Ṛgveda 6.7.3, jāyate describes the poet being born from Agni"),
+    "ranja~": Aside(
+        "compare Pāli rajjati ‘becomes attached’, with jj where Sanskrit has jy"
+    ),
+    "vyaDa~": Aside(
+        "compare the attested perfect vivyādha, which retains the cluster vy in vyādh-"
+    ),
+    "klamu~": Aside("compare Classical caklame, a perfect with short a in the root"),
+    "YimidA~": Aside("compare Vedic médas ‘fat’, from the same root"),
 }

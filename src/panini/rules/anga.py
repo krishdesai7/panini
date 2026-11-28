@@ -301,7 +301,11 @@ R_7_3_71 = Rule(
     "7.3.71",
     _find_7371,
     lambda st, site: (DeleteSounds(site.spans[0].term, (site.spans[0].start,)),),
-    note=lambda st, site: "the final [[o]] of the base is dropped before [[śyan]]",
+    note=lambda st, site: (
+        f"the final [[o]] of [[{slp1_to_iast(st.terms[site.spans[0].term].text)}]] "
+        "is dropped before [[śyan]]"
+    ),
+    history=lambda st, site: HISTORY.get(st.terms[site.spans[0].term].upadesha),
 )
 
 
@@ -628,6 +632,7 @@ R_7_3_79 = Rule(
     note=lambda st, site: (
         "the divādi root [[jan]] becomes [[jā]] before an affix marked ś"
     ),
+    history=lambda st, site: HISTORY.get(st.terms[site.spans[0].term].upadesha),
 )
 
 
@@ -652,6 +657,7 @@ R_7_3_82 = Rule(
     note=lambda st, site: (
         "[[mid]] takes {full grade|guṇa} before an affix marked ś, overriding 1.1.5"
     ),
+    history=lambda st, site: HISTORY.get(st.terms[site.spans[0].term].upadesha),
     operation="guṇa",
 )
 
@@ -724,6 +730,7 @@ R_6_4_24 = Rule(
         f"{citation_name(st.terms[site.spans[0].term].upadesha)} is not marked with i, so its "
         "{penultimate|upadhā} n is dropped before an affix marked ṅ (or counting as such)"
     ),
+    history=lambda st, site: HISTORY.get(st.terms[site.spans[0].term].upadesha),
 )
 
 
@@ -966,6 +973,7 @@ R_6_1_108 = Rule(
         f"{slp1_to_iast(st.terms[site.spans[0].term].sounds[site.spans[0].start].char)} merges with "
         "it into that vowel (one sound replaces both, 6.1.84)"
     ),
+    history=lambda st, site: HISTORY.get(st.terms[site.spans[0].term].upadesha),
 )
 
 
