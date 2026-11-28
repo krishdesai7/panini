@@ -373,6 +373,8 @@ ENGLISH = {
     "01.0242": "to be heedless, neglect",
     "01.0243": "to glean",
     "01.0244": "to shine, cease, abandon",
+    "01.0245": "to glide, sweep, wander",
+    "01.0246": "to glide, sweep, wander",
     "01.0247": "to wander, roam",
     "01.0251": "to go, move",
     "01.0252": "to go, move",
