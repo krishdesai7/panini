@@ -310,6 +310,7 @@ ENGLISH = {
     "01.0174": "to go, move",
     "01.0175": "to give up, desert",
     "01.0176": "to abandon, quit, exclude, set aside",
+    "01.0177": "to leave, abandon",
     "01.0178": "to leave, abandon",
     "01.0180": "to laugh, deride",
     "01.0183": "to adorn, decorate",
