@@ -399,6 +399,8 @@ ENGLISH = {
     "01.0270": "to sound indistinctly",
     "01.0271": "to roast, fry",
     "01.0272": "to blame, censure, traduce, roast, fry",
+    "01.0273": "to blame, censure, roast, fry",
+    "01.0274": "to blame, censure, roast, fry",
     "01.0279": "to sound, roar, be drunk",
     "01.0280": "to sound, sound in a particular way",
     "01.0285": "to go, move",
