@@ -367,6 +367,7 @@ ENGLISH = {
     "01.0236": "to wish, desire",
     "01.0237": "to lengthen, stretch, extend, make straight",
     "01.0238": "to be ashamed",
+    "01.0239": "to be crooked, deceive, escape",
     "01.0240": "to faint, swoon",
     "01.0242": "to be heedless, neglect",
     "01.0243": "to glean",
