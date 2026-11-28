@@ -349,6 +349,7 @@ ENGLISH = {
     "01.0218": "to go",
     "01.0219": "to go, contract",
     "01.0220": "to go, move",
+    "01.0221": "to go to rest, sink",
     "01.0222": "to go, move",
     "01.0223": "to go to rest, sink",
     "01.0224": "to steal, rob, go",
