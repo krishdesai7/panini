@@ -1,15 +1,15 @@
 # Root Glossing Status
 
 Tracks which Dhātupāṭha roots have English glosses in `src/panini/lexicon.py` (`ENGLISH`),
-and which were reviewed (including via UChicago DSAL Apte/Macdonell) and intentionally left with their traditional *artha*.
+and which were reviewed (via UChicago DSAL Apte/Macdonell and Cologne Monier-Williams) and intentionally left with their traditional *artha*.
 
 ## Summary
 
 | Section | Total | Glossed | Reviewed & left unglossed | Not yet reviewed |
 | --- | ---: | ---: | ---: | ---: |
-| Bhvādi (`01.*`) | 1156 | 1056 | 100 | 0 |
-| Tudādi (`06.*`) | 174 | 158 | 16 | 0 |
-| **Total** | **1330** | **1214** | **116** | **0** |
+| Bhvādi (`01.*`) | 1156 | 1103 | 53 | 0 |
+| Tudādi (`06.*`) | 174 | 169 | 5 | 0 |
+| **Total** | **1330** | **1272** | **58** | **0** |
 
 - All `FEATURED` roots (23) are glossed.
 - Both Bhvādi (`01.0001`–`01.1166`) and Tudādi (`06.0001`–`06.0174`) are fully reviewed.
@@ -31,60 +31,28 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | --- | --- | --- |
 | `01.0160` | śvelṛ̃ | calane |
 | `01.0166` | kharkhã | hasane |
-| `01.0171` | bharbã | gatau |
-| `01.0172` | trakhã | gatau |
-| `01.0173` | trikhĩ | gatau |
 | `01.0179` | ghaghã | hasane |
 | `01.0181` | varbã | gatau |
-| `01.0182` | babhrã | gatau |
 | `01.0185` | majã | śabde |
 | `01.0206` | kāḍṛ̃\ | anādare |
 | `01.0255` | bhṛṣũ | saṅgharṣe |
-| `01.0311` | sphuḍĩ\ | vikasane |
 | `01.0317` | khaḍĩ\ | manthe |
 | `01.0356` | hiṭã | ākrośe |
-| `01.0364` | muḍã | mardane |
 | `01.0365` | pruḍã | mardane vimardane |
-| `01.0367` | puḍã | mardane |
 | `01.0375` | ruḍĩ | steye |
-| `01.0376` | luḍĩ | steye |
-| `01.0391` | ūṭhã | upaghāte |
 | `01.0396` | śūṭhã | gatipratighāte |
 | `01.0432` | hepṛ̃\ | gatau |
 | `01.0433` | dhepṛ̃\ | gatau |
-| `01.0436` | rabĩ\ | śabde |
-| `01.0445` | lauḍṛ̃ | unmāde |
-| `01.0470` | tupã | hiṃsāyām |
-| `01.0471` | tunpã | hiṃsāyām |
-| `01.0474` | tuphã | hiṃsāyām |
-| `01.0475` | tunphã | hiṃsāyām |
-| `01.0483` | larbã | gatau |
-| `01.0484` | barbã | gatau |
-| `01.0487` | kharbã | gatau |
-| `01.0488` | garbã | gatau |
-| `01.0492` | kubĩ | chādane ācchādane ca |
 | `01.0498` | ṣibhũ | hiṃsāyām |
 | `01.0499` | ṣinbhũ | hiṃsāyām |
-| `01.0500` | śubhã | bhāṣaṇe bhāsane hiṃsāyāṃ ca |
-| `01.0527` | paiṇṛ̃ | gatipreraṇaśleṣaṇeṣu |
-| `01.0528` | praiṇṛ̃ | gatipreraṇaśleṣaṇeṣu |
-| `01.0530` | baṇã | śabde |
 | `01.0535` | ṣaṇã | sambhaktau |
 | `01.0555` | yayã\ | gatau |
-| `01.0611` | cillã | śaithilye bhāvakaraṇe ca |
-| `01.0613` | tillã | gatau |
 | `01.0620` | cellã | calane |
-| `01.0648` | kṣivũ | nirasane |
 | `01.0649` | kṣevũ | nirasane |
-| `01.0673` | ṇivĩ | sevane secane saṃsrane ca |
 | `01.0675` | hivĩ | prīṇane |
 | `01.0677` | dhivĩ | prīṇane |
-| `01.0681` | dhavĩ | gatau |
 | `01.0682` | kṛvĩ | gatau hiṃsākaraṇayośca |
 | `01.0697` | varṣã\ | snehane |
-| `01.0726` | balhã\ | prādhānye |
-| `01.0727` | varhã\ | paribhāṣaṇahiṃsācchādaneṣu |
-| `01.0730` | vehṛ̃\ | prayatne |
 | `01.0732` | bāhṛ̃\ | prayatne |
 | `01.0739` | ghaṣã\ | kāntikaraṇe |
 | `01.0748` | trakṣã | gatau |
@@ -95,36 +63,21 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `01.0764` | dhrākṣĩ | kāṅkṣāyām ghoravāśite ca |
 | `01.0765` | dhvākṣĩ | kāṅkṣāyām ghoravāśite ca |
 | `01.0778` | gluhū̃^ | grahaṇe |
-| `01.0796` | muṣã | hiṃsāyām |
-| `01.0815` | jharjhã | paribhāṣaṇahiṃsātarjaneṣu |
 | `01.0820` | piśṛ̃ | gatau |
 | `01.0821` | peśṛ̃ | gatau |
-| `01.0839` | duhĩr | ardane |
 | `01.0852` | vṛhã | vṛddhau |
-| `01.0856` | tubhã\ | hiṃsāyām |
-| `01.0870` | prasã\ | vistāre |
 | `01.0877` | vṛhĩ | vṛddhau śabde ca |
 | `01.0883` | kladã\ | vaiklavye |
 | `01.0899` | ṣṭagẽ | saṃvaraṇe |
-| `01.0911` | knathã | hiṃsāyām |
-| `01.0914` | canã | hiṃsāyām |
 | `01.0923` | jñā | māraṇatoṣaṇaniśāmaneṣu |
-| `01.0925` | chadã | ūrjane |
 | `01.0927` | madī̃ | harṣaglepanayoḥ |
 | `01.0929` | śamõ | darśane |
 | `01.0945` | rugĩ | varjane |
 | `01.0949` | biḍã | ākrośe |
 | `01.0980` | kṣalã | sañcalane |
-| `01.1007` | medṛ̃^ | medhāhiṃsanayoḥ saṅgame ca |
-| `01.1010` | midhṛ̃^ | medhāhiṃsanayoḥ |
-| `01.1011` | medhṛ̃^ | medhāhiṃsanayoḥ saṅgame ca |
 | `01.1022` | cīpṛ̃^ | ādānasaṃvaraṇayoḥ |
 | `01.1029` | asã^ | gatidīptyādāneṣu |
-| `01.1038` | bhlakṣã^ | ādānasaṃvaraṇayoḥ |
-| `01.1060` | khai\ | khadane |
-| `01.1094` | du\ | gatau |
 | `01.1103` | ku\ṅ | śabde |
-| `01.1115` | dhṛ\ṅ | avabandhane vidhvaṃsane ca |
 | `01.1133` | ñiṣvidā̃ | avyakte śabde |
 | `01.1166` | ṛti | jugupsāyāṃ kṛpāyāṃ ca |
 
@@ -132,19 +85,8 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 
 | Code | Upadeśa | Traditional *artha* |
 | --- | --- | --- |
-| `06.0020` | jharjhã | paribhāṣaṇabhartsanayoḥ |
 | `06.0029` | ṛhã | katthanayuddhanindāhiṃsādāneṣu |
-| `06.0030` | tṛphã | tṛptau |
-| `06.0031` | tṛnphã | tṛptau |
-| `06.0033` | tunpã | hiṃsāyām |
-| `06.0034` | tuphã | hiṃsāyām |
-| `06.0035` | tunphã | hiṃsāyām |
 | `06.0037` | stṛnhū̃ | hiṃsāyām |
-| `06.0083` | calã | vilasane vikasane ca |
-| `06.0096` | gujã | śabde |
-| `06.0107` | juṭã | bandhane |
 | `06.0112` | kṛḍã | ghanatve |
 | `06.0119` | khuḍã | saṃvaraṇe |
-| `06.0124` | sphalã | sañcalane |
-| `06.0129` | bhṛḍã | nimajjane |
 | `06.0174` | phulã | sañcalane |
