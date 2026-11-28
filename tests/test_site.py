@@ -518,6 +518,16 @@ def test_tudadi_root_entry_has_its_class_label_and_tip() -> None:
     assert "first gaṇa" in entries["01.0001"]["class_tip"]
 
 
+def test_divadi_explorer_shows_the_class_and_derived_form() -> None:
+    data = site_data(["04.0001"], embed_all_roots=False)
+    (div,) = data["roots"]
+    assert div["gana"] == "divādi"
+    assert div["class_label"] == "class 4 · thematic, -ya-"
+    assert "fourth gaṇa" in div["class_tip"]
+    assert data["derivations"]["04.0001|laṭ|P|3|sg"]["result"] == "dīvyati"
+    assert "6.1.197" in data["markers"]["śyan|n"]
+
+
 def test_app_uses_the_class_tip_from_the_data() -> None:
     from panini.site import build
 

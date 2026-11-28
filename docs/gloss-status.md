@@ -8,10 +8,11 @@ and which were reviewed (via UChicago DSAL Apte/Macdonell and Cologne Monier-Wil
 | Section | Total | Glossed | Reviewed & left unglossed | Not yet reviewed |
 | --- | ---: | ---: | ---: | ---: |
 | Bhvādi (`01.*`) | 1156 | 1103 | 53 | 0 |
+| Divādi (`04.*`) | 161 | 11 | 0 | 150 |
 | Tudādi (`06.*`) | 174 | 169 | 5 | 0 |
-| **Total** | **1330** | **1272** | **58** | **0** |
+| **Total** | **1491** | **1283** | **58** | **150** |
 
-- All `FEATURED` roots (23) are glossed.
+- All `FEATURED` roots have English glosses. The divādi glosses translate the artha of the featured entries.
 - Both Bhvādi (`01.0001`–`01.1166`) and Tudādi (`06.0001`–`06.0174`) are fully reviewed.
 
 ## Left Unglossed to Respect Tests

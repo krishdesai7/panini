@@ -65489,6 +65489,9220 @@
  "01.1165|laṭ|P|3|sg": [
   "śvayati"
  ],
+ "04.0001|laṅ|P|1|du": [
+  "adīvyāva"
+ ],
+ "04.0001|laṅ|P|1|pl": [
+  "adīvyāma"
+ ],
+ "04.0001|laṅ|P|1|sg": [
+  "adīvyam"
+ ],
+ "04.0001|laṅ|P|2|du": [
+  "adīvyatam"
+ ],
+ "04.0001|laṅ|P|2|pl": [
+  "adīvyata"
+ ],
+ "04.0001|laṅ|P|2|sg": [
+  "adīvyaḥ"
+ ],
+ "04.0001|laṅ|P|3|du": [
+  "adīvyatām"
+ ],
+ "04.0001|laṅ|P|3|pl": [
+  "adīvyan"
+ ],
+ "04.0001|laṅ|P|3|sg": [
+  "adīvyat",
+  "adīvyad"
+ ],
+ "04.0001|laṭ|P|1|du": [
+  "dīvyāvaḥ"
+ ],
+ "04.0001|laṭ|P|1|pl": [
+  "dīvyāmaḥ"
+ ],
+ "04.0001|laṭ|P|1|sg": [
+  "dīvyāmi"
+ ],
+ "04.0001|laṭ|P|2|du": [
+  "dīvyathaḥ"
+ ],
+ "04.0001|laṭ|P|2|pl": [
+  "dīvyatha"
+ ],
+ "04.0001|laṭ|P|2|sg": [
+  "dīvyasi"
+ ],
+ "04.0001|laṭ|P|3|du": [
+  "dīvyataḥ"
+ ],
+ "04.0001|laṭ|P|3|pl": [
+  "dīvyanti"
+ ],
+ "04.0001|laṭ|P|3|sg": [
+  "dīvyati"
+ ],
+ "04.0002|laṅ|P|1|du": [
+  "asīvyāva"
+ ],
+ "04.0002|laṅ|P|1|pl": [
+  "asīvyāma"
+ ],
+ "04.0002|laṅ|P|1|sg": [
+  "asīvyam"
+ ],
+ "04.0002|laṅ|P|2|du": [
+  "asīvyatam"
+ ],
+ "04.0002|laṅ|P|2|pl": [
+  "asīvyata"
+ ],
+ "04.0002|laṅ|P|2|sg": [
+  "asīvyaḥ"
+ ],
+ "04.0002|laṅ|P|3|du": [
+  "asīvyatām"
+ ],
+ "04.0002|laṅ|P|3|pl": [
+  "asīvyan"
+ ],
+ "04.0002|laṅ|P|3|sg": [
+  "asīvyat",
+  "asīvyad"
+ ],
+ "04.0002|laṭ|P|1|du": [
+  "sīvyāvaḥ"
+ ],
+ "04.0002|laṭ|P|1|pl": [
+  "sīvyāmaḥ"
+ ],
+ "04.0002|laṭ|P|1|sg": [
+  "sīvyāmi"
+ ],
+ "04.0002|laṭ|P|2|du": [
+  "sīvyathaḥ"
+ ],
+ "04.0002|laṭ|P|2|pl": [
+  "sīvyatha"
+ ],
+ "04.0002|laṭ|P|2|sg": [
+  "sīvyasi"
+ ],
+ "04.0002|laṭ|P|3|du": [
+  "sīvyataḥ"
+ ],
+ "04.0002|laṭ|P|3|pl": [
+  "sīvyanti"
+ ],
+ "04.0002|laṭ|P|3|sg": [
+  "sīvyati"
+ ],
+ "04.0003|laṅ|P|1|du": [
+  "asrīvyāva"
+ ],
+ "04.0003|laṅ|P|1|pl": [
+  "asrīvyāma"
+ ],
+ "04.0003|laṅ|P|1|sg": [
+  "asrīvyam"
+ ],
+ "04.0003|laṅ|P|2|du": [
+  "asrīvyatam"
+ ],
+ "04.0003|laṅ|P|2|pl": [
+  "asrīvyata"
+ ],
+ "04.0003|laṅ|P|2|sg": [
+  "asrīvyaḥ"
+ ],
+ "04.0003|laṅ|P|3|du": [
+  "asrīvyatām"
+ ],
+ "04.0003|laṅ|P|3|pl": [
+  "asrīvyan"
+ ],
+ "04.0003|laṅ|P|3|sg": [
+  "asrīvyat",
+  "asrīvyad"
+ ],
+ "04.0003|laṭ|P|1|du": [
+  "srīvyāvaḥ"
+ ],
+ "04.0003|laṭ|P|1|pl": [
+  "srīvyāmaḥ"
+ ],
+ "04.0003|laṭ|P|1|sg": [
+  "srīvyāmi"
+ ],
+ "04.0003|laṭ|P|2|du": [
+  "srīvyathaḥ"
+ ],
+ "04.0003|laṭ|P|2|pl": [
+  "srīvyatha"
+ ],
+ "04.0003|laṭ|P|2|sg": [
+  "srīvyasi"
+ ],
+ "04.0003|laṭ|P|3|du": [
+  "srīvyataḥ"
+ ],
+ "04.0003|laṭ|P|3|pl": [
+  "srīvyanti"
+ ],
+ "04.0003|laṭ|P|3|sg": [
+  "srīvyati"
+ ],
+ "04.0004|laṅ|P|1|du": [
+  "aṣṭhīvyāva"
+ ],
+ "04.0004|laṅ|P|1|pl": [
+  "aṣṭhīvyāma"
+ ],
+ "04.0004|laṅ|P|1|sg": [
+  "aṣṭhīvyam"
+ ],
+ "04.0004|laṅ|P|2|du": [
+  "aṣṭhīvyatam"
+ ],
+ "04.0004|laṅ|P|2|pl": [
+  "aṣṭhīvyata"
+ ],
+ "04.0004|laṅ|P|2|sg": [
+  "aṣṭhīvyaḥ"
+ ],
+ "04.0004|laṅ|P|3|du": [
+  "aṣṭhīvyatām"
+ ],
+ "04.0004|laṅ|P|3|pl": [
+  "aṣṭhīvyan"
+ ],
+ "04.0004|laṅ|P|3|sg": [
+  "aṣṭhīvyat",
+  "aṣṭhīvyad"
+ ],
+ "04.0004|laṭ|P|1|du": [
+  "ṣṭhīvyāvaḥ"
+ ],
+ "04.0004|laṭ|P|1|pl": [
+  "ṣṭhīvyāmaḥ"
+ ],
+ "04.0004|laṭ|P|1|sg": [
+  "ṣṭhīvyāmi"
+ ],
+ "04.0004|laṭ|P|2|du": [
+  "ṣṭhīvyathaḥ"
+ ],
+ "04.0004|laṭ|P|2|pl": [
+  "ṣṭhīvyatha"
+ ],
+ "04.0004|laṭ|P|2|sg": [
+  "ṣṭhīvyasi"
+ ],
+ "04.0004|laṭ|P|3|du": [
+  "ṣṭhīvyataḥ"
+ ],
+ "04.0004|laṭ|P|3|pl": [
+  "ṣṭhīvyanti"
+ ],
+ "04.0004|laṭ|P|3|sg": [
+  "ṣṭhīvyati"
+ ],
+ "04.0005|laṅ|P|1|du": [
+  "asnusyāva"
+ ],
+ "04.0005|laṅ|P|1|pl": [
+  "asnusyāma"
+ ],
+ "04.0005|laṅ|P|1|sg": [
+  "asnusyam"
+ ],
+ "04.0005|laṅ|P|2|du": [
+  "asnusyatam"
+ ],
+ "04.0005|laṅ|P|2|pl": [
+  "asnusyata"
+ ],
+ "04.0005|laṅ|P|2|sg": [
+  "asnusyaḥ"
+ ],
+ "04.0005|laṅ|P|3|du": [
+  "asnusyatām"
+ ],
+ "04.0005|laṅ|P|3|pl": [
+  "asnusyan"
+ ],
+ "04.0005|laṅ|P|3|sg": [
+  "asnusyat",
+  "asnusyad"
+ ],
+ "04.0005|laṭ|P|1|du": [
+  "snusyāvaḥ"
+ ],
+ "04.0005|laṭ|P|1|pl": [
+  "snusyāmaḥ"
+ ],
+ "04.0005|laṭ|P|1|sg": [
+  "snusyāmi"
+ ],
+ "04.0005|laṭ|P|2|du": [
+  "snusyathaḥ"
+ ],
+ "04.0005|laṭ|P|2|pl": [
+  "snusyatha"
+ ],
+ "04.0005|laṭ|P|2|sg": [
+  "snusyasi"
+ ],
+ "04.0005|laṭ|P|3|du": [
+  "snusyataḥ"
+ ],
+ "04.0005|laṭ|P|3|pl": [
+  "snusyanti"
+ ],
+ "04.0005|laṭ|P|3|sg": [
+  "snusyati"
+ ],
+ "04.0006|laṅ|P|1|du": [
+  "asnasyāva"
+ ],
+ "04.0006|laṅ|P|1|pl": [
+  "asnasyāma"
+ ],
+ "04.0006|laṅ|P|1|sg": [
+  "asnasyam"
+ ],
+ "04.0006|laṅ|P|2|du": [
+  "asnasyatam"
+ ],
+ "04.0006|laṅ|P|2|pl": [
+  "asnasyata"
+ ],
+ "04.0006|laṅ|P|2|sg": [
+  "asnasyaḥ"
+ ],
+ "04.0006|laṅ|P|3|du": [
+  "asnasyatām"
+ ],
+ "04.0006|laṅ|P|3|pl": [
+  "asnasyan"
+ ],
+ "04.0006|laṅ|P|3|sg": [
+  "asnasyat",
+  "asnasyad"
+ ],
+ "04.0006|laṭ|P|1|du": [
+  "snasyāvaḥ"
+ ],
+ "04.0006|laṭ|P|1|pl": [
+  "snasyāmaḥ"
+ ],
+ "04.0006|laṭ|P|1|sg": [
+  "snasyāmi"
+ ],
+ "04.0006|laṭ|P|2|du": [
+  "snasyathaḥ"
+ ],
+ "04.0006|laṭ|P|2|pl": [
+  "snasyatha"
+ ],
+ "04.0006|laṭ|P|2|sg": [
+  "snasyasi"
+ ],
+ "04.0006|laṭ|P|3|du": [
+  "snasyataḥ"
+ ],
+ "04.0006|laṭ|P|3|pl": [
+  "snasyanti"
+ ],
+ "04.0006|laṭ|P|3|sg": [
+  "snasyati"
+ ],
+ "04.0007|laṅ|P|1|du": [
+  "aknasyāva"
+ ],
+ "04.0007|laṅ|P|1|pl": [
+  "aknasyāma"
+ ],
+ "04.0007|laṅ|P|1|sg": [
+  "aknasyam"
+ ],
+ "04.0007|laṅ|P|2|du": [
+  "aknasyatam"
+ ],
+ "04.0007|laṅ|P|2|pl": [
+  "aknasyata"
+ ],
+ "04.0007|laṅ|P|2|sg": [
+  "aknasyaḥ"
+ ],
+ "04.0007|laṅ|P|3|du": [
+  "aknasyatām"
+ ],
+ "04.0007|laṅ|P|3|pl": [
+  "aknasyan"
+ ],
+ "04.0007|laṅ|P|3|sg": [
+  "aknasyat",
+  "aknasyad"
+ ],
+ "04.0007|laṭ|P|1|du": [
+  "knasyāvaḥ"
+ ],
+ "04.0007|laṭ|P|1|pl": [
+  "knasyāmaḥ"
+ ],
+ "04.0007|laṭ|P|1|sg": [
+  "knasyāmi"
+ ],
+ "04.0007|laṭ|P|2|du": [
+  "knasyathaḥ"
+ ],
+ "04.0007|laṭ|P|2|pl": [
+  "knasyatha"
+ ],
+ "04.0007|laṭ|P|2|sg": [
+  "knasyasi"
+ ],
+ "04.0007|laṭ|P|3|du": [
+  "knasyataḥ"
+ ],
+ "04.0007|laṭ|P|3|pl": [
+  "knasyanti"
+ ],
+ "04.0007|laṭ|P|3|sg": [
+  "knasyati"
+ ],
+ "04.0008|laṅ|P|1|du": [
+  "avyuṣyāva"
+ ],
+ "04.0008|laṅ|P|1|pl": [
+  "avyuṣyāma"
+ ],
+ "04.0008|laṅ|P|1|sg": [
+  "avyuṣyam"
+ ],
+ "04.0008|laṅ|P|2|du": [
+  "avyuṣyatam"
+ ],
+ "04.0008|laṅ|P|2|pl": [
+  "avyuṣyata"
+ ],
+ "04.0008|laṅ|P|2|sg": [
+  "avyuṣyaḥ"
+ ],
+ "04.0008|laṅ|P|3|du": [
+  "avyuṣyatām"
+ ],
+ "04.0008|laṅ|P|3|pl": [
+  "avyuṣyan"
+ ],
+ "04.0008|laṅ|P|3|sg": [
+  "avyuṣyat",
+  "avyuṣyad"
+ ],
+ "04.0008|laṭ|P|1|du": [
+  "vyuṣyāvaḥ"
+ ],
+ "04.0008|laṭ|P|1|pl": [
+  "vyuṣyāmaḥ"
+ ],
+ "04.0008|laṭ|P|1|sg": [
+  "vyuṣyāmi"
+ ],
+ "04.0008|laṭ|P|2|du": [
+  "vyuṣyathaḥ"
+ ],
+ "04.0008|laṭ|P|2|pl": [
+  "vyuṣyatha"
+ ],
+ "04.0008|laṭ|P|2|sg": [
+  "vyuṣyasi"
+ ],
+ "04.0008|laṭ|P|3|du": [
+  "vyuṣyataḥ"
+ ],
+ "04.0008|laṭ|P|3|pl": [
+  "vyuṣyanti"
+ ],
+ "04.0008|laṭ|P|3|sg": [
+  "vyuṣyati"
+ ],
+ "04.0009|laṅ|P|1|du": [
+  "apluṣyāva"
+ ],
+ "04.0009|laṅ|P|1|pl": [
+  "apluṣyāma"
+ ],
+ "04.0009|laṅ|P|1|sg": [
+  "apluṣyam"
+ ],
+ "04.0009|laṅ|P|2|du": [
+  "apluṣyatam"
+ ],
+ "04.0009|laṅ|P|2|pl": [
+  "apluṣyata"
+ ],
+ "04.0009|laṅ|P|2|sg": [
+  "apluṣyaḥ"
+ ],
+ "04.0009|laṅ|P|3|du": [
+  "apluṣyatām"
+ ],
+ "04.0009|laṅ|P|3|pl": [
+  "apluṣyan"
+ ],
+ "04.0009|laṅ|P|3|sg": [
+  "apluṣyat",
+  "apluṣyad"
+ ],
+ "04.0009|laṭ|P|1|du": [
+  "pluṣyāvaḥ"
+ ],
+ "04.0009|laṭ|P|1|pl": [
+  "pluṣyāmaḥ"
+ ],
+ "04.0009|laṭ|P|1|sg": [
+  "pluṣyāmi"
+ ],
+ "04.0009|laṭ|P|2|du": [
+  "pluṣyathaḥ"
+ ],
+ "04.0009|laṭ|P|2|pl": [
+  "pluṣyatha"
+ ],
+ "04.0009|laṭ|P|2|sg": [
+  "pluṣyasi"
+ ],
+ "04.0009|laṭ|P|3|du": [
+  "pluṣyataḥ"
+ ],
+ "04.0009|laṭ|P|3|pl": [
+  "pluṣyanti"
+ ],
+ "04.0009|laṭ|P|3|sg": [
+  "pluṣyati"
+ ],
+ "04.0010|laṅ|P|1|du": [
+  "anṛtyāva"
+ ],
+ "04.0010|laṅ|P|1|pl": [
+  "anṛtyāma"
+ ],
+ "04.0010|laṅ|P|1|sg": [
+  "anṛtyam"
+ ],
+ "04.0010|laṅ|P|2|du": [
+  "anṛtyatam"
+ ],
+ "04.0010|laṅ|P|2|pl": [
+  "anṛtyata"
+ ],
+ "04.0010|laṅ|P|2|sg": [
+  "anṛtyaḥ"
+ ],
+ "04.0010|laṅ|P|3|du": [
+  "anṛtyatām"
+ ],
+ "04.0010|laṅ|P|3|pl": [
+  "anṛtyan"
+ ],
+ "04.0010|laṅ|P|3|sg": [
+  "anṛtyat",
+  "anṛtyad"
+ ],
+ "04.0010|laṭ|P|1|du": [
+  "nṛtyāvaḥ"
+ ],
+ "04.0010|laṭ|P|1|pl": [
+  "nṛtyāmaḥ"
+ ],
+ "04.0010|laṭ|P|1|sg": [
+  "nṛtyāmi"
+ ],
+ "04.0010|laṭ|P|2|du": [
+  "nṛtyathaḥ"
+ ],
+ "04.0010|laṭ|P|2|pl": [
+  "nṛtyatha"
+ ],
+ "04.0010|laṭ|P|2|sg": [
+  "nṛtyasi"
+ ],
+ "04.0010|laṭ|P|3|du": [
+  "nṛtyataḥ"
+ ],
+ "04.0010|laṭ|P|3|pl": [
+  "nṛtyanti"
+ ],
+ "04.0010|laṭ|P|3|sg": [
+  "nṛtyati"
+ ],
+ "04.0011|laṅ|P|1|du": [
+  "atrasyāva",
+  "atrasāva"
+ ],
+ "04.0011|laṅ|P|1|pl": [
+  "atrasyāma",
+  "atrasāma"
+ ],
+ "04.0011|laṅ|P|1|sg": [
+  "atrasyam",
+  "atrasam"
+ ],
+ "04.0011|laṅ|P|2|du": [
+  "atrasyatam",
+  "atrasatam"
+ ],
+ "04.0011|laṅ|P|2|pl": [
+  "atrasyata",
+  "atrasata"
+ ],
+ "04.0011|laṅ|P|2|sg": [
+  "atrasyaḥ",
+  "atrasaḥ"
+ ],
+ "04.0011|laṅ|P|3|du": [
+  "atrasyatām",
+  "atrasatām"
+ ],
+ "04.0011|laṅ|P|3|pl": [
+  "atrasyan",
+  "atrasan"
+ ],
+ "04.0011|laṅ|P|3|sg": [
+  "atrasyat",
+  "atrasyad",
+  "atrasat",
+  "atrasad"
+ ],
+ "04.0011|laṭ|P|1|du": [
+  "trasyāvaḥ",
+  "trasāvaḥ"
+ ],
+ "04.0011|laṭ|P|1|pl": [
+  "trasyāmaḥ",
+  "trasāmaḥ"
+ ],
+ "04.0011|laṭ|P|1|sg": [
+  "trasyāmi",
+  "trasāmi"
+ ],
+ "04.0011|laṭ|P|2|du": [
+  "trasyathaḥ",
+  "trasathaḥ"
+ ],
+ "04.0011|laṭ|P|2|pl": [
+  "trasyatha",
+  "trasatha"
+ ],
+ "04.0011|laṭ|P|2|sg": [
+  "trasyasi",
+  "trasasi"
+ ],
+ "04.0011|laṭ|P|3|du": [
+  "trasyataḥ",
+  "trasataḥ"
+ ],
+ "04.0011|laṭ|P|3|pl": [
+  "trasyanti",
+  "trasanti"
+ ],
+ "04.0011|laṭ|P|3|sg": [
+  "trasyati",
+  "trasati"
+ ],
+ "04.0012|laṅ|P|1|du": [
+  "akuthyāva"
+ ],
+ "04.0012|laṅ|P|1|pl": [
+  "akuthyāma"
+ ],
+ "04.0012|laṅ|P|1|sg": [
+  "akuthyam"
+ ],
+ "04.0012|laṅ|P|2|du": [
+  "akuthyatam"
+ ],
+ "04.0012|laṅ|P|2|pl": [
+  "akuthyata"
+ ],
+ "04.0012|laṅ|P|2|sg": [
+  "akuthyaḥ"
+ ],
+ "04.0012|laṅ|P|3|du": [
+  "akuthyatām"
+ ],
+ "04.0012|laṅ|P|3|pl": [
+  "akuthyan"
+ ],
+ "04.0012|laṅ|P|3|sg": [
+  "akuthyat",
+  "akuthyad"
+ ],
+ "04.0012|laṭ|P|1|du": [
+  "kuthyāvaḥ"
+ ],
+ "04.0012|laṭ|P|1|pl": [
+  "kuthyāmaḥ"
+ ],
+ "04.0012|laṭ|P|1|sg": [
+  "kuthyāmi"
+ ],
+ "04.0012|laṭ|P|2|du": [
+  "kuthyathaḥ"
+ ],
+ "04.0012|laṭ|P|2|pl": [
+  "kuthyatha"
+ ],
+ "04.0012|laṭ|P|2|sg": [
+  "kuthyasi"
+ ],
+ "04.0012|laṭ|P|3|du": [
+  "kuthyataḥ"
+ ],
+ "04.0012|laṭ|P|3|pl": [
+  "kuthyanti"
+ ],
+ "04.0012|laṭ|P|3|sg": [
+  "kuthyati"
+ ],
+ "04.0013|laṅ|P|1|du": [
+  "aputhyāva"
+ ],
+ "04.0013|laṅ|P|1|pl": [
+  "aputhyāma"
+ ],
+ "04.0013|laṅ|P|1|sg": [
+  "aputhyam"
+ ],
+ "04.0013|laṅ|P|2|du": [
+  "aputhyatam"
+ ],
+ "04.0013|laṅ|P|2|pl": [
+  "aputhyata"
+ ],
+ "04.0013|laṅ|P|2|sg": [
+  "aputhyaḥ"
+ ],
+ "04.0013|laṅ|P|3|du": [
+  "aputhyatām"
+ ],
+ "04.0013|laṅ|P|3|pl": [
+  "aputhyan"
+ ],
+ "04.0013|laṅ|P|3|sg": [
+  "aputhyat",
+  "aputhyad"
+ ],
+ "04.0013|laṭ|P|1|du": [
+  "puthyāvaḥ"
+ ],
+ "04.0013|laṭ|P|1|pl": [
+  "puthyāmaḥ"
+ ],
+ "04.0013|laṭ|P|1|sg": [
+  "puthyāmi"
+ ],
+ "04.0013|laṭ|P|2|du": [
+  "puthyathaḥ"
+ ],
+ "04.0013|laṭ|P|2|pl": [
+  "puthyatha"
+ ],
+ "04.0013|laṭ|P|2|sg": [
+  "puthyasi"
+ ],
+ "04.0013|laṭ|P|3|du": [
+  "puthyataḥ"
+ ],
+ "04.0013|laṭ|P|3|pl": [
+  "puthyanti"
+ ],
+ "04.0013|laṭ|P|3|sg": [
+  "puthyati"
+ ],
+ "04.0014|laṅ|P|1|du": [
+  "agudhyāva"
+ ],
+ "04.0014|laṅ|P|1|pl": [
+  "agudhyāma"
+ ],
+ "04.0014|laṅ|P|1|sg": [
+  "agudhyam"
+ ],
+ "04.0014|laṅ|P|2|du": [
+  "agudhyatam"
+ ],
+ "04.0014|laṅ|P|2|pl": [
+  "agudhyata"
+ ],
+ "04.0014|laṅ|P|2|sg": [
+  "agudhyaḥ"
+ ],
+ "04.0014|laṅ|P|3|du": [
+  "agudhyatām"
+ ],
+ "04.0014|laṅ|P|3|pl": [
+  "agudhyan"
+ ],
+ "04.0014|laṅ|P|3|sg": [
+  "agudhyat",
+  "agudhyad"
+ ],
+ "04.0014|laṭ|P|1|du": [
+  "gudhyāvaḥ"
+ ],
+ "04.0014|laṭ|P|1|pl": [
+  "gudhyāmaḥ"
+ ],
+ "04.0014|laṭ|P|1|sg": [
+  "gudhyāmi"
+ ],
+ "04.0014|laṭ|P|2|du": [
+  "gudhyathaḥ"
+ ],
+ "04.0014|laṭ|P|2|pl": [
+  "gudhyatha"
+ ],
+ "04.0014|laṭ|P|2|sg": [
+  "gudhyasi"
+ ],
+ "04.0014|laṭ|P|3|du": [
+  "gudhyataḥ"
+ ],
+ "04.0014|laṭ|P|3|pl": [
+  "gudhyanti"
+ ],
+ "04.0014|laṭ|P|3|sg": [
+  "gudhyati"
+ ],
+ "04.0015|laṅ|P|1|du": [
+  "akṣipyāva"
+ ],
+ "04.0015|laṅ|P|1|pl": [
+  "akṣipyāma"
+ ],
+ "04.0015|laṅ|P|1|sg": [
+  "akṣipyam"
+ ],
+ "04.0015|laṅ|P|2|du": [
+  "akṣipyatam"
+ ],
+ "04.0015|laṅ|P|2|pl": [
+  "akṣipyata"
+ ],
+ "04.0015|laṅ|P|2|sg": [
+  "akṣipyaḥ"
+ ],
+ "04.0015|laṅ|P|3|du": [
+  "akṣipyatām"
+ ],
+ "04.0015|laṅ|P|3|pl": [
+  "akṣipyan"
+ ],
+ "04.0015|laṅ|P|3|sg": [
+  "akṣipyat",
+  "akṣipyad"
+ ],
+ "04.0015|laṭ|P|1|du": [
+  "kṣipyāvaḥ"
+ ],
+ "04.0015|laṭ|P|1|pl": [
+  "kṣipyāmaḥ"
+ ],
+ "04.0015|laṭ|P|1|sg": [
+  "kṣipyāmi"
+ ],
+ "04.0015|laṭ|P|2|du": [
+  "kṣipyathaḥ"
+ ],
+ "04.0015|laṭ|P|2|pl": [
+  "kṣipyatha"
+ ],
+ "04.0015|laṭ|P|2|sg": [
+  "kṣipyasi"
+ ],
+ "04.0015|laṭ|P|3|du": [
+  "kṣipyataḥ"
+ ],
+ "04.0015|laṭ|P|3|pl": [
+  "kṣipyanti"
+ ],
+ "04.0015|laṭ|P|3|sg": [
+  "kṣipyati"
+ ],
+ "04.0016|laṅ|P|1|du": [
+  "apuṣpyāva"
+ ],
+ "04.0016|laṅ|P|1|pl": [
+  "apuṣpyāma"
+ ],
+ "04.0016|laṅ|P|1|sg": [
+  "apuṣpyam"
+ ],
+ "04.0016|laṅ|P|2|du": [
+  "apuṣpyatam"
+ ],
+ "04.0016|laṅ|P|2|pl": [
+  "apuṣpyata"
+ ],
+ "04.0016|laṅ|P|2|sg": [
+  "apuṣpyaḥ"
+ ],
+ "04.0016|laṅ|P|3|du": [
+  "apuṣpyatām"
+ ],
+ "04.0016|laṅ|P|3|pl": [
+  "apuṣpyan"
+ ],
+ "04.0016|laṅ|P|3|sg": [
+  "apuṣpyat",
+  "apuṣpyad"
+ ],
+ "04.0016|laṭ|P|1|du": [
+  "puṣpyāvaḥ"
+ ],
+ "04.0016|laṭ|P|1|pl": [
+  "puṣpyāmaḥ"
+ ],
+ "04.0016|laṭ|P|1|sg": [
+  "puṣpyāmi"
+ ],
+ "04.0016|laṭ|P|2|du": [
+  "puṣpyathaḥ"
+ ],
+ "04.0016|laṭ|P|2|pl": [
+  "puṣpyatha"
+ ],
+ "04.0016|laṭ|P|2|sg": [
+  "puṣpyasi"
+ ],
+ "04.0016|laṭ|P|3|du": [
+  "puṣpyataḥ"
+ ],
+ "04.0016|laṭ|P|3|pl": [
+  "puṣpyanti"
+ ],
+ "04.0016|laṭ|P|3|sg": [
+  "puṣpyati"
+ ],
+ "04.0017|laṅ|P|1|du": [
+  "atimyāva"
+ ],
+ "04.0017|laṅ|P|1|pl": [
+  "atimyāma"
+ ],
+ "04.0017|laṅ|P|1|sg": [
+  "atimyam"
+ ],
+ "04.0017|laṅ|P|2|du": [
+  "atimyatam"
+ ],
+ "04.0017|laṅ|P|2|pl": [
+  "atimyata"
+ ],
+ "04.0017|laṅ|P|2|sg": [
+  "atimyaḥ"
+ ],
+ "04.0017|laṅ|P|3|du": [
+  "atimyatām"
+ ],
+ "04.0017|laṅ|P|3|pl": [
+  "atimyan"
+ ],
+ "04.0017|laṅ|P|3|sg": [
+  "atimyat",
+  "atimyad"
+ ],
+ "04.0017|laṭ|P|1|du": [
+  "timyāvaḥ"
+ ],
+ "04.0017|laṭ|P|1|pl": [
+  "timyāmaḥ"
+ ],
+ "04.0017|laṭ|P|1|sg": [
+  "timyāmi"
+ ],
+ "04.0017|laṭ|P|2|du": [
+  "timyathaḥ"
+ ],
+ "04.0017|laṭ|P|2|pl": [
+  "timyatha"
+ ],
+ "04.0017|laṭ|P|2|sg": [
+  "timyasi"
+ ],
+ "04.0017|laṭ|P|3|du": [
+  "timyataḥ"
+ ],
+ "04.0017|laṭ|P|3|pl": [
+  "timyanti"
+ ],
+ "04.0017|laṭ|P|3|sg": [
+  "timyati"
+ ],
+ "04.0018|laṅ|P|1|du": [
+  "atīmyāva"
+ ],
+ "04.0018|laṅ|P|1|pl": [
+  "atīmyāma"
+ ],
+ "04.0018|laṅ|P|1|sg": [
+  "atīmyam"
+ ],
+ "04.0018|laṅ|P|2|du": [
+  "atīmyatam"
+ ],
+ "04.0018|laṅ|P|2|pl": [
+  "atīmyata"
+ ],
+ "04.0018|laṅ|P|2|sg": [
+  "atīmyaḥ"
+ ],
+ "04.0018|laṅ|P|3|du": [
+  "atīmyatām"
+ ],
+ "04.0018|laṅ|P|3|pl": [
+  "atīmyan"
+ ],
+ "04.0018|laṅ|P|3|sg": [
+  "atīmyat",
+  "atīmyad"
+ ],
+ "04.0018|laṭ|P|1|du": [
+  "tīmyāvaḥ"
+ ],
+ "04.0018|laṭ|P|1|pl": [
+  "tīmyāmaḥ"
+ ],
+ "04.0018|laṭ|P|1|sg": [
+  "tīmyāmi"
+ ],
+ "04.0018|laṭ|P|2|du": [
+  "tīmyathaḥ"
+ ],
+ "04.0018|laṭ|P|2|pl": [
+  "tīmyatha"
+ ],
+ "04.0018|laṭ|P|2|sg": [
+  "tīmyasi"
+ ],
+ "04.0018|laṭ|P|3|du": [
+  "tīmyataḥ"
+ ],
+ "04.0018|laṭ|P|3|pl": [
+  "tīmyanti"
+ ],
+ "04.0018|laṭ|P|3|sg": [
+  "tīmyati"
+ ],
+ "04.0019|laṅ|P|1|du": [
+  "astimyāva"
+ ],
+ "04.0019|laṅ|P|1|pl": [
+  "astimyāma"
+ ],
+ "04.0019|laṅ|P|1|sg": [
+  "astimyam"
+ ],
+ "04.0019|laṅ|P|2|du": [
+  "astimyatam"
+ ],
+ "04.0019|laṅ|P|2|pl": [
+  "astimyata"
+ ],
+ "04.0019|laṅ|P|2|sg": [
+  "astimyaḥ"
+ ],
+ "04.0019|laṅ|P|3|du": [
+  "astimyatām"
+ ],
+ "04.0019|laṅ|P|3|pl": [
+  "astimyan"
+ ],
+ "04.0019|laṅ|P|3|sg": [
+  "astimyat",
+  "astimyad"
+ ],
+ "04.0019|laṭ|P|1|du": [
+  "stimyāvaḥ"
+ ],
+ "04.0019|laṭ|P|1|pl": [
+  "stimyāmaḥ"
+ ],
+ "04.0019|laṭ|P|1|sg": [
+  "stimyāmi"
+ ],
+ "04.0019|laṭ|P|2|du": [
+  "stimyathaḥ"
+ ],
+ "04.0019|laṭ|P|2|pl": [
+  "stimyatha"
+ ],
+ "04.0019|laṭ|P|2|sg": [
+  "stimyasi"
+ ],
+ "04.0019|laṭ|P|3|du": [
+  "stimyataḥ"
+ ],
+ "04.0019|laṭ|P|3|pl": [
+  "stimyanti"
+ ],
+ "04.0019|laṭ|P|3|sg": [
+  "stimyati"
+ ],
+ "04.0020|laṅ|P|1|du": [
+  "astīmyāva"
+ ],
+ "04.0020|laṅ|P|1|pl": [
+  "astīmyāma"
+ ],
+ "04.0020|laṅ|P|1|sg": [
+  "astīmyam"
+ ],
+ "04.0020|laṅ|P|2|du": [
+  "astīmyatam"
+ ],
+ "04.0020|laṅ|P|2|pl": [
+  "astīmyata"
+ ],
+ "04.0020|laṅ|P|2|sg": [
+  "astīmyaḥ"
+ ],
+ "04.0020|laṅ|P|3|du": [
+  "astīmyatām"
+ ],
+ "04.0020|laṅ|P|3|pl": [
+  "astīmyan"
+ ],
+ "04.0020|laṅ|P|3|sg": [
+  "astīmyat",
+  "astīmyad"
+ ],
+ "04.0020|laṭ|P|1|du": [
+  "stīmyāvaḥ"
+ ],
+ "04.0020|laṭ|P|1|pl": [
+  "stīmyāmaḥ"
+ ],
+ "04.0020|laṭ|P|1|sg": [
+  "stīmyāmi"
+ ],
+ "04.0020|laṭ|P|2|du": [
+  "stīmyathaḥ"
+ ],
+ "04.0020|laṭ|P|2|pl": [
+  "stīmyatha"
+ ],
+ "04.0020|laṭ|P|2|sg": [
+  "stīmyasi"
+ ],
+ "04.0020|laṭ|P|3|du": [
+  "stīmyataḥ"
+ ],
+ "04.0020|laṭ|P|3|pl": [
+  "stīmyanti"
+ ],
+ "04.0020|laṭ|P|3|sg": [
+  "stīmyati"
+ ],
+ "04.0021|laṅ|P|1|du": [
+  "avrīḍyāva"
+ ],
+ "04.0021|laṅ|P|1|pl": [
+  "avrīḍyāma"
+ ],
+ "04.0021|laṅ|P|1|sg": [
+  "avrīḍyam"
+ ],
+ "04.0021|laṅ|P|2|du": [
+  "avrīḍyatam"
+ ],
+ "04.0021|laṅ|P|2|pl": [
+  "avrīḍyata"
+ ],
+ "04.0021|laṅ|P|2|sg": [
+  "avrīḍyaḥ"
+ ],
+ "04.0021|laṅ|P|3|du": [
+  "avrīḍyatām"
+ ],
+ "04.0021|laṅ|P|3|pl": [
+  "avrīḍyan"
+ ],
+ "04.0021|laṅ|P|3|sg": [
+  "avrīḍyat",
+  "avrīḍyad"
+ ],
+ "04.0021|laṭ|P|1|du": [
+  "vrīḍyāvaḥ"
+ ],
+ "04.0021|laṭ|P|1|pl": [
+  "vrīḍyāmaḥ"
+ ],
+ "04.0021|laṭ|P|1|sg": [
+  "vrīḍyāmi"
+ ],
+ "04.0021|laṭ|P|2|du": [
+  "vrīḍyathaḥ"
+ ],
+ "04.0021|laṭ|P|2|pl": [
+  "vrīḍyatha"
+ ],
+ "04.0021|laṭ|P|2|sg": [
+  "vrīḍyasi"
+ ],
+ "04.0021|laṭ|P|3|du": [
+  "vrīḍyataḥ"
+ ],
+ "04.0021|laṭ|P|3|pl": [
+  "vrīḍyanti"
+ ],
+ "04.0021|laṭ|P|3|sg": [
+  "vrīḍyati"
+ ],
+ "04.0022|laṅ|P|1|du": [
+  "aiṣyāva"
+ ],
+ "04.0022|laṅ|P|1|pl": [
+  "aiṣyāma"
+ ],
+ "04.0022|laṅ|P|1|sg": [
+  "aiṣyam"
+ ],
+ "04.0022|laṅ|P|2|du": [
+  "aiṣyatam"
+ ],
+ "04.0022|laṅ|P|2|pl": [
+  "aiṣyata"
+ ],
+ "04.0022|laṅ|P|2|sg": [
+  "aiṣyaḥ"
+ ],
+ "04.0022|laṅ|P|3|du": [
+  "aiṣyatām"
+ ],
+ "04.0022|laṅ|P|3|pl": [
+  "aiṣyan"
+ ],
+ "04.0022|laṅ|P|3|sg": [
+  "aiṣyat",
+  "aiṣyad"
+ ],
+ "04.0022|laṭ|P|1|du": [
+  "iṣyāvaḥ"
+ ],
+ "04.0022|laṭ|P|1|pl": [
+  "iṣyāmaḥ"
+ ],
+ "04.0022|laṭ|P|1|sg": [
+  "iṣyāmi"
+ ],
+ "04.0022|laṭ|P|2|du": [
+  "iṣyathaḥ"
+ ],
+ "04.0022|laṭ|P|2|pl": [
+  "iṣyatha"
+ ],
+ "04.0022|laṭ|P|2|sg": [
+  "iṣyasi"
+ ],
+ "04.0022|laṭ|P|3|du": [
+  "iṣyataḥ"
+ ],
+ "04.0022|laṭ|P|3|pl": [
+  "iṣyanti"
+ ],
+ "04.0022|laṭ|P|3|sg": [
+  "iṣyati"
+ ],
+ "04.0023|laṅ|P|1|du": [
+  "asahyāva"
+ ],
+ "04.0023|laṅ|P|1|pl": [
+  "asahyāma"
+ ],
+ "04.0023|laṅ|P|1|sg": [
+  "asahyam"
+ ],
+ "04.0023|laṅ|P|2|du": [
+  "asahyatam"
+ ],
+ "04.0023|laṅ|P|2|pl": [
+  "asahyata"
+ ],
+ "04.0023|laṅ|P|2|sg": [
+  "asahyaḥ"
+ ],
+ "04.0023|laṅ|P|3|du": [
+  "asahyatām"
+ ],
+ "04.0023|laṅ|P|3|pl": [
+  "asahyan"
+ ],
+ "04.0023|laṅ|P|3|sg": [
+  "asahyat",
+  "asahyad"
+ ],
+ "04.0023|laṭ|P|1|du": [
+  "sahyāvaḥ"
+ ],
+ "04.0023|laṭ|P|1|pl": [
+  "sahyāmaḥ"
+ ],
+ "04.0023|laṭ|P|1|sg": [
+  "sahyāmi"
+ ],
+ "04.0023|laṭ|P|2|du": [
+  "sahyathaḥ"
+ ],
+ "04.0023|laṭ|P|2|pl": [
+  "sahyatha"
+ ],
+ "04.0023|laṭ|P|2|sg": [
+  "sahyasi"
+ ],
+ "04.0023|laṭ|P|3|du": [
+  "sahyataḥ"
+ ],
+ "04.0023|laṭ|P|3|pl": [
+  "sahyanti"
+ ],
+ "04.0023|laṭ|P|3|sg": [
+  "sahyati"
+ ],
+ "04.0024|laṅ|P|1|du": [
+  "asuhyāva"
+ ],
+ "04.0024|laṅ|P|1|pl": [
+  "asuhyāma"
+ ],
+ "04.0024|laṅ|P|1|sg": [
+  "asuhyam"
+ ],
+ "04.0024|laṅ|P|2|du": [
+  "asuhyatam"
+ ],
+ "04.0024|laṅ|P|2|pl": [
+  "asuhyata"
+ ],
+ "04.0024|laṅ|P|2|sg": [
+  "asuhyaḥ"
+ ],
+ "04.0024|laṅ|P|3|du": [
+  "asuhyatām"
+ ],
+ "04.0024|laṅ|P|3|pl": [
+  "asuhyan"
+ ],
+ "04.0024|laṅ|P|3|sg": [
+  "asuhyat",
+  "asuhyad"
+ ],
+ "04.0024|laṭ|P|1|du": [
+  "suhyāvaḥ"
+ ],
+ "04.0024|laṭ|P|1|pl": [
+  "suhyāmaḥ"
+ ],
+ "04.0024|laṭ|P|1|sg": [
+  "suhyāmi"
+ ],
+ "04.0024|laṭ|P|2|du": [
+  "suhyathaḥ"
+ ],
+ "04.0024|laṭ|P|2|pl": [
+  "suhyatha"
+ ],
+ "04.0024|laṭ|P|2|sg": [
+  "suhyasi"
+ ],
+ "04.0024|laṭ|P|3|du": [
+  "suhyataḥ"
+ ],
+ "04.0024|laṭ|P|3|pl": [
+  "suhyanti"
+ ],
+ "04.0024|laṭ|P|3|sg": [
+  "suhyati"
+ ],
+ "04.0025|laṅ|P|1|du": [
+  "ajīryāva"
+ ],
+ "04.0025|laṅ|P|1|pl": [
+  "ajīryāma"
+ ],
+ "04.0025|laṅ|P|1|sg": [
+  "ajīryam"
+ ],
+ "04.0025|laṅ|P|2|du": [
+  "ajīryatam"
+ ],
+ "04.0025|laṅ|P|2|pl": [
+  "ajīryata"
+ ],
+ "04.0025|laṅ|P|2|sg": [
+  "ajīryaḥ"
+ ],
+ "04.0025|laṅ|P|3|du": [
+  "ajīryatām"
+ ],
+ "04.0025|laṅ|P|3|pl": [
+  "ajīryan"
+ ],
+ "04.0025|laṅ|P|3|sg": [
+  "ajīryat",
+  "ajīryad"
+ ],
+ "04.0025|laṭ|P|1|du": [
+  "jīryāvaḥ"
+ ],
+ "04.0025|laṭ|P|1|pl": [
+  "jīryāmaḥ"
+ ],
+ "04.0025|laṭ|P|1|sg": [
+  "jīryāmi"
+ ],
+ "04.0025|laṭ|P|2|du": [
+  "jīryathaḥ"
+ ],
+ "04.0025|laṭ|P|2|pl": [
+  "jīryatha"
+ ],
+ "04.0025|laṭ|P|2|sg": [
+  "jīryasi"
+ ],
+ "04.0025|laṭ|P|3|du": [
+  "jīryataḥ"
+ ],
+ "04.0025|laṭ|P|3|pl": [
+  "jīryanti"
+ ],
+ "04.0025|laṭ|P|3|sg": [
+  "jīryati"
+ ],
+ "04.0026|laṅ|P|1|du": [
+  "ajhīryāva"
+ ],
+ "04.0026|laṅ|P|1|pl": [
+  "ajhīryāma"
+ ],
+ "04.0026|laṅ|P|1|sg": [
+  "ajhīryam"
+ ],
+ "04.0026|laṅ|P|2|du": [
+  "ajhīryatam"
+ ],
+ "04.0026|laṅ|P|2|pl": [
+  "ajhīryata"
+ ],
+ "04.0026|laṅ|P|2|sg": [
+  "ajhīryaḥ"
+ ],
+ "04.0026|laṅ|P|3|du": [
+  "ajhīryatām"
+ ],
+ "04.0026|laṅ|P|3|pl": [
+  "ajhīryan"
+ ],
+ "04.0026|laṅ|P|3|sg": [
+  "ajhīryat",
+  "ajhīryad"
+ ],
+ "04.0026|laṭ|P|1|du": [
+  "jhīryāvaḥ"
+ ],
+ "04.0026|laṭ|P|1|pl": [
+  "jhīryāmaḥ"
+ ],
+ "04.0026|laṭ|P|1|sg": [
+  "jhīryāmi"
+ ],
+ "04.0026|laṭ|P|2|du": [
+  "jhīryathaḥ"
+ ],
+ "04.0026|laṭ|P|2|pl": [
+  "jhīryatha"
+ ],
+ "04.0026|laṭ|P|2|sg": [
+  "jhīryasi"
+ ],
+ "04.0026|laṭ|P|3|du": [
+  "jhīryataḥ"
+ ],
+ "04.0026|laṭ|P|3|pl": [
+  "jhīryanti"
+ ],
+ "04.0026|laṭ|P|3|sg": [
+  "jhīryati"
+ ],
+ "04.0027|laṅ|Ā|1|du": [
+  "asūyāvahi"
+ ],
+ "04.0027|laṅ|Ā|1|pl": [
+  "asūyāmahi"
+ ],
+ "04.0027|laṅ|Ā|1|sg": [
+  "asūye"
+ ],
+ "04.0027|laṅ|Ā|2|du": [
+  "asūyethām"
+ ],
+ "04.0027|laṅ|Ā|2|pl": [
+  "asūyadhvam"
+ ],
+ "04.0027|laṅ|Ā|2|sg": [
+  "asūyathāḥ"
+ ],
+ "04.0027|laṅ|Ā|3|du": [
+  "asūyetām"
+ ],
+ "04.0027|laṅ|Ā|3|pl": [
+  "asūyanta"
+ ],
+ "04.0027|laṅ|Ā|3|sg": [
+  "asūyata"
+ ],
+ "04.0027|laṭ|Ā|1|du": [
+  "sūyāvahe"
+ ],
+ "04.0027|laṭ|Ā|1|pl": [
+  "sūyāmahe"
+ ],
+ "04.0027|laṭ|Ā|1|sg": [
+  "sūye"
+ ],
+ "04.0027|laṭ|Ā|2|du": [
+  "sūyethe"
+ ],
+ "04.0027|laṭ|Ā|2|pl": [
+  "sūyadhve"
+ ],
+ "04.0027|laṭ|Ā|2|sg": [
+  "sūyase"
+ ],
+ "04.0027|laṭ|Ā|3|du": [
+  "sūyete"
+ ],
+ "04.0027|laṭ|Ā|3|pl": [
+  "sūyante"
+ ],
+ "04.0027|laṭ|Ā|3|sg": [
+  "sūyate"
+ ],
+ "04.0028|laṅ|Ā|1|du": [
+  "adūyāvahi"
+ ],
+ "04.0028|laṅ|Ā|1|pl": [
+  "adūyāmahi"
+ ],
+ "04.0028|laṅ|Ā|1|sg": [
+  "adūye"
+ ],
+ "04.0028|laṅ|Ā|2|du": [
+  "adūyethām"
+ ],
+ "04.0028|laṅ|Ā|2|pl": [
+  "adūyadhvam"
+ ],
+ "04.0028|laṅ|Ā|2|sg": [
+  "adūyathāḥ"
+ ],
+ "04.0028|laṅ|Ā|3|du": [
+  "adūyetām"
+ ],
+ "04.0028|laṅ|Ā|3|pl": [
+  "adūyanta"
+ ],
+ "04.0028|laṅ|Ā|3|sg": [
+  "adūyata"
+ ],
+ "04.0028|laṭ|Ā|1|du": [
+  "dūyāvahe"
+ ],
+ "04.0028|laṭ|Ā|1|pl": [
+  "dūyāmahe"
+ ],
+ "04.0028|laṭ|Ā|1|sg": [
+  "dūye"
+ ],
+ "04.0028|laṭ|Ā|2|du": [
+  "dūyethe"
+ ],
+ "04.0028|laṭ|Ā|2|pl": [
+  "dūyadhve"
+ ],
+ "04.0028|laṭ|Ā|2|sg": [
+  "dūyase"
+ ],
+ "04.0028|laṭ|Ā|3|du": [
+  "dūyete"
+ ],
+ "04.0028|laṭ|Ā|3|pl": [
+  "dūyante"
+ ],
+ "04.0028|laṭ|Ā|3|sg": [
+  "dūyate"
+ ],
+ "04.0029|laṅ|Ā|1|du": [
+  "adīyāvahi"
+ ],
+ "04.0029|laṅ|Ā|1|pl": [
+  "adīyāmahi"
+ ],
+ "04.0029|laṅ|Ā|1|sg": [
+  "adīye"
+ ],
+ "04.0029|laṅ|Ā|2|du": [
+  "adīyethām"
+ ],
+ "04.0029|laṅ|Ā|2|pl": [
+  "adīyadhvam"
+ ],
+ "04.0029|laṅ|Ā|2|sg": [
+  "adīyathāḥ"
+ ],
+ "04.0029|laṅ|Ā|3|du": [
+  "adīyetām"
+ ],
+ "04.0029|laṅ|Ā|3|pl": [
+  "adīyanta"
+ ],
+ "04.0029|laṅ|Ā|3|sg": [
+  "adīyata"
+ ],
+ "04.0029|laṭ|Ā|1|du": [
+  "dīyāvahe"
+ ],
+ "04.0029|laṭ|Ā|1|pl": [
+  "dīyāmahe"
+ ],
+ "04.0029|laṭ|Ā|1|sg": [
+  "dīye"
+ ],
+ "04.0029|laṭ|Ā|2|du": [
+  "dīyethe"
+ ],
+ "04.0029|laṭ|Ā|2|pl": [
+  "dīyadhve"
+ ],
+ "04.0029|laṭ|Ā|2|sg": [
+  "dīyase"
+ ],
+ "04.0029|laṭ|Ā|3|du": [
+  "dīyete"
+ ],
+ "04.0029|laṭ|Ā|3|pl": [
+  "dīyante"
+ ],
+ "04.0029|laṭ|Ā|3|sg": [
+  "dīyate"
+ ],
+ "04.0030|laṅ|Ā|1|du": [
+  "aḍīyāvahi"
+ ],
+ "04.0030|laṅ|Ā|1|pl": [
+  "aḍīyāmahi"
+ ],
+ "04.0030|laṅ|Ā|1|sg": [
+  "aḍīye"
+ ],
+ "04.0030|laṅ|Ā|2|du": [
+  "aḍīyethām"
+ ],
+ "04.0030|laṅ|Ā|2|pl": [
+  "aḍīyadhvam"
+ ],
+ "04.0030|laṅ|Ā|2|sg": [
+  "aḍīyathāḥ"
+ ],
+ "04.0030|laṅ|Ā|3|du": [
+  "aḍīyetām"
+ ],
+ "04.0030|laṅ|Ā|3|pl": [
+  "aḍīyanta"
+ ],
+ "04.0030|laṅ|Ā|3|sg": [
+  "aḍīyata"
+ ],
+ "04.0030|laṭ|Ā|1|du": [
+  "ḍīyāvahe"
+ ],
+ "04.0030|laṭ|Ā|1|pl": [
+  "ḍīyāmahe"
+ ],
+ "04.0030|laṭ|Ā|1|sg": [
+  "ḍīye"
+ ],
+ "04.0030|laṭ|Ā|2|du": [
+  "ḍīyethe"
+ ],
+ "04.0030|laṭ|Ā|2|pl": [
+  "ḍīyadhve"
+ ],
+ "04.0030|laṭ|Ā|2|sg": [
+  "ḍīyase"
+ ],
+ "04.0030|laṭ|Ā|3|du": [
+  "ḍīyete"
+ ],
+ "04.0030|laṭ|Ā|3|pl": [
+  "ḍīyante"
+ ],
+ "04.0030|laṭ|Ā|3|sg": [
+  "ḍīyate"
+ ],
+ "04.0031|laṅ|Ā|1|du": [
+  "adhīyāvahi"
+ ],
+ "04.0031|laṅ|Ā|1|pl": [
+  "adhīyāmahi"
+ ],
+ "04.0031|laṅ|Ā|1|sg": [
+  "adhīye"
+ ],
+ "04.0031|laṅ|Ā|2|du": [
+  "adhīyethām"
+ ],
+ "04.0031|laṅ|Ā|2|pl": [
+  "adhīyadhvam"
+ ],
+ "04.0031|laṅ|Ā|2|sg": [
+  "adhīyathāḥ"
+ ],
+ "04.0031|laṅ|Ā|3|du": [
+  "adhīyetām"
+ ],
+ "04.0031|laṅ|Ā|3|pl": [
+  "adhīyanta"
+ ],
+ "04.0031|laṅ|Ā|3|sg": [
+  "adhīyata"
+ ],
+ "04.0031|laṭ|Ā|1|du": [
+  "dhīyāvahe"
+ ],
+ "04.0031|laṭ|Ā|1|pl": [
+  "dhīyāmahe"
+ ],
+ "04.0031|laṭ|Ā|1|sg": [
+  "dhīye"
+ ],
+ "04.0031|laṭ|Ā|2|du": [
+  "dhīyethe"
+ ],
+ "04.0031|laṭ|Ā|2|pl": [
+  "dhīyadhve"
+ ],
+ "04.0031|laṭ|Ā|2|sg": [
+  "dhīyase"
+ ],
+ "04.0031|laṭ|Ā|3|du": [
+  "dhīyete"
+ ],
+ "04.0031|laṭ|Ā|3|pl": [
+  "dhīyante"
+ ],
+ "04.0031|laṭ|Ā|3|sg": [
+  "dhīyate"
+ ],
+ "04.0032|laṅ|Ā|1|du": [
+  "amīyāvahi"
+ ],
+ "04.0032|laṅ|Ā|1|pl": [
+  "amīyāmahi"
+ ],
+ "04.0032|laṅ|Ā|1|sg": [
+  "amīye"
+ ],
+ "04.0032|laṅ|Ā|2|du": [
+  "amīyethām"
+ ],
+ "04.0032|laṅ|Ā|2|pl": [
+  "amīyadhvam"
+ ],
+ "04.0032|laṅ|Ā|2|sg": [
+  "amīyathāḥ"
+ ],
+ "04.0032|laṅ|Ā|3|du": [
+  "amīyetām"
+ ],
+ "04.0032|laṅ|Ā|3|pl": [
+  "amīyanta"
+ ],
+ "04.0032|laṅ|Ā|3|sg": [
+  "amīyata"
+ ],
+ "04.0032|laṭ|Ā|1|du": [
+  "mīyāvahe"
+ ],
+ "04.0032|laṭ|Ā|1|pl": [
+  "mīyāmahe"
+ ],
+ "04.0032|laṭ|Ā|1|sg": [
+  "mīye"
+ ],
+ "04.0032|laṭ|Ā|2|du": [
+  "mīyethe"
+ ],
+ "04.0032|laṭ|Ā|2|pl": [
+  "mīyadhve"
+ ],
+ "04.0032|laṭ|Ā|2|sg": [
+  "mīyase"
+ ],
+ "04.0032|laṭ|Ā|3|du": [
+  "mīyete"
+ ],
+ "04.0032|laṭ|Ā|3|pl": [
+  "mīyante"
+ ],
+ "04.0032|laṭ|Ā|3|sg": [
+  "mīyate"
+ ],
+ "04.0033|laṅ|Ā|1|du": [
+  "arīyāvahi"
+ ],
+ "04.0033|laṅ|Ā|1|pl": [
+  "arīyāmahi"
+ ],
+ "04.0033|laṅ|Ā|1|sg": [
+  "arīye"
+ ],
+ "04.0033|laṅ|Ā|2|du": [
+  "arīyethām"
+ ],
+ "04.0033|laṅ|Ā|2|pl": [
+  "arīyadhvam"
+ ],
+ "04.0033|laṅ|Ā|2|sg": [
+  "arīyathāḥ"
+ ],
+ "04.0033|laṅ|Ā|3|du": [
+  "arīyetām"
+ ],
+ "04.0033|laṅ|Ā|3|pl": [
+  "arīyanta"
+ ],
+ "04.0033|laṅ|Ā|3|sg": [
+  "arīyata"
+ ],
+ "04.0033|laṭ|Ā|1|du": [
+  "rīyāvahe"
+ ],
+ "04.0033|laṭ|Ā|1|pl": [
+  "rīyāmahe"
+ ],
+ "04.0033|laṭ|Ā|1|sg": [
+  "rīye"
+ ],
+ "04.0033|laṭ|Ā|2|du": [
+  "rīyethe"
+ ],
+ "04.0033|laṭ|Ā|2|pl": [
+  "rīyadhve"
+ ],
+ "04.0033|laṭ|Ā|2|sg": [
+  "rīyase"
+ ],
+ "04.0033|laṭ|Ā|3|du": [
+  "rīyete"
+ ],
+ "04.0033|laṭ|Ā|3|pl": [
+  "rīyante"
+ ],
+ "04.0033|laṭ|Ā|3|sg": [
+  "rīyate"
+ ],
+ "04.0034|laṅ|Ā|1|du": [
+  "alīyāvahi"
+ ],
+ "04.0034|laṅ|Ā|1|pl": [
+  "alīyāmahi"
+ ],
+ "04.0034|laṅ|Ā|1|sg": [
+  "alīye"
+ ],
+ "04.0034|laṅ|Ā|2|du": [
+  "alīyethām"
+ ],
+ "04.0034|laṅ|Ā|2|pl": [
+  "alīyadhvam"
+ ],
+ "04.0034|laṅ|Ā|2|sg": [
+  "alīyathāḥ"
+ ],
+ "04.0034|laṅ|Ā|3|du": [
+  "alīyetām"
+ ],
+ "04.0034|laṅ|Ā|3|pl": [
+  "alīyanta"
+ ],
+ "04.0034|laṅ|Ā|3|sg": [
+  "alīyata"
+ ],
+ "04.0034|laṭ|Ā|1|du": [
+  "līyāvahe"
+ ],
+ "04.0034|laṭ|Ā|1|pl": [
+  "līyāmahe"
+ ],
+ "04.0034|laṭ|Ā|1|sg": [
+  "līye"
+ ],
+ "04.0034|laṭ|Ā|2|du": [
+  "līyethe"
+ ],
+ "04.0034|laṭ|Ā|2|pl": [
+  "līyadhve"
+ ],
+ "04.0034|laṭ|Ā|2|sg": [
+  "līyase"
+ ],
+ "04.0034|laṭ|Ā|3|du": [
+  "līyete"
+ ],
+ "04.0034|laṭ|Ā|3|pl": [
+  "līyante"
+ ],
+ "04.0034|laṭ|Ā|3|sg": [
+  "līyate"
+ ],
+ "04.0035|laṅ|Ā|1|du": [
+  "avrīyāvahi"
+ ],
+ "04.0035|laṅ|Ā|1|pl": [
+  "avrīyāmahi"
+ ],
+ "04.0035|laṅ|Ā|1|sg": [
+  "avrīye"
+ ],
+ "04.0035|laṅ|Ā|2|du": [
+  "avrīyethām"
+ ],
+ "04.0035|laṅ|Ā|2|pl": [
+  "avrīyadhvam"
+ ],
+ "04.0035|laṅ|Ā|2|sg": [
+  "avrīyathāḥ"
+ ],
+ "04.0035|laṅ|Ā|3|du": [
+  "avrīyetām"
+ ],
+ "04.0035|laṅ|Ā|3|pl": [
+  "avrīyanta"
+ ],
+ "04.0035|laṅ|Ā|3|sg": [
+  "avrīyata"
+ ],
+ "04.0035|laṭ|Ā|1|du": [
+  "vrīyāvahe"
+ ],
+ "04.0035|laṭ|Ā|1|pl": [
+  "vrīyāmahe"
+ ],
+ "04.0035|laṭ|Ā|1|sg": [
+  "vrīye"
+ ],
+ "04.0035|laṭ|Ā|2|du": [
+  "vrīyethe"
+ ],
+ "04.0035|laṭ|Ā|2|pl": [
+  "vrīyadhve"
+ ],
+ "04.0035|laṭ|Ā|2|sg": [
+  "vrīyase"
+ ],
+ "04.0035|laṭ|Ā|3|du": [
+  "vrīyete"
+ ],
+ "04.0035|laṭ|Ā|3|pl": [
+  "vrīyante"
+ ],
+ "04.0035|laṭ|Ā|3|sg": [
+  "vrīyate"
+ ],
+ "04.0036|laṅ|Ā|1|du": [
+  "apīyāvahi"
+ ],
+ "04.0036|laṅ|Ā|1|pl": [
+  "apīyāmahi"
+ ],
+ "04.0036|laṅ|Ā|1|sg": [
+  "apīye"
+ ],
+ "04.0036|laṅ|Ā|2|du": [
+  "apīyethām"
+ ],
+ "04.0036|laṅ|Ā|2|pl": [
+  "apīyadhvam"
+ ],
+ "04.0036|laṅ|Ā|2|sg": [
+  "apīyathāḥ"
+ ],
+ "04.0036|laṅ|Ā|3|du": [
+  "apīyetām"
+ ],
+ "04.0036|laṅ|Ā|3|pl": [
+  "apīyanta"
+ ],
+ "04.0036|laṅ|Ā|3|sg": [
+  "apīyata"
+ ],
+ "04.0036|laṭ|Ā|1|du": [
+  "pīyāvahe"
+ ],
+ "04.0036|laṭ|Ā|1|pl": [
+  "pīyāmahe"
+ ],
+ "04.0036|laṭ|Ā|1|sg": [
+  "pīye"
+ ],
+ "04.0036|laṭ|Ā|2|du": [
+  "pīyethe"
+ ],
+ "04.0036|laṭ|Ā|2|pl": [
+  "pīyadhve"
+ ],
+ "04.0036|laṭ|Ā|2|sg": [
+  "pīyase"
+ ],
+ "04.0036|laṭ|Ā|3|du": [
+  "pīyete"
+ ],
+ "04.0036|laṭ|Ā|3|pl": [
+  "pīyante"
+ ],
+ "04.0036|laṭ|Ā|3|sg": [
+  "pīyate"
+ ],
+ "04.0037|laṅ|Ā|1|du": [
+  "amāyāvahi"
+ ],
+ "04.0037|laṅ|Ā|1|pl": [
+  "amāyāmahi"
+ ],
+ "04.0037|laṅ|Ā|1|sg": [
+  "amāye"
+ ],
+ "04.0037|laṅ|Ā|2|du": [
+  "amāyethām"
+ ],
+ "04.0037|laṅ|Ā|2|pl": [
+  "amāyadhvam"
+ ],
+ "04.0037|laṅ|Ā|2|sg": [
+  "amāyathāḥ"
+ ],
+ "04.0037|laṅ|Ā|3|du": [
+  "amāyetām"
+ ],
+ "04.0037|laṅ|Ā|3|pl": [
+  "amāyanta"
+ ],
+ "04.0037|laṅ|Ā|3|sg": [
+  "amāyata"
+ ],
+ "04.0037|laṭ|Ā|1|du": [
+  "māyāvahe"
+ ],
+ "04.0037|laṭ|Ā|1|pl": [
+  "māyāmahe"
+ ],
+ "04.0037|laṭ|Ā|1|sg": [
+  "māye"
+ ],
+ "04.0037|laṭ|Ā|2|du": [
+  "māyethe"
+ ],
+ "04.0037|laṭ|Ā|2|pl": [
+  "māyadhve"
+ ],
+ "04.0037|laṭ|Ā|2|sg": [
+  "māyase"
+ ],
+ "04.0037|laṭ|Ā|3|du": [
+  "māyete"
+ ],
+ "04.0037|laṭ|Ā|3|pl": [
+  "māyante"
+ ],
+ "04.0037|laṭ|Ā|3|sg": [
+  "māyate"
+ ],
+ "04.0038|laṅ|Ā|1|du": [
+  "aiyāvahi"
+ ],
+ "04.0038|laṅ|Ā|1|pl": [
+  "aiyāmahi"
+ ],
+ "04.0038|laṅ|Ā|1|sg": [
+  "aiye"
+ ],
+ "04.0038|laṅ|Ā|2|du": [
+  "aiyethām"
+ ],
+ "04.0038|laṅ|Ā|2|pl": [
+  "aiyadhvam"
+ ],
+ "04.0038|laṅ|Ā|2|sg": [
+  "aiyathāḥ"
+ ],
+ "04.0038|laṅ|Ā|3|du": [
+  "aiyetām"
+ ],
+ "04.0038|laṅ|Ā|3|pl": [
+  "aiyanta"
+ ],
+ "04.0038|laṅ|Ā|3|sg": [
+  "aiyata"
+ ],
+ "04.0038|laṭ|Ā|1|du": [
+  "īyāvahe"
+ ],
+ "04.0038|laṭ|Ā|1|pl": [
+  "īyāmahe"
+ ],
+ "04.0038|laṭ|Ā|1|sg": [
+  "īye"
+ ],
+ "04.0038|laṭ|Ā|2|du": [
+  "īyethe"
+ ],
+ "04.0038|laṭ|Ā|2|pl": [
+  "īyadhve"
+ ],
+ "04.0038|laṭ|Ā|2|sg": [
+  "īyase"
+ ],
+ "04.0038|laṭ|Ā|3|du": [
+  "īyete"
+ ],
+ "04.0038|laṭ|Ā|3|pl": [
+  "īyante"
+ ],
+ "04.0038|laṭ|Ā|3|sg": [
+  "īyate"
+ ],
+ "04.0039|laṅ|Ā|1|du": [
+  "aprīyāvahi"
+ ],
+ "04.0039|laṅ|Ā|1|pl": [
+  "aprīyāmahi"
+ ],
+ "04.0039|laṅ|Ā|1|sg": [
+  "aprīye"
+ ],
+ "04.0039|laṅ|Ā|2|du": [
+  "aprīyethām"
+ ],
+ "04.0039|laṅ|Ā|2|pl": [
+  "aprīyadhvam"
+ ],
+ "04.0039|laṅ|Ā|2|sg": [
+  "aprīyathāḥ"
+ ],
+ "04.0039|laṅ|Ā|3|du": [
+  "aprīyetām"
+ ],
+ "04.0039|laṅ|Ā|3|pl": [
+  "aprīyanta"
+ ],
+ "04.0039|laṅ|Ā|3|sg": [
+  "aprīyata"
+ ],
+ "04.0039|laṭ|Ā|1|du": [
+  "prīyāvahe"
+ ],
+ "04.0039|laṭ|Ā|1|pl": [
+  "prīyāmahe"
+ ],
+ "04.0039|laṭ|Ā|1|sg": [
+  "prīye"
+ ],
+ "04.0039|laṭ|Ā|2|du": [
+  "prīyethe"
+ ],
+ "04.0039|laṭ|Ā|2|pl": [
+  "prīyadhve"
+ ],
+ "04.0039|laṭ|Ā|2|sg": [
+  "prīyase"
+ ],
+ "04.0039|laṭ|Ā|3|du": [
+  "prīyete"
+ ],
+ "04.0039|laṭ|Ā|3|pl": [
+  "prīyante"
+ ],
+ "04.0039|laṭ|Ā|3|sg": [
+  "prīyate"
+ ],
+ "04.0040|laṅ|P|1|du": [
+  "aśyāva"
+ ],
+ "04.0040|laṅ|P|1|pl": [
+  "aśyāma"
+ ],
+ "04.0040|laṅ|P|1|sg": [
+  "aśyam"
+ ],
+ "04.0040|laṅ|P|2|du": [
+  "aśyatam"
+ ],
+ "04.0040|laṅ|P|2|pl": [
+  "aśyata"
+ ],
+ "04.0040|laṅ|P|2|sg": [
+  "aśyaḥ"
+ ],
+ "04.0040|laṅ|P|3|du": [
+  "aśyatām"
+ ],
+ "04.0040|laṅ|P|3|pl": [
+  "aśyan"
+ ],
+ "04.0040|laṅ|P|3|sg": [
+  "aśyat",
+  "aśyad"
+ ],
+ "04.0040|laṭ|P|1|du": [
+  "śyāvaḥ"
+ ],
+ "04.0040|laṭ|P|1|pl": [
+  "śyāmaḥ"
+ ],
+ "04.0040|laṭ|P|1|sg": [
+  "śyāmi"
+ ],
+ "04.0040|laṭ|P|2|du": [
+  "śyathaḥ"
+ ],
+ "04.0040|laṭ|P|2|pl": [
+  "śyatha"
+ ],
+ "04.0040|laṭ|P|2|sg": [
+  "śyasi"
+ ],
+ "04.0040|laṭ|P|3|du": [
+  "śyataḥ"
+ ],
+ "04.0040|laṭ|P|3|pl": [
+  "śyanti"
+ ],
+ "04.0040|laṭ|P|3|sg": [
+  "śyati"
+ ],
+ "04.0041|laṅ|P|1|du": [
+  "acchyāva"
+ ],
+ "04.0041|laṅ|P|1|pl": [
+  "acchyāma"
+ ],
+ "04.0041|laṅ|P|1|sg": [
+  "acchyam"
+ ],
+ "04.0041|laṅ|P|2|du": [
+  "acchyatam"
+ ],
+ "04.0041|laṅ|P|2|pl": [
+  "acchyata"
+ ],
+ "04.0041|laṅ|P|2|sg": [
+  "acchyaḥ"
+ ],
+ "04.0041|laṅ|P|3|du": [
+  "acchyatām"
+ ],
+ "04.0041|laṅ|P|3|pl": [
+  "acchyan"
+ ],
+ "04.0041|laṅ|P|3|sg": [
+  "acchyat",
+  "acchyad"
+ ],
+ "04.0041|laṭ|P|1|du": [
+  "chyāvaḥ"
+ ],
+ "04.0041|laṭ|P|1|pl": [
+  "chyāmaḥ"
+ ],
+ "04.0041|laṭ|P|1|sg": [
+  "chyāmi"
+ ],
+ "04.0041|laṭ|P|2|du": [
+  "chyathaḥ"
+ ],
+ "04.0041|laṭ|P|2|pl": [
+  "chyatha"
+ ],
+ "04.0041|laṭ|P|2|sg": [
+  "chyasi"
+ ],
+ "04.0041|laṭ|P|3|du": [
+  "chyataḥ"
+ ],
+ "04.0041|laṭ|P|3|pl": [
+  "chyanti"
+ ],
+ "04.0041|laṭ|P|3|sg": [
+  "chyati"
+ ],
+ "04.0042|laṅ|P|1|du": [
+  "asyāva"
+ ],
+ "04.0042|laṅ|P|1|pl": [
+  "asyāma"
+ ],
+ "04.0042|laṅ|P|1|sg": [
+  "asyam"
+ ],
+ "04.0042|laṅ|P|2|du": [
+  "asyatam"
+ ],
+ "04.0042|laṅ|P|2|pl": [
+  "asyata"
+ ],
+ "04.0042|laṅ|P|2|sg": [
+  "asyaḥ"
+ ],
+ "04.0042|laṅ|P|3|du": [
+  "asyatām"
+ ],
+ "04.0042|laṅ|P|3|pl": [
+  "asyan"
+ ],
+ "04.0042|laṅ|P|3|sg": [
+  "asyat",
+  "asyad"
+ ],
+ "04.0042|laṭ|P|1|du": [
+  "syāvaḥ"
+ ],
+ "04.0042|laṭ|P|1|pl": [
+  "syāmaḥ"
+ ],
+ "04.0042|laṭ|P|1|sg": [
+  "syāmi"
+ ],
+ "04.0042|laṭ|P|2|du": [
+  "syathaḥ"
+ ],
+ "04.0042|laṭ|P|2|pl": [
+  "syatha"
+ ],
+ "04.0042|laṭ|P|2|sg": [
+  "syasi"
+ ],
+ "04.0042|laṭ|P|3|du": [
+  "syataḥ"
+ ],
+ "04.0042|laṭ|P|3|pl": [
+  "syanti"
+ ],
+ "04.0042|laṭ|P|3|sg": [
+  "syati"
+ ],
+ "04.0043|laṅ|P|1|du": [
+  "adyāva"
+ ],
+ "04.0043|laṅ|P|1|pl": [
+  "adyāma"
+ ],
+ "04.0043|laṅ|P|1|sg": [
+  "adyam"
+ ],
+ "04.0043|laṅ|P|2|du": [
+  "adyatam"
+ ],
+ "04.0043|laṅ|P|2|pl": [
+  "adyata"
+ ],
+ "04.0043|laṅ|P|2|sg": [
+  "adyaḥ"
+ ],
+ "04.0043|laṅ|P|3|du": [
+  "adyatām"
+ ],
+ "04.0043|laṅ|P|3|pl": [
+  "adyan"
+ ],
+ "04.0043|laṅ|P|3|sg": [
+  "adyat",
+  "adyad"
+ ],
+ "04.0043|laṭ|P|1|du": [
+  "dyāvaḥ"
+ ],
+ "04.0043|laṭ|P|1|pl": [
+  "dyāmaḥ"
+ ],
+ "04.0043|laṭ|P|1|sg": [
+  "dyāmi"
+ ],
+ "04.0043|laṭ|P|2|du": [
+  "dyathaḥ"
+ ],
+ "04.0043|laṭ|P|2|pl": [
+  "dyatha"
+ ],
+ "04.0043|laṭ|P|2|sg": [
+  "dyasi"
+ ],
+ "04.0043|laṭ|P|3|du": [
+  "dyataḥ"
+ ],
+ "04.0043|laṭ|P|3|pl": [
+  "dyanti"
+ ],
+ "04.0043|laṭ|P|3|sg": [
+  "dyati"
+ ],
+ "04.0044|laṅ|Ā|1|du": [
+  "ajāyāvahi"
+ ],
+ "04.0044|laṅ|Ā|1|pl": [
+  "ajāyāmahi"
+ ],
+ "04.0044|laṅ|Ā|1|sg": [
+  "ajāye"
+ ],
+ "04.0044|laṅ|Ā|2|du": [
+  "ajāyethām"
+ ],
+ "04.0044|laṅ|Ā|2|pl": [
+  "ajāyadhvam"
+ ],
+ "04.0044|laṅ|Ā|2|sg": [
+  "ajāyathāḥ"
+ ],
+ "04.0044|laṅ|Ā|3|du": [
+  "ajāyetām"
+ ],
+ "04.0044|laṅ|Ā|3|pl": [
+  "ajāyanta"
+ ],
+ "04.0044|laṅ|Ā|3|sg": [
+  "ajāyata"
+ ],
+ "04.0044|laṭ|Ā|1|du": [
+  "jāyāvahe"
+ ],
+ "04.0044|laṭ|Ā|1|pl": [
+  "jāyāmahe"
+ ],
+ "04.0044|laṭ|Ā|1|sg": [
+  "jāye"
+ ],
+ "04.0044|laṭ|Ā|2|du": [
+  "jāyethe"
+ ],
+ "04.0044|laṭ|Ā|2|pl": [
+  "jāyadhve"
+ ],
+ "04.0044|laṭ|Ā|2|sg": [
+  "jāyase"
+ ],
+ "04.0044|laṭ|Ā|3|du": [
+  "jāyete"
+ ],
+ "04.0044|laṭ|Ā|3|pl": [
+  "jāyante"
+ ],
+ "04.0044|laṭ|Ā|3|sg": [
+  "jāyate"
+ ],
+ "04.0045|laṅ|Ā|1|du": [
+  "adīpyāvahi"
+ ],
+ "04.0045|laṅ|Ā|1|pl": [
+  "adīpyāmahi"
+ ],
+ "04.0045|laṅ|Ā|1|sg": [
+  "adīpye"
+ ],
+ "04.0045|laṅ|Ā|2|du": [
+  "adīpyethām"
+ ],
+ "04.0045|laṅ|Ā|2|pl": [
+  "adīpyadhvam"
+ ],
+ "04.0045|laṅ|Ā|2|sg": [
+  "adīpyathāḥ"
+ ],
+ "04.0045|laṅ|Ā|3|du": [
+  "adīpyetām"
+ ],
+ "04.0045|laṅ|Ā|3|pl": [
+  "adīpyanta"
+ ],
+ "04.0045|laṅ|Ā|3|sg": [
+  "adīpyata"
+ ],
+ "04.0045|laṭ|Ā|1|du": [
+  "dīpyāvahe"
+ ],
+ "04.0045|laṭ|Ā|1|pl": [
+  "dīpyāmahe"
+ ],
+ "04.0045|laṭ|Ā|1|sg": [
+  "dīpye"
+ ],
+ "04.0045|laṭ|Ā|2|du": [
+  "dīpyethe"
+ ],
+ "04.0045|laṭ|Ā|2|pl": [
+  "dīpyadhve"
+ ],
+ "04.0045|laṭ|Ā|2|sg": [
+  "dīpyase"
+ ],
+ "04.0045|laṭ|Ā|3|du": [
+  "dīpyete"
+ ],
+ "04.0045|laṭ|Ā|3|pl": [
+  "dīpyante"
+ ],
+ "04.0045|laṭ|Ā|3|sg": [
+  "dīpyate"
+ ],
+ "04.0046|laṅ|Ā|1|du": [
+  "apūryāvahi"
+ ],
+ "04.0046|laṅ|Ā|1|pl": [
+  "apūryāmahi"
+ ],
+ "04.0046|laṅ|Ā|1|sg": [
+  "apūrye"
+ ],
+ "04.0046|laṅ|Ā|2|du": [
+  "apūryethām"
+ ],
+ "04.0046|laṅ|Ā|2|pl": [
+  "apūryadhvam"
+ ],
+ "04.0046|laṅ|Ā|2|sg": [
+  "apūryathāḥ"
+ ],
+ "04.0046|laṅ|Ā|3|du": [
+  "apūryetām"
+ ],
+ "04.0046|laṅ|Ā|3|pl": [
+  "apūryanta"
+ ],
+ "04.0046|laṅ|Ā|3|sg": [
+  "apūryata"
+ ],
+ "04.0046|laṭ|Ā|1|du": [
+  "pūryāvahe"
+ ],
+ "04.0046|laṭ|Ā|1|pl": [
+  "pūryāmahe"
+ ],
+ "04.0046|laṭ|Ā|1|sg": [
+  "pūrye"
+ ],
+ "04.0046|laṭ|Ā|2|du": [
+  "pūryethe"
+ ],
+ "04.0046|laṭ|Ā|2|pl": [
+  "pūryadhve"
+ ],
+ "04.0046|laṭ|Ā|2|sg": [
+  "pūryase"
+ ],
+ "04.0046|laṭ|Ā|3|du": [
+  "pūryete"
+ ],
+ "04.0046|laṭ|Ā|3|pl": [
+  "pūryante"
+ ],
+ "04.0046|laṭ|Ā|3|sg": [
+  "pūryate"
+ ],
+ "04.0047|laṅ|Ā|1|du": [
+  "atūryāvahi"
+ ],
+ "04.0047|laṅ|Ā|1|pl": [
+  "atūryāmahi"
+ ],
+ "04.0047|laṅ|Ā|1|sg": [
+  "atūrye"
+ ],
+ "04.0047|laṅ|Ā|2|du": [
+  "atūryethām"
+ ],
+ "04.0047|laṅ|Ā|2|pl": [
+  "atūryadhvam"
+ ],
+ "04.0047|laṅ|Ā|2|sg": [
+  "atūryathāḥ"
+ ],
+ "04.0047|laṅ|Ā|3|du": [
+  "atūryetām"
+ ],
+ "04.0047|laṅ|Ā|3|pl": [
+  "atūryanta"
+ ],
+ "04.0047|laṅ|Ā|3|sg": [
+  "atūryata"
+ ],
+ "04.0047|laṭ|Ā|1|du": [
+  "tūryāvahe"
+ ],
+ "04.0047|laṭ|Ā|1|pl": [
+  "tūryāmahe"
+ ],
+ "04.0047|laṭ|Ā|1|sg": [
+  "tūrye"
+ ],
+ "04.0047|laṭ|Ā|2|du": [
+  "tūryethe"
+ ],
+ "04.0047|laṭ|Ā|2|pl": [
+  "tūryadhve"
+ ],
+ "04.0047|laṭ|Ā|2|sg": [
+  "tūryase"
+ ],
+ "04.0047|laṭ|Ā|3|du": [
+  "tūryete"
+ ],
+ "04.0047|laṭ|Ā|3|pl": [
+  "tūryante"
+ ],
+ "04.0047|laṭ|Ā|3|sg": [
+  "tūryate"
+ ],
+ "04.0048|laṅ|Ā|1|du": [
+  "adhūryāvahi"
+ ],
+ "04.0048|laṅ|Ā|1|pl": [
+  "adhūryāmahi"
+ ],
+ "04.0048|laṅ|Ā|1|sg": [
+  "adhūrye"
+ ],
+ "04.0048|laṅ|Ā|2|du": [
+  "adhūryethām"
+ ],
+ "04.0048|laṅ|Ā|2|pl": [
+  "adhūryadhvam"
+ ],
+ "04.0048|laṅ|Ā|2|sg": [
+  "adhūryathāḥ"
+ ],
+ "04.0048|laṅ|Ā|3|du": [
+  "adhūryetām"
+ ],
+ "04.0048|laṅ|Ā|3|pl": [
+  "adhūryanta"
+ ],
+ "04.0048|laṅ|Ā|3|sg": [
+  "adhūryata"
+ ],
+ "04.0048|laṭ|Ā|1|du": [
+  "dhūryāvahe"
+ ],
+ "04.0048|laṭ|Ā|1|pl": [
+  "dhūryāmahe"
+ ],
+ "04.0048|laṭ|Ā|1|sg": [
+  "dhūrye"
+ ],
+ "04.0048|laṭ|Ā|2|du": [
+  "dhūryethe"
+ ],
+ "04.0048|laṭ|Ā|2|pl": [
+  "dhūryadhve"
+ ],
+ "04.0048|laṭ|Ā|2|sg": [
+  "dhūryase"
+ ],
+ "04.0048|laṭ|Ā|3|du": [
+  "dhūryete"
+ ],
+ "04.0048|laṭ|Ā|3|pl": [
+  "dhūryante"
+ ],
+ "04.0048|laṭ|Ā|3|sg": [
+  "dhūryate"
+ ],
+ "04.0049|laṅ|Ā|1|du": [
+  "agūryāvahi"
+ ],
+ "04.0049|laṅ|Ā|1|pl": [
+  "agūryāmahi"
+ ],
+ "04.0049|laṅ|Ā|1|sg": [
+  "agūrye"
+ ],
+ "04.0049|laṅ|Ā|2|du": [
+  "agūryethām"
+ ],
+ "04.0049|laṅ|Ā|2|pl": [
+  "agūryadhvam"
+ ],
+ "04.0049|laṅ|Ā|2|sg": [
+  "agūryathāḥ"
+ ],
+ "04.0049|laṅ|Ā|3|du": [
+  "agūryetām"
+ ],
+ "04.0049|laṅ|Ā|3|pl": [
+  "agūryanta"
+ ],
+ "04.0049|laṅ|Ā|3|sg": [
+  "agūryata"
+ ],
+ "04.0049|laṭ|Ā|1|du": [
+  "gūryāvahe"
+ ],
+ "04.0049|laṭ|Ā|1|pl": [
+  "gūryāmahe"
+ ],
+ "04.0049|laṭ|Ā|1|sg": [
+  "gūrye"
+ ],
+ "04.0049|laṭ|Ā|2|du": [
+  "gūryethe"
+ ],
+ "04.0049|laṭ|Ā|2|pl": [
+  "gūryadhve"
+ ],
+ "04.0049|laṭ|Ā|2|sg": [
+  "gūryase"
+ ],
+ "04.0049|laṭ|Ā|3|du": [
+  "gūryete"
+ ],
+ "04.0049|laṭ|Ā|3|pl": [
+  "gūryante"
+ ],
+ "04.0049|laṭ|Ā|3|sg": [
+  "gūryate"
+ ],
+ "04.0050|laṅ|Ā|1|du": [
+  "aghūryāvahi"
+ ],
+ "04.0050|laṅ|Ā|1|pl": [
+  "aghūryāmahi"
+ ],
+ "04.0050|laṅ|Ā|1|sg": [
+  "aghūrye"
+ ],
+ "04.0050|laṅ|Ā|2|du": [
+  "aghūryethām"
+ ],
+ "04.0050|laṅ|Ā|2|pl": [
+  "aghūryadhvam"
+ ],
+ "04.0050|laṅ|Ā|2|sg": [
+  "aghūryathāḥ"
+ ],
+ "04.0050|laṅ|Ā|3|du": [
+  "aghūryetām"
+ ],
+ "04.0050|laṅ|Ā|3|pl": [
+  "aghūryanta"
+ ],
+ "04.0050|laṅ|Ā|3|sg": [
+  "aghūryata"
+ ],
+ "04.0050|laṭ|Ā|1|du": [
+  "ghūryāvahe"
+ ],
+ "04.0050|laṭ|Ā|1|pl": [
+  "ghūryāmahe"
+ ],
+ "04.0050|laṭ|Ā|1|sg": [
+  "ghūrye"
+ ],
+ "04.0050|laṭ|Ā|2|du": [
+  "ghūryethe"
+ ],
+ "04.0050|laṭ|Ā|2|pl": [
+  "ghūryadhve"
+ ],
+ "04.0050|laṭ|Ā|2|sg": [
+  "ghūryase"
+ ],
+ "04.0050|laṭ|Ā|3|du": [
+  "ghūryete"
+ ],
+ "04.0050|laṭ|Ā|3|pl": [
+  "ghūryante"
+ ],
+ "04.0050|laṭ|Ā|3|sg": [
+  "ghūryate"
+ ],
+ "04.0051|laṅ|Ā|1|du": [
+  "ajūryāvahi"
+ ],
+ "04.0051|laṅ|Ā|1|pl": [
+  "ajūryāmahi"
+ ],
+ "04.0051|laṅ|Ā|1|sg": [
+  "ajūrye"
+ ],
+ "04.0051|laṅ|Ā|2|du": [
+  "ajūryethām"
+ ],
+ "04.0051|laṅ|Ā|2|pl": [
+  "ajūryadhvam"
+ ],
+ "04.0051|laṅ|Ā|2|sg": [
+  "ajūryathāḥ"
+ ],
+ "04.0051|laṅ|Ā|3|du": [
+  "ajūryetām"
+ ],
+ "04.0051|laṅ|Ā|3|pl": [
+  "ajūryanta"
+ ],
+ "04.0051|laṅ|Ā|3|sg": [
+  "ajūryata"
+ ],
+ "04.0051|laṭ|Ā|1|du": [
+  "jūryāvahe"
+ ],
+ "04.0051|laṭ|Ā|1|pl": [
+  "jūryāmahe"
+ ],
+ "04.0051|laṭ|Ā|1|sg": [
+  "jūrye"
+ ],
+ "04.0051|laṭ|Ā|2|du": [
+  "jūryethe"
+ ],
+ "04.0051|laṭ|Ā|2|pl": [
+  "jūryadhve"
+ ],
+ "04.0051|laṭ|Ā|2|sg": [
+  "jūryase"
+ ],
+ "04.0051|laṭ|Ā|3|du": [
+  "jūryete"
+ ],
+ "04.0051|laṭ|Ā|3|pl": [
+  "jūryante"
+ ],
+ "04.0051|laṭ|Ā|3|sg": [
+  "jūryate"
+ ],
+ "04.0052|laṅ|Ā|1|du": [
+  "aśūryāvahi"
+ ],
+ "04.0052|laṅ|Ā|1|pl": [
+  "aśūryāmahi"
+ ],
+ "04.0052|laṅ|Ā|1|sg": [
+  "aśūrye"
+ ],
+ "04.0052|laṅ|Ā|2|du": [
+  "aśūryethām"
+ ],
+ "04.0052|laṅ|Ā|2|pl": [
+  "aśūryadhvam"
+ ],
+ "04.0052|laṅ|Ā|2|sg": [
+  "aśūryathāḥ"
+ ],
+ "04.0052|laṅ|Ā|3|du": [
+  "aśūryetām"
+ ],
+ "04.0052|laṅ|Ā|3|pl": [
+  "aśūryanta"
+ ],
+ "04.0052|laṅ|Ā|3|sg": [
+  "aśūryata"
+ ],
+ "04.0052|laṭ|Ā|1|du": [
+  "śūryāvahe"
+ ],
+ "04.0052|laṭ|Ā|1|pl": [
+  "śūryāmahe"
+ ],
+ "04.0052|laṭ|Ā|1|sg": [
+  "śūrye"
+ ],
+ "04.0052|laṭ|Ā|2|du": [
+  "śūryethe"
+ ],
+ "04.0052|laṭ|Ā|2|pl": [
+  "śūryadhve"
+ ],
+ "04.0052|laṭ|Ā|2|sg": [
+  "śūryase"
+ ],
+ "04.0052|laṭ|Ā|3|du": [
+  "śūryete"
+ ],
+ "04.0052|laṭ|Ā|3|pl": [
+  "śūryante"
+ ],
+ "04.0052|laṭ|Ā|3|sg": [
+  "śūryate"
+ ],
+ "04.0053|laṅ|Ā|1|du": [
+  "acūryāvahi"
+ ],
+ "04.0053|laṅ|Ā|1|pl": [
+  "acūryāmahi"
+ ],
+ "04.0053|laṅ|Ā|1|sg": [
+  "acūrye"
+ ],
+ "04.0053|laṅ|Ā|2|du": [
+  "acūryethām"
+ ],
+ "04.0053|laṅ|Ā|2|pl": [
+  "acūryadhvam"
+ ],
+ "04.0053|laṅ|Ā|2|sg": [
+  "acūryathāḥ"
+ ],
+ "04.0053|laṅ|Ā|3|du": [
+  "acūryetām"
+ ],
+ "04.0053|laṅ|Ā|3|pl": [
+  "acūryanta"
+ ],
+ "04.0053|laṅ|Ā|3|sg": [
+  "acūryata"
+ ],
+ "04.0053|laṭ|Ā|1|du": [
+  "cūryāvahe"
+ ],
+ "04.0053|laṭ|Ā|1|pl": [
+  "cūryāmahe"
+ ],
+ "04.0053|laṭ|Ā|1|sg": [
+  "cūrye"
+ ],
+ "04.0053|laṭ|Ā|2|du": [
+  "cūryethe"
+ ],
+ "04.0053|laṭ|Ā|2|pl": [
+  "cūryadhve"
+ ],
+ "04.0053|laṭ|Ā|2|sg": [
+  "cūryase"
+ ],
+ "04.0053|laṭ|Ā|3|du": [
+  "cūryete"
+ ],
+ "04.0053|laṭ|Ā|3|pl": [
+  "cūryante"
+ ],
+ "04.0053|laṭ|Ā|3|sg": [
+  "cūryate"
+ ],
+ "04.0054|laṅ|Ā|1|du": [
+  "atapyāvahi"
+ ],
+ "04.0054|laṅ|Ā|1|pl": [
+  "atapyāmahi"
+ ],
+ "04.0054|laṅ|Ā|1|sg": [
+  "atapye"
+ ],
+ "04.0054|laṅ|Ā|2|du": [
+  "atapyethām"
+ ],
+ "04.0054|laṅ|Ā|2|pl": [
+  "atapyadhvam"
+ ],
+ "04.0054|laṅ|Ā|2|sg": [
+  "atapyathāḥ"
+ ],
+ "04.0054|laṅ|Ā|3|du": [
+  "atapyetām"
+ ],
+ "04.0054|laṅ|Ā|3|pl": [
+  "atapyanta"
+ ],
+ "04.0054|laṅ|Ā|3|sg": [
+  "atapyata"
+ ],
+ "04.0054|laṭ|Ā|1|du": [
+  "tapyāvahe"
+ ],
+ "04.0054|laṭ|Ā|1|pl": [
+  "tapyāmahe"
+ ],
+ "04.0054|laṭ|Ā|1|sg": [
+  "tapye"
+ ],
+ "04.0054|laṭ|Ā|2|du": [
+  "tapyethe"
+ ],
+ "04.0054|laṭ|Ā|2|pl": [
+  "tapyadhve"
+ ],
+ "04.0054|laṭ|Ā|2|sg": [
+  "tapyase"
+ ],
+ "04.0054|laṭ|Ā|3|du": [
+  "tapyete"
+ ],
+ "04.0054|laṭ|Ā|3|pl": [
+  "tapyante"
+ ],
+ "04.0054|laṭ|Ā|3|sg": [
+  "tapyate"
+ ],
+ "04.0055|laṅ|Ā|1|du": [
+  "avṛtyāvahi"
+ ],
+ "04.0055|laṅ|Ā|1|pl": [
+  "avṛtyāmahi"
+ ],
+ "04.0055|laṅ|Ā|1|sg": [
+  "avṛtye"
+ ],
+ "04.0055|laṅ|Ā|2|du": [
+  "avṛtyethām"
+ ],
+ "04.0055|laṅ|Ā|2|pl": [
+  "avṛtyadhvam"
+ ],
+ "04.0055|laṅ|Ā|2|sg": [
+  "avṛtyathāḥ"
+ ],
+ "04.0055|laṅ|Ā|3|du": [
+  "avṛtyetām"
+ ],
+ "04.0055|laṅ|Ā|3|pl": [
+  "avṛtyanta"
+ ],
+ "04.0055|laṅ|Ā|3|sg": [
+  "avṛtyata"
+ ],
+ "04.0055|laṭ|Ā|1|du": [
+  "vṛtyāvahe"
+ ],
+ "04.0055|laṭ|Ā|1|pl": [
+  "vṛtyāmahe"
+ ],
+ "04.0055|laṭ|Ā|1|sg": [
+  "vṛtye"
+ ],
+ "04.0055|laṭ|Ā|2|du": [
+  "vṛtyethe"
+ ],
+ "04.0055|laṭ|Ā|2|pl": [
+  "vṛtyadhve"
+ ],
+ "04.0055|laṭ|Ā|2|sg": [
+  "vṛtyase"
+ ],
+ "04.0055|laṭ|Ā|3|du": [
+  "vṛtyete"
+ ],
+ "04.0055|laṭ|Ā|3|pl": [
+  "vṛtyante"
+ ],
+ "04.0055|laṭ|Ā|3|sg": [
+  "vṛtyate"
+ ],
+ "04.0056|laṅ|Ā|1|du": [
+  "avāvṛtyāvahi"
+ ],
+ "04.0056|laṅ|Ā|1|pl": [
+  "avāvṛtyāmahi"
+ ],
+ "04.0056|laṅ|Ā|1|sg": [
+  "avāvṛtye"
+ ],
+ "04.0056|laṅ|Ā|2|du": [
+  "avāvṛtyethām"
+ ],
+ "04.0056|laṅ|Ā|2|pl": [
+  "avāvṛtyadhvam"
+ ],
+ "04.0056|laṅ|Ā|2|sg": [
+  "avāvṛtyathāḥ"
+ ],
+ "04.0056|laṅ|Ā|3|du": [
+  "avāvṛtyetām"
+ ],
+ "04.0056|laṅ|Ā|3|pl": [
+  "avāvṛtyanta"
+ ],
+ "04.0056|laṅ|Ā|3|sg": [
+  "avāvṛtyata"
+ ],
+ "04.0056|laṭ|Ā|1|du": [
+  "vāvṛtyāvahe"
+ ],
+ "04.0056|laṭ|Ā|1|pl": [
+  "vāvṛtyāmahe"
+ ],
+ "04.0056|laṭ|Ā|1|sg": [
+  "vāvṛtye"
+ ],
+ "04.0056|laṭ|Ā|2|du": [
+  "vāvṛtyethe"
+ ],
+ "04.0056|laṭ|Ā|2|pl": [
+  "vāvṛtyadhve"
+ ],
+ "04.0056|laṭ|Ā|2|sg": [
+  "vāvṛtyase"
+ ],
+ "04.0056|laṭ|Ā|3|du": [
+  "vāvṛtyete"
+ ],
+ "04.0056|laṭ|Ā|3|pl": [
+  "vāvṛtyante"
+ ],
+ "04.0056|laṭ|Ā|3|sg": [
+  "vāvṛtyate"
+ ],
+ "04.0057|laṅ|Ā|1|du": [
+  "akliśyāvahi"
+ ],
+ "04.0057|laṅ|Ā|1|pl": [
+  "akliśyāmahi"
+ ],
+ "04.0057|laṅ|Ā|1|sg": [
+  "akliśye"
+ ],
+ "04.0057|laṅ|Ā|2|du": [
+  "akliśyethām"
+ ],
+ "04.0057|laṅ|Ā|2|pl": [
+  "akliśyadhvam"
+ ],
+ "04.0057|laṅ|Ā|2|sg": [
+  "akliśyathāḥ"
+ ],
+ "04.0057|laṅ|Ā|3|du": [
+  "akliśyetām"
+ ],
+ "04.0057|laṅ|Ā|3|pl": [
+  "akliśyanta"
+ ],
+ "04.0057|laṅ|Ā|3|sg": [
+  "akliśyata"
+ ],
+ "04.0057|laṭ|Ā|1|du": [
+  "kliśyāvahe"
+ ],
+ "04.0057|laṭ|Ā|1|pl": [
+  "kliśyāmahe"
+ ],
+ "04.0057|laṭ|Ā|1|sg": [
+  "kliśye"
+ ],
+ "04.0057|laṭ|Ā|2|du": [
+  "kliśyethe"
+ ],
+ "04.0057|laṭ|Ā|2|pl": [
+  "kliśyadhve"
+ ],
+ "04.0057|laṭ|Ā|2|sg": [
+  "kliśyase"
+ ],
+ "04.0057|laṭ|Ā|3|du": [
+  "kliśyete"
+ ],
+ "04.0057|laṭ|Ā|3|pl": [
+  "kliśyante"
+ ],
+ "04.0057|laṭ|Ā|3|sg": [
+  "kliśyate"
+ ],
+ "04.0058|laṅ|Ā|1|du": [
+  "akāśyāvahi"
+ ],
+ "04.0058|laṅ|Ā|1|pl": [
+  "akāśyāmahi"
+ ],
+ "04.0058|laṅ|Ā|1|sg": [
+  "akāśye"
+ ],
+ "04.0058|laṅ|Ā|2|du": [
+  "akāśyethām"
+ ],
+ "04.0058|laṅ|Ā|2|pl": [
+  "akāśyadhvam"
+ ],
+ "04.0058|laṅ|Ā|2|sg": [
+  "akāśyathāḥ"
+ ],
+ "04.0058|laṅ|Ā|3|du": [
+  "akāśyetām"
+ ],
+ "04.0058|laṅ|Ā|3|pl": [
+  "akāśyanta"
+ ],
+ "04.0058|laṅ|Ā|3|sg": [
+  "akāśyata"
+ ],
+ "04.0058|laṭ|Ā|1|du": [
+  "kāśyāvahe"
+ ],
+ "04.0058|laṭ|Ā|1|pl": [
+  "kāśyāmahe"
+ ],
+ "04.0058|laṭ|Ā|1|sg": [
+  "kāśye"
+ ],
+ "04.0058|laṭ|Ā|2|du": [
+  "kāśyethe"
+ ],
+ "04.0058|laṭ|Ā|2|pl": [
+  "kāśyadhve"
+ ],
+ "04.0058|laṭ|Ā|2|sg": [
+  "kāśyase"
+ ],
+ "04.0058|laṭ|Ā|3|du": [
+  "kāśyete"
+ ],
+ "04.0058|laṭ|Ā|3|pl": [
+  "kāśyante"
+ ],
+ "04.0058|laṭ|Ā|3|sg": [
+  "kāśyate"
+ ],
+ "04.0059|laṅ|Ā|1|du": [
+  "avāśyāvahi"
+ ],
+ "04.0059|laṅ|Ā|1|pl": [
+  "avāśyāmahi"
+ ],
+ "04.0059|laṅ|Ā|1|sg": [
+  "avāśye"
+ ],
+ "04.0059|laṅ|Ā|2|du": [
+  "avāśyethām"
+ ],
+ "04.0059|laṅ|Ā|2|pl": [
+  "avāśyadhvam"
+ ],
+ "04.0059|laṅ|Ā|2|sg": [
+  "avāśyathāḥ"
+ ],
+ "04.0059|laṅ|Ā|3|du": [
+  "avāśyetām"
+ ],
+ "04.0059|laṅ|Ā|3|pl": [
+  "avāśyanta"
+ ],
+ "04.0059|laṅ|Ā|3|sg": [
+  "avāśyata"
+ ],
+ "04.0059|laṭ|Ā|1|du": [
+  "vāśyāvahe"
+ ],
+ "04.0059|laṭ|Ā|1|pl": [
+  "vāśyāmahe"
+ ],
+ "04.0059|laṭ|Ā|1|sg": [
+  "vāśye"
+ ],
+ "04.0059|laṭ|Ā|2|du": [
+  "vāśyethe"
+ ],
+ "04.0059|laṭ|Ā|2|pl": [
+  "vāśyadhve"
+ ],
+ "04.0059|laṭ|Ā|2|sg": [
+  "vāśyase"
+ ],
+ "04.0059|laṭ|Ā|3|du": [
+  "vāśyete"
+ ],
+ "04.0059|laṭ|Ā|3|pl": [
+  "vāśyante"
+ ],
+ "04.0059|laṭ|Ā|3|sg": [
+  "vāśyate"
+ ],
+ "04.0060|laṅ|P|1|du": [
+  "amṛṣyāva"
+ ],
+ "04.0060|laṅ|P|1|pl": [
+  "amṛṣyāma"
+ ],
+ "04.0060|laṅ|P|1|sg": [
+  "amṛṣyam"
+ ],
+ "04.0060|laṅ|P|2|du": [
+  "amṛṣyatam"
+ ],
+ "04.0060|laṅ|P|2|pl": [
+  "amṛṣyata"
+ ],
+ "04.0060|laṅ|P|2|sg": [
+  "amṛṣyaḥ"
+ ],
+ "04.0060|laṅ|P|3|du": [
+  "amṛṣyatām"
+ ],
+ "04.0060|laṅ|P|3|pl": [
+  "amṛṣyan"
+ ],
+ "04.0060|laṅ|P|3|sg": [
+  "amṛṣyat",
+  "amṛṣyad"
+ ],
+ "04.0060|laṅ|Ā|1|du": [
+  "amṛṣyāvahi"
+ ],
+ "04.0060|laṅ|Ā|1|pl": [
+  "amṛṣyāmahi"
+ ],
+ "04.0060|laṅ|Ā|1|sg": [
+  "amṛṣye"
+ ],
+ "04.0060|laṅ|Ā|2|du": [
+  "amṛṣyethām"
+ ],
+ "04.0060|laṅ|Ā|2|pl": [
+  "amṛṣyadhvam"
+ ],
+ "04.0060|laṅ|Ā|2|sg": [
+  "amṛṣyathāḥ"
+ ],
+ "04.0060|laṅ|Ā|3|du": [
+  "amṛṣyetām"
+ ],
+ "04.0060|laṅ|Ā|3|pl": [
+  "amṛṣyanta"
+ ],
+ "04.0060|laṅ|Ā|3|sg": [
+  "amṛṣyata"
+ ],
+ "04.0060|laṭ|P|1|du": [
+  "mṛṣyāvaḥ"
+ ],
+ "04.0060|laṭ|P|1|pl": [
+  "mṛṣyāmaḥ"
+ ],
+ "04.0060|laṭ|P|1|sg": [
+  "mṛṣyāmi"
+ ],
+ "04.0060|laṭ|P|2|du": [
+  "mṛṣyathaḥ"
+ ],
+ "04.0060|laṭ|P|2|pl": [
+  "mṛṣyatha"
+ ],
+ "04.0060|laṭ|P|2|sg": [
+  "mṛṣyasi"
+ ],
+ "04.0060|laṭ|P|3|du": [
+  "mṛṣyataḥ"
+ ],
+ "04.0060|laṭ|P|3|pl": [
+  "mṛṣyanti"
+ ],
+ "04.0060|laṭ|P|3|sg": [
+  "mṛṣyati"
+ ],
+ "04.0060|laṭ|Ā|1|du": [
+  "mṛṣyāvahe"
+ ],
+ "04.0060|laṭ|Ā|1|pl": [
+  "mṛṣyāmahe"
+ ],
+ "04.0060|laṭ|Ā|1|sg": [
+  "mṛṣye"
+ ],
+ "04.0060|laṭ|Ā|2|du": [
+  "mṛṣyethe"
+ ],
+ "04.0060|laṭ|Ā|2|pl": [
+  "mṛṣyadhve"
+ ],
+ "04.0060|laṭ|Ā|2|sg": [
+  "mṛṣyase"
+ ],
+ "04.0060|laṭ|Ā|3|du": [
+  "mṛṣyete"
+ ],
+ "04.0060|laṭ|Ā|3|pl": [
+  "mṛṣyante"
+ ],
+ "04.0060|laṭ|Ā|3|sg": [
+  "mṛṣyate"
+ ],
+ "04.0061|laṅ|P|1|du": [
+  "aśucyāva"
+ ],
+ "04.0061|laṅ|P|1|pl": [
+  "aśucyāma"
+ ],
+ "04.0061|laṅ|P|1|sg": [
+  "aśucyam"
+ ],
+ "04.0061|laṅ|P|2|du": [
+  "aśucyatam"
+ ],
+ "04.0061|laṅ|P|2|pl": [
+  "aśucyata"
+ ],
+ "04.0061|laṅ|P|2|sg": [
+  "aśucyaḥ"
+ ],
+ "04.0061|laṅ|P|3|du": [
+  "aśucyatām"
+ ],
+ "04.0061|laṅ|P|3|pl": [
+  "aśucyan"
+ ],
+ "04.0061|laṅ|P|3|sg": [
+  "aśucyat",
+  "aśucyad"
+ ],
+ "04.0061|laṅ|Ā|1|du": [
+  "aśucyāvahi"
+ ],
+ "04.0061|laṅ|Ā|1|pl": [
+  "aśucyāmahi"
+ ],
+ "04.0061|laṅ|Ā|1|sg": [
+  "aśucye"
+ ],
+ "04.0061|laṅ|Ā|2|du": [
+  "aśucyethām"
+ ],
+ "04.0061|laṅ|Ā|2|pl": [
+  "aśucyadhvam"
+ ],
+ "04.0061|laṅ|Ā|2|sg": [
+  "aśucyathāḥ"
+ ],
+ "04.0061|laṅ|Ā|3|du": [
+  "aśucyetām"
+ ],
+ "04.0061|laṅ|Ā|3|pl": [
+  "aśucyanta"
+ ],
+ "04.0061|laṅ|Ā|3|sg": [
+  "aśucyata"
+ ],
+ "04.0061|laṭ|P|1|du": [
+  "śucyāvaḥ"
+ ],
+ "04.0061|laṭ|P|1|pl": [
+  "śucyāmaḥ"
+ ],
+ "04.0061|laṭ|P|1|sg": [
+  "śucyāmi"
+ ],
+ "04.0061|laṭ|P|2|du": [
+  "śucyathaḥ"
+ ],
+ "04.0061|laṭ|P|2|pl": [
+  "śucyatha"
+ ],
+ "04.0061|laṭ|P|2|sg": [
+  "śucyasi"
+ ],
+ "04.0061|laṭ|P|3|du": [
+  "śucyataḥ"
+ ],
+ "04.0061|laṭ|P|3|pl": [
+  "śucyanti"
+ ],
+ "04.0061|laṭ|P|3|sg": [
+  "śucyati"
+ ],
+ "04.0061|laṭ|Ā|1|du": [
+  "śucyāvahe"
+ ],
+ "04.0061|laṭ|Ā|1|pl": [
+  "śucyāmahe"
+ ],
+ "04.0061|laṭ|Ā|1|sg": [
+  "śucye"
+ ],
+ "04.0061|laṭ|Ā|2|du": [
+  "śucyethe"
+ ],
+ "04.0061|laṭ|Ā|2|pl": [
+  "śucyadhve"
+ ],
+ "04.0061|laṭ|Ā|2|sg": [
+  "śucyase"
+ ],
+ "04.0061|laṭ|Ā|3|du": [
+  "śucyete"
+ ],
+ "04.0061|laṭ|Ā|3|pl": [
+  "śucyante"
+ ],
+ "04.0061|laṭ|Ā|3|sg": [
+  "śucyate"
+ ],
+ "04.0062|laṅ|P|1|du": [
+  "anahyāva"
+ ],
+ "04.0062|laṅ|P|1|pl": [
+  "anahyāma"
+ ],
+ "04.0062|laṅ|P|1|sg": [
+  "anahyam"
+ ],
+ "04.0062|laṅ|P|2|du": [
+  "anahyatam"
+ ],
+ "04.0062|laṅ|P|2|pl": [
+  "anahyata"
+ ],
+ "04.0062|laṅ|P|2|sg": [
+  "anahyaḥ"
+ ],
+ "04.0062|laṅ|P|3|du": [
+  "anahyatām"
+ ],
+ "04.0062|laṅ|P|3|pl": [
+  "anahyan"
+ ],
+ "04.0062|laṅ|P|3|sg": [
+  "anahyat",
+  "anahyad"
+ ],
+ "04.0062|laṅ|Ā|1|du": [
+  "anahyāvahi"
+ ],
+ "04.0062|laṅ|Ā|1|pl": [
+  "anahyāmahi"
+ ],
+ "04.0062|laṅ|Ā|1|sg": [
+  "anahye"
+ ],
+ "04.0062|laṅ|Ā|2|du": [
+  "anahyethām"
+ ],
+ "04.0062|laṅ|Ā|2|pl": [
+  "anahyadhvam"
+ ],
+ "04.0062|laṅ|Ā|2|sg": [
+  "anahyathāḥ"
+ ],
+ "04.0062|laṅ|Ā|3|du": [
+  "anahyetām"
+ ],
+ "04.0062|laṅ|Ā|3|pl": [
+  "anahyanta"
+ ],
+ "04.0062|laṅ|Ā|3|sg": [
+  "anahyata"
+ ],
+ "04.0062|laṭ|P|1|du": [
+  "nahyāvaḥ"
+ ],
+ "04.0062|laṭ|P|1|pl": [
+  "nahyāmaḥ"
+ ],
+ "04.0062|laṭ|P|1|sg": [
+  "nahyāmi"
+ ],
+ "04.0062|laṭ|P|2|du": [
+  "nahyathaḥ"
+ ],
+ "04.0062|laṭ|P|2|pl": [
+  "nahyatha"
+ ],
+ "04.0062|laṭ|P|2|sg": [
+  "nahyasi"
+ ],
+ "04.0062|laṭ|P|3|du": [
+  "nahyataḥ"
+ ],
+ "04.0062|laṭ|P|3|pl": [
+  "nahyanti"
+ ],
+ "04.0062|laṭ|P|3|sg": [
+  "nahyati"
+ ],
+ "04.0062|laṭ|Ā|1|du": [
+  "nahyāvahe"
+ ],
+ "04.0062|laṭ|Ā|1|pl": [
+  "nahyāmahe"
+ ],
+ "04.0062|laṭ|Ā|1|sg": [
+  "nahye"
+ ],
+ "04.0062|laṭ|Ā|2|du": [
+  "nahyethe"
+ ],
+ "04.0062|laṭ|Ā|2|pl": [
+  "nahyadhve"
+ ],
+ "04.0062|laṭ|Ā|2|sg": [
+  "nahyase"
+ ],
+ "04.0062|laṭ|Ā|3|du": [
+  "nahyete"
+ ],
+ "04.0062|laṭ|Ā|3|pl": [
+  "nahyante"
+ ],
+ "04.0062|laṭ|Ā|3|sg": [
+  "nahyate"
+ ],
+ "04.0063|laṅ|P|1|du": [
+  "arajyāva"
+ ],
+ "04.0063|laṅ|P|1|pl": [
+  "arajyāma"
+ ],
+ "04.0063|laṅ|P|1|sg": [
+  "arajyam"
+ ],
+ "04.0063|laṅ|P|2|du": [
+  "arajyatam"
+ ],
+ "04.0063|laṅ|P|2|pl": [
+  "arajyata"
+ ],
+ "04.0063|laṅ|P|2|sg": [
+  "arajyaḥ"
+ ],
+ "04.0063|laṅ|P|3|du": [
+  "arajyatām"
+ ],
+ "04.0063|laṅ|P|3|pl": [
+  "arajyan"
+ ],
+ "04.0063|laṅ|P|3|sg": [
+  "arajyat",
+  "arajyad"
+ ],
+ "04.0063|laṅ|Ā|1|du": [
+  "arajyāvahi"
+ ],
+ "04.0063|laṅ|Ā|1|pl": [
+  "arajyāmahi"
+ ],
+ "04.0063|laṅ|Ā|1|sg": [
+  "arajye"
+ ],
+ "04.0063|laṅ|Ā|2|du": [
+  "arajyethām"
+ ],
+ "04.0063|laṅ|Ā|2|pl": [
+  "arajyadhvam"
+ ],
+ "04.0063|laṅ|Ā|2|sg": [
+  "arajyathāḥ"
+ ],
+ "04.0063|laṅ|Ā|3|du": [
+  "arajyetām"
+ ],
+ "04.0063|laṅ|Ā|3|pl": [
+  "arajyanta"
+ ],
+ "04.0063|laṅ|Ā|3|sg": [
+  "arajyata"
+ ],
+ "04.0063|laṭ|P|1|du": [
+  "rajyāvaḥ"
+ ],
+ "04.0063|laṭ|P|1|pl": [
+  "rajyāmaḥ"
+ ],
+ "04.0063|laṭ|P|1|sg": [
+  "rajyāmi"
+ ],
+ "04.0063|laṭ|P|2|du": [
+  "rajyathaḥ"
+ ],
+ "04.0063|laṭ|P|2|pl": [
+  "rajyatha"
+ ],
+ "04.0063|laṭ|P|2|sg": [
+  "rajyasi"
+ ],
+ "04.0063|laṭ|P|3|du": [
+  "rajyataḥ"
+ ],
+ "04.0063|laṭ|P|3|pl": [
+  "rajyanti"
+ ],
+ "04.0063|laṭ|P|3|sg": [
+  "rajyati"
+ ],
+ "04.0063|laṭ|Ā|1|du": [
+  "rajyāvahe"
+ ],
+ "04.0063|laṭ|Ā|1|pl": [
+  "rajyāmahe"
+ ],
+ "04.0063|laṭ|Ā|1|sg": [
+  "rajye"
+ ],
+ "04.0063|laṭ|Ā|2|du": [
+  "rajyethe"
+ ],
+ "04.0063|laṭ|Ā|2|pl": [
+  "rajyadhve"
+ ],
+ "04.0063|laṭ|Ā|2|sg": [
+  "rajyase"
+ ],
+ "04.0063|laṭ|Ā|3|du": [
+  "rajyete"
+ ],
+ "04.0063|laṭ|Ā|3|pl": [
+  "rajyante"
+ ],
+ "04.0063|laṭ|Ā|3|sg": [
+  "rajyate"
+ ],
+ "04.0064|laṅ|P|1|du": [
+  "aśapyāva"
+ ],
+ "04.0064|laṅ|P|1|pl": [
+  "aśapyāma"
+ ],
+ "04.0064|laṅ|P|1|sg": [
+  "aśapyam"
+ ],
+ "04.0064|laṅ|P|2|du": [
+  "aśapyatam"
+ ],
+ "04.0064|laṅ|P|2|pl": [
+  "aśapyata"
+ ],
+ "04.0064|laṅ|P|2|sg": [
+  "aśapyaḥ"
+ ],
+ "04.0064|laṅ|P|3|du": [
+  "aśapyatām"
+ ],
+ "04.0064|laṅ|P|3|pl": [
+  "aśapyan"
+ ],
+ "04.0064|laṅ|P|3|sg": [
+  "aśapyat",
+  "aśapyad"
+ ],
+ "04.0064|laṅ|Ā|1|du": [
+  "aśapyāvahi"
+ ],
+ "04.0064|laṅ|Ā|1|pl": [
+  "aśapyāmahi"
+ ],
+ "04.0064|laṅ|Ā|1|sg": [
+  "aśapye"
+ ],
+ "04.0064|laṅ|Ā|2|du": [
+  "aśapyethām"
+ ],
+ "04.0064|laṅ|Ā|2|pl": [
+  "aśapyadhvam"
+ ],
+ "04.0064|laṅ|Ā|2|sg": [
+  "aśapyathāḥ"
+ ],
+ "04.0064|laṅ|Ā|3|du": [
+  "aśapyetām"
+ ],
+ "04.0064|laṅ|Ā|3|pl": [
+  "aśapyanta"
+ ],
+ "04.0064|laṅ|Ā|3|sg": [
+  "aśapyata"
+ ],
+ "04.0064|laṭ|P|1|du": [
+  "śapyāvaḥ"
+ ],
+ "04.0064|laṭ|P|1|pl": [
+  "śapyāmaḥ"
+ ],
+ "04.0064|laṭ|P|1|sg": [
+  "śapyāmi"
+ ],
+ "04.0064|laṭ|P|2|du": [
+  "śapyathaḥ"
+ ],
+ "04.0064|laṭ|P|2|pl": [
+  "śapyatha"
+ ],
+ "04.0064|laṭ|P|2|sg": [
+  "śapyasi"
+ ],
+ "04.0064|laṭ|P|3|du": [
+  "śapyataḥ"
+ ],
+ "04.0064|laṭ|P|3|pl": [
+  "śapyanti"
+ ],
+ "04.0064|laṭ|P|3|sg": [
+  "śapyati"
+ ],
+ "04.0064|laṭ|Ā|1|du": [
+  "śapyāvahe"
+ ],
+ "04.0064|laṭ|Ā|1|pl": [
+  "śapyāmahe"
+ ],
+ "04.0064|laṭ|Ā|1|sg": [
+  "śapye"
+ ],
+ "04.0064|laṭ|Ā|2|du": [
+  "śapyethe"
+ ],
+ "04.0064|laṭ|Ā|2|pl": [
+  "śapyadhve"
+ ],
+ "04.0064|laṭ|Ā|2|sg": [
+  "śapyase"
+ ],
+ "04.0064|laṭ|Ā|3|du": [
+  "śapyete"
+ ],
+ "04.0064|laṭ|Ā|3|pl": [
+  "śapyante"
+ ],
+ "04.0064|laṭ|Ā|3|sg": [
+  "śapyate"
+ ],
+ "04.0065|laṅ|Ā|1|du": [
+  "apadyāvahi"
+ ],
+ "04.0065|laṅ|Ā|1|pl": [
+  "apadyāmahi"
+ ],
+ "04.0065|laṅ|Ā|1|sg": [
+  "apadye"
+ ],
+ "04.0065|laṅ|Ā|2|du": [
+  "apadyethām"
+ ],
+ "04.0065|laṅ|Ā|2|pl": [
+  "apadyadhvam"
+ ],
+ "04.0065|laṅ|Ā|2|sg": [
+  "apadyathāḥ"
+ ],
+ "04.0065|laṅ|Ā|3|du": [
+  "apadyetām"
+ ],
+ "04.0065|laṅ|Ā|3|pl": [
+  "apadyanta"
+ ],
+ "04.0065|laṅ|Ā|3|sg": [
+  "apadyata"
+ ],
+ "04.0065|laṭ|Ā|1|du": [
+  "padyāvahe"
+ ],
+ "04.0065|laṭ|Ā|1|pl": [
+  "padyāmahe"
+ ],
+ "04.0065|laṭ|Ā|1|sg": [
+  "padye"
+ ],
+ "04.0065|laṭ|Ā|2|du": [
+  "padyethe"
+ ],
+ "04.0065|laṭ|Ā|2|pl": [
+  "padyadhve"
+ ],
+ "04.0065|laṭ|Ā|2|sg": [
+  "padyase"
+ ],
+ "04.0065|laṭ|Ā|3|du": [
+  "padyete"
+ ],
+ "04.0065|laṭ|Ā|3|pl": [
+  "padyante"
+ ],
+ "04.0065|laṭ|Ā|3|sg": [
+  "padyate"
+ ],
+ "04.0066|laṅ|Ā|1|du": [
+  "akhidyāvahi"
+ ],
+ "04.0066|laṅ|Ā|1|pl": [
+  "akhidyāmahi"
+ ],
+ "04.0066|laṅ|Ā|1|sg": [
+  "akhidye"
+ ],
+ "04.0066|laṅ|Ā|2|du": [
+  "akhidyethām"
+ ],
+ "04.0066|laṅ|Ā|2|pl": [
+  "akhidyadhvam"
+ ],
+ "04.0066|laṅ|Ā|2|sg": [
+  "akhidyathāḥ"
+ ],
+ "04.0066|laṅ|Ā|3|du": [
+  "akhidyetām"
+ ],
+ "04.0066|laṅ|Ā|3|pl": [
+  "akhidyanta"
+ ],
+ "04.0066|laṅ|Ā|3|sg": [
+  "akhidyata"
+ ],
+ "04.0066|laṭ|Ā|1|du": [
+  "khidyāvahe"
+ ],
+ "04.0066|laṭ|Ā|1|pl": [
+  "khidyāmahe"
+ ],
+ "04.0066|laṭ|Ā|1|sg": [
+  "khidye"
+ ],
+ "04.0066|laṭ|Ā|2|du": [
+  "khidyethe"
+ ],
+ "04.0066|laṭ|Ā|2|pl": [
+  "khidyadhve"
+ ],
+ "04.0066|laṭ|Ā|2|sg": [
+  "khidyase"
+ ],
+ "04.0066|laṭ|Ā|3|du": [
+  "khidyete"
+ ],
+ "04.0066|laṭ|Ā|3|pl": [
+  "khidyante"
+ ],
+ "04.0066|laṭ|Ā|3|sg": [
+  "khidyate"
+ ],
+ "04.0067|laṅ|Ā|1|du": [
+  "avidyāvahi"
+ ],
+ "04.0067|laṅ|Ā|1|pl": [
+  "avidyāmahi"
+ ],
+ "04.0067|laṅ|Ā|1|sg": [
+  "avidye"
+ ],
+ "04.0067|laṅ|Ā|2|du": [
+  "avidyethām"
+ ],
+ "04.0067|laṅ|Ā|2|pl": [
+  "avidyadhvam"
+ ],
+ "04.0067|laṅ|Ā|2|sg": [
+  "avidyathāḥ"
+ ],
+ "04.0067|laṅ|Ā|3|du": [
+  "avidyetām"
+ ],
+ "04.0067|laṅ|Ā|3|pl": [
+  "avidyanta"
+ ],
+ "04.0067|laṅ|Ā|3|sg": [
+  "avidyata"
+ ],
+ "04.0067|laṭ|Ā|1|du": [
+  "vidyāvahe"
+ ],
+ "04.0067|laṭ|Ā|1|pl": [
+  "vidyāmahe"
+ ],
+ "04.0067|laṭ|Ā|1|sg": [
+  "vidye"
+ ],
+ "04.0067|laṭ|Ā|2|du": [
+  "vidyethe"
+ ],
+ "04.0067|laṭ|Ā|2|pl": [
+  "vidyadhve"
+ ],
+ "04.0067|laṭ|Ā|2|sg": [
+  "vidyase"
+ ],
+ "04.0067|laṭ|Ā|3|du": [
+  "vidyete"
+ ],
+ "04.0067|laṭ|Ā|3|pl": [
+  "vidyante"
+ ],
+ "04.0067|laṭ|Ā|3|sg": [
+  "vidyate"
+ ],
+ "04.0068|laṅ|Ā|1|du": [
+  "abudhyāvahi"
+ ],
+ "04.0068|laṅ|Ā|1|pl": [
+  "abudhyāmahi"
+ ],
+ "04.0068|laṅ|Ā|1|sg": [
+  "abudhye"
+ ],
+ "04.0068|laṅ|Ā|2|du": [
+  "abudhyethām"
+ ],
+ "04.0068|laṅ|Ā|2|pl": [
+  "abudhyadhvam"
+ ],
+ "04.0068|laṅ|Ā|2|sg": [
+  "abudhyathāḥ"
+ ],
+ "04.0068|laṅ|Ā|3|du": [
+  "abudhyetām"
+ ],
+ "04.0068|laṅ|Ā|3|pl": [
+  "abudhyanta"
+ ],
+ "04.0068|laṅ|Ā|3|sg": [
+  "abudhyata"
+ ],
+ "04.0068|laṭ|Ā|1|du": [
+  "budhyāvahe"
+ ],
+ "04.0068|laṭ|Ā|1|pl": [
+  "budhyāmahe"
+ ],
+ "04.0068|laṭ|Ā|1|sg": [
+  "budhye"
+ ],
+ "04.0068|laṭ|Ā|2|du": [
+  "budhyethe"
+ ],
+ "04.0068|laṭ|Ā|2|pl": [
+  "budhyadhve"
+ ],
+ "04.0068|laṭ|Ā|2|sg": [
+  "budhyase"
+ ],
+ "04.0068|laṭ|Ā|3|du": [
+  "budhyete"
+ ],
+ "04.0068|laṭ|Ā|3|pl": [
+  "budhyante"
+ ],
+ "04.0068|laṭ|Ā|3|sg": [
+  "budhyate"
+ ],
+ "04.0069|laṅ|Ā|1|du": [
+  "ayudhyāvahi"
+ ],
+ "04.0069|laṅ|Ā|1|pl": [
+  "ayudhyāmahi"
+ ],
+ "04.0069|laṅ|Ā|1|sg": [
+  "ayudhye"
+ ],
+ "04.0069|laṅ|Ā|2|du": [
+  "ayudhyethām"
+ ],
+ "04.0069|laṅ|Ā|2|pl": [
+  "ayudhyadhvam"
+ ],
+ "04.0069|laṅ|Ā|2|sg": [
+  "ayudhyathāḥ"
+ ],
+ "04.0069|laṅ|Ā|3|du": [
+  "ayudhyetām"
+ ],
+ "04.0069|laṅ|Ā|3|pl": [
+  "ayudhyanta"
+ ],
+ "04.0069|laṅ|Ā|3|sg": [
+  "ayudhyata"
+ ],
+ "04.0069|laṭ|Ā|1|du": [
+  "yudhyāvahe"
+ ],
+ "04.0069|laṭ|Ā|1|pl": [
+  "yudhyāmahe"
+ ],
+ "04.0069|laṭ|Ā|1|sg": [
+  "yudhye"
+ ],
+ "04.0069|laṭ|Ā|2|du": [
+  "yudhyethe"
+ ],
+ "04.0069|laṭ|Ā|2|pl": [
+  "yudhyadhve"
+ ],
+ "04.0069|laṭ|Ā|2|sg": [
+  "yudhyase"
+ ],
+ "04.0069|laṭ|Ā|3|du": [
+  "yudhyete"
+ ],
+ "04.0069|laṭ|Ā|3|pl": [
+  "yudhyante"
+ ],
+ "04.0069|laṭ|Ā|3|sg": [
+  "yudhyate"
+ ],
+ "04.0070|laṅ|Ā|1|du": [
+  "arudhyāvahi"
+ ],
+ "04.0070|laṅ|Ā|1|pl": [
+  "arudhyāmahi"
+ ],
+ "04.0070|laṅ|Ā|1|sg": [
+  "arudhye"
+ ],
+ "04.0070|laṅ|Ā|2|du": [
+  "arudhyethām"
+ ],
+ "04.0070|laṅ|Ā|2|pl": [
+  "arudhyadhvam"
+ ],
+ "04.0070|laṅ|Ā|2|sg": [
+  "arudhyathāḥ"
+ ],
+ "04.0070|laṅ|Ā|3|du": [
+  "arudhyetām"
+ ],
+ "04.0070|laṅ|Ā|3|pl": [
+  "arudhyanta"
+ ],
+ "04.0070|laṅ|Ā|3|sg": [
+  "arudhyata"
+ ],
+ "04.0070|laṭ|Ā|1|du": [
+  "rudhyāvahe"
+ ],
+ "04.0070|laṭ|Ā|1|pl": [
+  "rudhyāmahe"
+ ],
+ "04.0070|laṭ|Ā|1|sg": [
+  "rudhye"
+ ],
+ "04.0070|laṭ|Ā|2|du": [
+  "rudhyethe"
+ ],
+ "04.0070|laṭ|Ā|2|pl": [
+  "rudhyadhve"
+ ],
+ "04.0070|laṭ|Ā|2|sg": [
+  "rudhyase"
+ ],
+ "04.0070|laṭ|Ā|3|du": [
+  "rudhyete"
+ ],
+ "04.0070|laṭ|Ā|3|pl": [
+  "rudhyante"
+ ],
+ "04.0070|laṭ|Ā|3|sg": [
+  "rudhyate"
+ ],
+ "04.0071|laṅ|Ā|1|du": [
+  "āṇyāvahi"
+ ],
+ "04.0071|laṅ|Ā|1|pl": [
+  "āṇyāmahi"
+ ],
+ "04.0071|laṅ|Ā|1|sg": [
+  "āṇye"
+ ],
+ "04.0071|laṅ|Ā|2|du": [
+  "āṇyethām"
+ ],
+ "04.0071|laṅ|Ā|2|pl": [
+  "āṇyadhvam"
+ ],
+ "04.0071|laṅ|Ā|2|sg": [
+  "āṇyathāḥ"
+ ],
+ "04.0071|laṅ|Ā|3|du": [
+  "āṇyetām"
+ ],
+ "04.0071|laṅ|Ā|3|pl": [
+  "āṇyanta"
+ ],
+ "04.0071|laṅ|Ā|3|sg": [
+  "āṇyata"
+ ],
+ "04.0071|laṭ|Ā|1|du": [
+  "aṇyāvahe"
+ ],
+ "04.0071|laṭ|Ā|1|pl": [
+  "aṇyāmahe"
+ ],
+ "04.0071|laṭ|Ā|1|sg": [
+  "aṇye"
+ ],
+ "04.0071|laṭ|Ā|2|du": [
+  "aṇyethe"
+ ],
+ "04.0071|laṭ|Ā|2|pl": [
+  "aṇyadhve"
+ ],
+ "04.0071|laṭ|Ā|2|sg": [
+  "aṇyase"
+ ],
+ "04.0071|laṭ|Ā|3|du": [
+  "aṇyete"
+ ],
+ "04.0071|laṭ|Ā|3|pl": [
+  "aṇyante"
+ ],
+ "04.0071|laṭ|Ā|3|sg": [
+  "aṇyate"
+ ],
+ "04.0072|laṅ|Ā|1|du": [
+  "ānyāvahi"
+ ],
+ "04.0072|laṅ|Ā|1|pl": [
+  "ānyāmahi"
+ ],
+ "04.0072|laṅ|Ā|1|sg": [
+  "ānye"
+ ],
+ "04.0072|laṅ|Ā|2|du": [
+  "ānyethām"
+ ],
+ "04.0072|laṅ|Ā|2|pl": [
+  "ānyadhvam"
+ ],
+ "04.0072|laṅ|Ā|2|sg": [
+  "ānyathāḥ"
+ ],
+ "04.0072|laṅ|Ā|3|du": [
+  "ānyetām"
+ ],
+ "04.0072|laṅ|Ā|3|pl": [
+  "ānyanta"
+ ],
+ "04.0072|laṅ|Ā|3|sg": [
+  "ānyata"
+ ],
+ "04.0072|laṭ|Ā|1|du": [
+  "anyāvahe"
+ ],
+ "04.0072|laṭ|Ā|1|pl": [
+  "anyāmahe"
+ ],
+ "04.0072|laṭ|Ā|1|sg": [
+  "anye"
+ ],
+ "04.0072|laṭ|Ā|2|du": [
+  "anyethe"
+ ],
+ "04.0072|laṭ|Ā|2|pl": [
+  "anyadhve"
+ ],
+ "04.0072|laṭ|Ā|2|sg": [
+  "anyase"
+ ],
+ "04.0072|laṭ|Ā|3|du": [
+  "anyete"
+ ],
+ "04.0072|laṭ|Ā|3|pl": [
+  "anyante"
+ ],
+ "04.0072|laṭ|Ā|3|sg": [
+  "anyate"
+ ],
+ "04.0073|laṅ|Ā|1|du": [
+  "amanyāvahi"
+ ],
+ "04.0073|laṅ|Ā|1|pl": [
+  "amanyāmahi"
+ ],
+ "04.0073|laṅ|Ā|1|sg": [
+  "amanye"
+ ],
+ "04.0073|laṅ|Ā|2|du": [
+  "amanyethām"
+ ],
+ "04.0073|laṅ|Ā|2|pl": [
+  "amanyadhvam"
+ ],
+ "04.0073|laṅ|Ā|2|sg": [
+  "amanyathāḥ"
+ ],
+ "04.0073|laṅ|Ā|3|du": [
+  "amanyetām"
+ ],
+ "04.0073|laṅ|Ā|3|pl": [
+  "amanyanta"
+ ],
+ "04.0073|laṅ|Ā|3|sg": [
+  "amanyata"
+ ],
+ "04.0073|laṭ|Ā|1|du": [
+  "manyāvahe"
+ ],
+ "04.0073|laṭ|Ā|1|pl": [
+  "manyāmahe"
+ ],
+ "04.0073|laṭ|Ā|1|sg": [
+  "manye"
+ ],
+ "04.0073|laṭ|Ā|2|du": [
+  "manyethe"
+ ],
+ "04.0073|laṭ|Ā|2|pl": [
+  "manyadhve"
+ ],
+ "04.0073|laṭ|Ā|2|sg": [
+  "manyase"
+ ],
+ "04.0073|laṭ|Ā|3|du": [
+  "manyete"
+ ],
+ "04.0073|laṭ|Ā|3|pl": [
+  "manyante"
+ ],
+ "04.0073|laṭ|Ā|3|sg": [
+  "manyate"
+ ],
+ "04.0074|laṅ|Ā|1|du": [
+  "ayujyāvahi"
+ ],
+ "04.0074|laṅ|Ā|1|pl": [
+  "ayujyāmahi"
+ ],
+ "04.0074|laṅ|Ā|1|sg": [
+  "ayujye"
+ ],
+ "04.0074|laṅ|Ā|2|du": [
+  "ayujyethām"
+ ],
+ "04.0074|laṅ|Ā|2|pl": [
+  "ayujyadhvam"
+ ],
+ "04.0074|laṅ|Ā|2|sg": [
+  "ayujyathāḥ"
+ ],
+ "04.0074|laṅ|Ā|3|du": [
+  "ayujyetām"
+ ],
+ "04.0074|laṅ|Ā|3|pl": [
+  "ayujyanta"
+ ],
+ "04.0074|laṅ|Ā|3|sg": [
+  "ayujyata"
+ ],
+ "04.0074|laṭ|Ā|1|du": [
+  "yujyāvahe"
+ ],
+ "04.0074|laṭ|Ā|1|pl": [
+  "yujyāmahe"
+ ],
+ "04.0074|laṭ|Ā|1|sg": [
+  "yujye"
+ ],
+ "04.0074|laṭ|Ā|2|du": [
+  "yujyethe"
+ ],
+ "04.0074|laṭ|Ā|2|pl": [
+  "yujyadhve"
+ ],
+ "04.0074|laṭ|Ā|2|sg": [
+  "yujyase"
+ ],
+ "04.0074|laṭ|Ā|3|du": [
+  "yujyete"
+ ],
+ "04.0074|laṭ|Ā|3|pl": [
+  "yujyante"
+ ],
+ "04.0074|laṭ|Ā|3|sg": [
+  "yujyate"
+ ],
+ "04.0075|laṅ|Ā|1|du": [
+  "asṛjyāvahi"
+ ],
+ "04.0075|laṅ|Ā|1|pl": [
+  "asṛjyāmahi"
+ ],
+ "04.0075|laṅ|Ā|1|sg": [
+  "asṛjye"
+ ],
+ "04.0075|laṅ|Ā|2|du": [
+  "asṛjyethām"
+ ],
+ "04.0075|laṅ|Ā|2|pl": [
+  "asṛjyadhvam"
+ ],
+ "04.0075|laṅ|Ā|2|sg": [
+  "asṛjyathāḥ"
+ ],
+ "04.0075|laṅ|Ā|3|du": [
+  "asṛjyetām"
+ ],
+ "04.0075|laṅ|Ā|3|pl": [
+  "asṛjyanta"
+ ],
+ "04.0075|laṅ|Ā|3|sg": [
+  "asṛjyata"
+ ],
+ "04.0075|laṭ|Ā|1|du": [
+  "sṛjyāvahe"
+ ],
+ "04.0075|laṭ|Ā|1|pl": [
+  "sṛjyāmahe"
+ ],
+ "04.0075|laṭ|Ā|1|sg": [
+  "sṛjye"
+ ],
+ "04.0075|laṭ|Ā|2|du": [
+  "sṛjyethe"
+ ],
+ "04.0075|laṭ|Ā|2|pl": [
+  "sṛjyadhve"
+ ],
+ "04.0075|laṭ|Ā|2|sg": [
+  "sṛjyase"
+ ],
+ "04.0075|laṭ|Ā|3|du": [
+  "sṛjyete"
+ ],
+ "04.0075|laṭ|Ā|3|pl": [
+  "sṛjyante"
+ ],
+ "04.0075|laṭ|Ā|3|sg": [
+  "sṛjyate"
+ ],
+ "04.0076|laṅ|Ā|1|du": [
+  "aliśyāvahi"
+ ],
+ "04.0076|laṅ|Ā|1|pl": [
+  "aliśyāmahi"
+ ],
+ "04.0076|laṅ|Ā|1|sg": [
+  "aliśye"
+ ],
+ "04.0076|laṅ|Ā|2|du": [
+  "aliśyethām"
+ ],
+ "04.0076|laṅ|Ā|2|pl": [
+  "aliśyadhvam"
+ ],
+ "04.0076|laṅ|Ā|2|sg": [
+  "aliśyathāḥ"
+ ],
+ "04.0076|laṅ|Ā|3|du": [
+  "aliśyetām"
+ ],
+ "04.0076|laṅ|Ā|3|pl": [
+  "aliśyanta"
+ ],
+ "04.0076|laṅ|Ā|3|sg": [
+  "aliśyata"
+ ],
+ "04.0076|laṭ|Ā|1|du": [
+  "liśyāvahe"
+ ],
+ "04.0076|laṭ|Ā|1|pl": [
+  "liśyāmahe"
+ ],
+ "04.0076|laṭ|Ā|1|sg": [
+  "liśye"
+ ],
+ "04.0076|laṭ|Ā|2|du": [
+  "liśyethe"
+ ],
+ "04.0076|laṭ|Ā|2|pl": [
+  "liśyadhve"
+ ],
+ "04.0076|laṭ|Ā|2|sg": [
+  "liśyase"
+ ],
+ "04.0076|laṭ|Ā|3|du": [
+  "liśyete"
+ ],
+ "04.0076|laṭ|Ā|3|pl": [
+  "liśyante"
+ ],
+ "04.0076|laṭ|Ā|3|sg": [
+  "liśyate"
+ ],
+ "04.0077|laṅ|P|1|du": [
+  "arādhyāva"
+ ],
+ "04.0077|laṅ|P|1|pl": [
+  "arādhyāma"
+ ],
+ "04.0077|laṅ|P|1|sg": [
+  "arādhyam"
+ ],
+ "04.0077|laṅ|P|2|du": [
+  "arādhyatam"
+ ],
+ "04.0077|laṅ|P|2|pl": [
+  "arādhyata"
+ ],
+ "04.0077|laṅ|P|2|sg": [
+  "arādhyaḥ"
+ ],
+ "04.0077|laṅ|P|3|du": [
+  "arādhyatām"
+ ],
+ "04.0077|laṅ|P|3|pl": [
+  "arādhyan"
+ ],
+ "04.0077|laṅ|P|3|sg": [
+  "arādhyat",
+  "arādhyad"
+ ],
+ "04.0077|laṭ|P|1|du": [
+  "rādhyāvaḥ"
+ ],
+ "04.0077|laṭ|P|1|pl": [
+  "rādhyāmaḥ"
+ ],
+ "04.0077|laṭ|P|1|sg": [
+  "rādhyāmi"
+ ],
+ "04.0077|laṭ|P|2|du": [
+  "rādhyathaḥ"
+ ],
+ "04.0077|laṭ|P|2|pl": [
+  "rādhyatha"
+ ],
+ "04.0077|laṭ|P|2|sg": [
+  "rādhyasi"
+ ],
+ "04.0077|laṭ|P|3|du": [
+  "rādhyataḥ"
+ ],
+ "04.0077|laṭ|P|3|pl": [
+  "rādhyanti"
+ ],
+ "04.0077|laṭ|P|3|sg": [
+  "rādhyati"
+ ],
+ "04.0078|laṅ|P|1|du": [
+  "avidhyāva"
+ ],
+ "04.0078|laṅ|P|1|pl": [
+  "avidhyāma"
+ ],
+ "04.0078|laṅ|P|1|sg": [
+  "avidhyam"
+ ],
+ "04.0078|laṅ|P|2|du": [
+  "avidhyatam"
+ ],
+ "04.0078|laṅ|P|2|pl": [
+  "avidhyata"
+ ],
+ "04.0078|laṅ|P|2|sg": [
+  "avidhyaḥ"
+ ],
+ "04.0078|laṅ|P|3|du": [
+  "avidhyatām"
+ ],
+ "04.0078|laṅ|P|3|pl": [
+  "avidhyan"
+ ],
+ "04.0078|laṅ|P|3|sg": [
+  "avidhyat",
+  "avidhyad"
+ ],
+ "04.0078|laṭ|P|1|du": [
+  "vidhyāvaḥ"
+ ],
+ "04.0078|laṭ|P|1|pl": [
+  "vidhyāmaḥ"
+ ],
+ "04.0078|laṭ|P|1|sg": [
+  "vidhyāmi"
+ ],
+ "04.0078|laṭ|P|2|du": [
+  "vidhyathaḥ"
+ ],
+ "04.0078|laṭ|P|2|pl": [
+  "vidhyatha"
+ ],
+ "04.0078|laṭ|P|2|sg": [
+  "vidhyasi"
+ ],
+ "04.0078|laṭ|P|3|du": [
+  "vidhyataḥ"
+ ],
+ "04.0078|laṭ|P|3|pl": [
+  "vidhyanti"
+ ],
+ "04.0078|laṭ|P|3|sg": [
+  "vidhyati"
+ ],
+ "04.0079|laṅ|P|1|du": [
+  "apuṣyāva"
+ ],
+ "04.0079|laṅ|P|1|pl": [
+  "apuṣyāma"
+ ],
+ "04.0079|laṅ|P|1|sg": [
+  "apuṣyam"
+ ],
+ "04.0079|laṅ|P|2|du": [
+  "apuṣyatam"
+ ],
+ "04.0079|laṅ|P|2|pl": [
+  "apuṣyata"
+ ],
+ "04.0079|laṅ|P|2|sg": [
+  "apuṣyaḥ"
+ ],
+ "04.0079|laṅ|P|3|du": [
+  "apuṣyatām"
+ ],
+ "04.0079|laṅ|P|3|pl": [
+  "apuṣyan"
+ ],
+ "04.0079|laṅ|P|3|sg": [
+  "apuṣyat",
+  "apuṣyad"
+ ],
+ "04.0079|laṭ|P|1|du": [
+  "puṣyāvaḥ"
+ ],
+ "04.0079|laṭ|P|1|pl": [
+  "puṣyāmaḥ"
+ ],
+ "04.0079|laṭ|P|1|sg": [
+  "puṣyāmi"
+ ],
+ "04.0079|laṭ|P|2|du": [
+  "puṣyathaḥ"
+ ],
+ "04.0079|laṭ|P|2|pl": [
+  "puṣyatha"
+ ],
+ "04.0079|laṭ|P|2|sg": [
+  "puṣyasi"
+ ],
+ "04.0079|laṭ|P|3|du": [
+  "puṣyataḥ"
+ ],
+ "04.0079|laṭ|P|3|pl": [
+  "puṣyanti"
+ ],
+ "04.0079|laṭ|P|3|sg": [
+  "puṣyati"
+ ],
+ "04.0080|laṅ|P|1|du": [
+  "aśuṣyāva"
+ ],
+ "04.0080|laṅ|P|1|pl": [
+  "aśuṣyāma"
+ ],
+ "04.0080|laṅ|P|1|sg": [
+  "aśuṣyam"
+ ],
+ "04.0080|laṅ|P|2|du": [
+  "aśuṣyatam"
+ ],
+ "04.0080|laṅ|P|2|pl": [
+  "aśuṣyata"
+ ],
+ "04.0080|laṅ|P|2|sg": [
+  "aśuṣyaḥ"
+ ],
+ "04.0080|laṅ|P|3|du": [
+  "aśuṣyatām"
+ ],
+ "04.0080|laṅ|P|3|pl": [
+  "aśuṣyan"
+ ],
+ "04.0080|laṅ|P|3|sg": [
+  "aśuṣyat",
+  "aśuṣyad"
+ ],
+ "04.0080|laṭ|P|1|du": [
+  "śuṣyāvaḥ"
+ ],
+ "04.0080|laṭ|P|1|pl": [
+  "śuṣyāmaḥ"
+ ],
+ "04.0080|laṭ|P|1|sg": [
+  "śuṣyāmi"
+ ],
+ "04.0080|laṭ|P|2|du": [
+  "śuṣyathaḥ"
+ ],
+ "04.0080|laṭ|P|2|pl": [
+  "śuṣyatha"
+ ],
+ "04.0080|laṭ|P|2|sg": [
+  "śuṣyasi"
+ ],
+ "04.0080|laṭ|P|3|du": [
+  "śuṣyataḥ"
+ ],
+ "04.0080|laṭ|P|3|pl": [
+  "śuṣyanti"
+ ],
+ "04.0080|laṭ|P|3|sg": [
+  "śuṣyati"
+ ],
+ "04.0081|laṅ|P|1|du": [
+  "atuṣyāva"
+ ],
+ "04.0081|laṅ|P|1|pl": [
+  "atuṣyāma"
+ ],
+ "04.0081|laṅ|P|1|sg": [
+  "atuṣyam"
+ ],
+ "04.0081|laṅ|P|2|du": [
+  "atuṣyatam"
+ ],
+ "04.0081|laṅ|P|2|pl": [
+  "atuṣyata"
+ ],
+ "04.0081|laṅ|P|2|sg": [
+  "atuṣyaḥ"
+ ],
+ "04.0081|laṅ|P|3|du": [
+  "atuṣyatām"
+ ],
+ "04.0081|laṅ|P|3|pl": [
+  "atuṣyan"
+ ],
+ "04.0081|laṅ|P|3|sg": [
+  "atuṣyat",
+  "atuṣyad"
+ ],
+ "04.0081|laṭ|P|1|du": [
+  "tuṣyāvaḥ"
+ ],
+ "04.0081|laṭ|P|1|pl": [
+  "tuṣyāmaḥ"
+ ],
+ "04.0081|laṭ|P|1|sg": [
+  "tuṣyāmi"
+ ],
+ "04.0081|laṭ|P|2|du": [
+  "tuṣyathaḥ"
+ ],
+ "04.0081|laṭ|P|2|pl": [
+  "tuṣyatha"
+ ],
+ "04.0081|laṭ|P|2|sg": [
+  "tuṣyasi"
+ ],
+ "04.0081|laṭ|P|3|du": [
+  "tuṣyataḥ"
+ ],
+ "04.0081|laṭ|P|3|pl": [
+  "tuṣyanti"
+ ],
+ "04.0081|laṭ|P|3|sg": [
+  "tuṣyati"
+ ],
+ "04.0082|laṅ|P|1|du": [
+  "aduṣyāva"
+ ],
+ "04.0082|laṅ|P|1|pl": [
+  "aduṣyāma"
+ ],
+ "04.0082|laṅ|P|1|sg": [
+  "aduṣyam"
+ ],
+ "04.0082|laṅ|P|2|du": [
+  "aduṣyatam"
+ ],
+ "04.0082|laṅ|P|2|pl": [
+  "aduṣyata"
+ ],
+ "04.0082|laṅ|P|2|sg": [
+  "aduṣyaḥ"
+ ],
+ "04.0082|laṅ|P|3|du": [
+  "aduṣyatām"
+ ],
+ "04.0082|laṅ|P|3|pl": [
+  "aduṣyan"
+ ],
+ "04.0082|laṅ|P|3|sg": [
+  "aduṣyat",
+  "aduṣyad"
+ ],
+ "04.0082|laṭ|P|1|du": [
+  "duṣyāvaḥ"
+ ],
+ "04.0082|laṭ|P|1|pl": [
+  "duṣyāmaḥ"
+ ],
+ "04.0082|laṭ|P|1|sg": [
+  "duṣyāmi"
+ ],
+ "04.0082|laṭ|P|2|du": [
+  "duṣyathaḥ"
+ ],
+ "04.0082|laṭ|P|2|pl": [
+  "duṣyatha"
+ ],
+ "04.0082|laṭ|P|2|sg": [
+  "duṣyasi"
+ ],
+ "04.0082|laṭ|P|3|du": [
+  "duṣyataḥ"
+ ],
+ "04.0082|laṭ|P|3|pl": [
+  "duṣyanti"
+ ],
+ "04.0082|laṭ|P|3|sg": [
+  "duṣyati"
+ ],
+ "04.0083|laṅ|P|1|du": [
+  "aśliṣyāva"
+ ],
+ "04.0083|laṅ|P|1|pl": [
+  "aśliṣyāma"
+ ],
+ "04.0083|laṅ|P|1|sg": [
+  "aśliṣyam"
+ ],
+ "04.0083|laṅ|P|2|du": [
+  "aśliṣyatam"
+ ],
+ "04.0083|laṅ|P|2|pl": [
+  "aśliṣyata"
+ ],
+ "04.0083|laṅ|P|2|sg": [
+  "aśliṣyaḥ"
+ ],
+ "04.0083|laṅ|P|3|du": [
+  "aśliṣyatām"
+ ],
+ "04.0083|laṅ|P|3|pl": [
+  "aśliṣyan"
+ ],
+ "04.0083|laṅ|P|3|sg": [
+  "aśliṣyat",
+  "aśliṣyad"
+ ],
+ "04.0083|laṭ|P|1|du": [
+  "śliṣyāvaḥ"
+ ],
+ "04.0083|laṭ|P|1|pl": [
+  "śliṣyāmaḥ"
+ ],
+ "04.0083|laṭ|P|1|sg": [
+  "śliṣyāmi"
+ ],
+ "04.0083|laṭ|P|2|du": [
+  "śliṣyathaḥ"
+ ],
+ "04.0083|laṭ|P|2|pl": [
+  "śliṣyatha"
+ ],
+ "04.0083|laṭ|P|2|sg": [
+  "śliṣyasi"
+ ],
+ "04.0083|laṭ|P|3|du": [
+  "śliṣyataḥ"
+ ],
+ "04.0083|laṭ|P|3|pl": [
+  "śliṣyanti"
+ ],
+ "04.0083|laṭ|P|3|sg": [
+  "śliṣyati"
+ ],
+ "04.0084|laṅ|P|1|du": [
+  "aśakyāva"
+ ],
+ "04.0084|laṅ|P|1|pl": [
+  "aśakyāma"
+ ],
+ "04.0084|laṅ|P|1|sg": [
+  "aśakyam"
+ ],
+ "04.0084|laṅ|P|2|du": [
+  "aśakyatam"
+ ],
+ "04.0084|laṅ|P|2|pl": [
+  "aśakyata"
+ ],
+ "04.0084|laṅ|P|2|sg": [
+  "aśakyaḥ"
+ ],
+ "04.0084|laṅ|P|3|du": [
+  "aśakyatām"
+ ],
+ "04.0084|laṅ|P|3|pl": [
+  "aśakyan"
+ ],
+ "04.0084|laṅ|P|3|sg": [
+  "aśakyat",
+  "aśakyad"
+ ],
+ "04.0084|laṅ|Ā|1|du": [
+  "aśakyāvahi"
+ ],
+ "04.0084|laṅ|Ā|1|pl": [
+  "aśakyāmahi"
+ ],
+ "04.0084|laṅ|Ā|1|sg": [
+  "aśakye"
+ ],
+ "04.0084|laṅ|Ā|2|du": [
+  "aśakyethām"
+ ],
+ "04.0084|laṅ|Ā|2|pl": [
+  "aśakyadhvam"
+ ],
+ "04.0084|laṅ|Ā|2|sg": [
+  "aśakyathāḥ"
+ ],
+ "04.0084|laṅ|Ā|3|du": [
+  "aśakyetām"
+ ],
+ "04.0084|laṅ|Ā|3|pl": [
+  "aśakyanta"
+ ],
+ "04.0084|laṅ|Ā|3|sg": [
+  "aśakyata"
+ ],
+ "04.0084|laṭ|P|1|du": [
+  "śakyāvaḥ"
+ ],
+ "04.0084|laṭ|P|1|pl": [
+  "śakyāmaḥ"
+ ],
+ "04.0084|laṭ|P|1|sg": [
+  "śakyāmi"
+ ],
+ "04.0084|laṭ|P|2|du": [
+  "śakyathaḥ"
+ ],
+ "04.0084|laṭ|P|2|pl": [
+  "śakyatha"
+ ],
+ "04.0084|laṭ|P|2|sg": [
+  "śakyasi"
+ ],
+ "04.0084|laṭ|P|3|du": [
+  "śakyataḥ"
+ ],
+ "04.0084|laṭ|P|3|pl": [
+  "śakyanti"
+ ],
+ "04.0084|laṭ|P|3|sg": [
+  "śakyati"
+ ],
+ "04.0084|laṭ|Ā|1|du": [
+  "śakyāvahe"
+ ],
+ "04.0084|laṭ|Ā|1|pl": [
+  "śakyāmahe"
+ ],
+ "04.0084|laṭ|Ā|1|sg": [
+  "śakye"
+ ],
+ "04.0084|laṭ|Ā|2|du": [
+  "śakyethe"
+ ],
+ "04.0084|laṭ|Ā|2|pl": [
+  "śakyadhve"
+ ],
+ "04.0084|laṭ|Ā|2|sg": [
+  "śakyase"
+ ],
+ "04.0084|laṭ|Ā|3|du": [
+  "śakyete"
+ ],
+ "04.0084|laṭ|Ā|3|pl": [
+  "śakyante"
+ ],
+ "04.0084|laṭ|Ā|3|sg": [
+  "śakyate"
+ ],
+ "04.0085|laṅ|P|1|du": [
+  "asvidyāva"
+ ],
+ "04.0085|laṅ|P|1|pl": [
+  "asvidyāma"
+ ],
+ "04.0085|laṅ|P|1|sg": [
+  "asvidyam"
+ ],
+ "04.0085|laṅ|P|2|du": [
+  "asvidyatam"
+ ],
+ "04.0085|laṅ|P|2|pl": [
+  "asvidyata"
+ ],
+ "04.0085|laṅ|P|2|sg": [
+  "asvidyaḥ"
+ ],
+ "04.0085|laṅ|P|3|du": [
+  "asvidyatām"
+ ],
+ "04.0085|laṅ|P|3|pl": [
+  "asvidyan"
+ ],
+ "04.0085|laṅ|P|3|sg": [
+  "asvidyat",
+  "asvidyad"
+ ],
+ "04.0085|laṭ|P|1|du": [
+  "svidyāvaḥ"
+ ],
+ "04.0085|laṭ|P|1|pl": [
+  "svidyāmaḥ"
+ ],
+ "04.0085|laṭ|P|1|sg": [
+  "svidyāmi"
+ ],
+ "04.0085|laṭ|P|2|du": [
+  "svidyathaḥ"
+ ],
+ "04.0085|laṭ|P|2|pl": [
+  "svidyatha"
+ ],
+ "04.0085|laṭ|P|2|sg": [
+  "svidyasi"
+ ],
+ "04.0085|laṭ|P|3|du": [
+  "svidyataḥ"
+ ],
+ "04.0085|laṭ|P|3|pl": [
+  "svidyanti"
+ ],
+ "04.0085|laṭ|P|3|sg": [
+  "svidyati"
+ ],
+ "04.0086|laṅ|P|1|du": [
+  "akrudhyāva"
+ ],
+ "04.0086|laṅ|P|1|pl": [
+  "akrudhyāma"
+ ],
+ "04.0086|laṅ|P|1|sg": [
+  "akrudhyam"
+ ],
+ "04.0086|laṅ|P|2|du": [
+  "akrudhyatam"
+ ],
+ "04.0086|laṅ|P|2|pl": [
+  "akrudhyata"
+ ],
+ "04.0086|laṅ|P|2|sg": [
+  "akrudhyaḥ"
+ ],
+ "04.0086|laṅ|P|3|du": [
+  "akrudhyatām"
+ ],
+ "04.0086|laṅ|P|3|pl": [
+  "akrudhyan"
+ ],
+ "04.0086|laṅ|P|3|sg": [
+  "akrudhyat",
+  "akrudhyad"
+ ],
+ "04.0086|laṭ|P|1|du": [
+  "krudhyāvaḥ"
+ ],
+ "04.0086|laṭ|P|1|pl": [
+  "krudhyāmaḥ"
+ ],
+ "04.0086|laṭ|P|1|sg": [
+  "krudhyāmi"
+ ],
+ "04.0086|laṭ|P|2|du": [
+  "krudhyathaḥ"
+ ],
+ "04.0086|laṭ|P|2|pl": [
+  "krudhyatha"
+ ],
+ "04.0086|laṭ|P|2|sg": [
+  "krudhyasi"
+ ],
+ "04.0086|laṭ|P|3|du": [
+  "krudhyataḥ"
+ ],
+ "04.0086|laṭ|P|3|pl": [
+  "krudhyanti"
+ ],
+ "04.0086|laṭ|P|3|sg": [
+  "krudhyati"
+ ],
+ "04.0087|laṅ|P|1|du": [
+  "akṣudhyāva"
+ ],
+ "04.0087|laṅ|P|1|pl": [
+  "akṣudhyāma"
+ ],
+ "04.0087|laṅ|P|1|sg": [
+  "akṣudhyam"
+ ],
+ "04.0087|laṅ|P|2|du": [
+  "akṣudhyatam"
+ ],
+ "04.0087|laṅ|P|2|pl": [
+  "akṣudhyata"
+ ],
+ "04.0087|laṅ|P|2|sg": [
+  "akṣudhyaḥ"
+ ],
+ "04.0087|laṅ|P|3|du": [
+  "akṣudhyatām"
+ ],
+ "04.0087|laṅ|P|3|pl": [
+  "akṣudhyan"
+ ],
+ "04.0087|laṅ|P|3|sg": [
+  "akṣudhyat",
+  "akṣudhyad"
+ ],
+ "04.0087|laṭ|P|1|du": [
+  "kṣudhyāvaḥ"
+ ],
+ "04.0087|laṭ|P|1|pl": [
+  "kṣudhyāmaḥ"
+ ],
+ "04.0087|laṭ|P|1|sg": [
+  "kṣudhyāmi"
+ ],
+ "04.0087|laṭ|P|2|du": [
+  "kṣudhyathaḥ"
+ ],
+ "04.0087|laṭ|P|2|pl": [
+  "kṣudhyatha"
+ ],
+ "04.0087|laṭ|P|2|sg": [
+  "kṣudhyasi"
+ ],
+ "04.0087|laṭ|P|3|du": [
+  "kṣudhyataḥ"
+ ],
+ "04.0087|laṭ|P|3|pl": [
+  "kṣudhyanti"
+ ],
+ "04.0087|laṭ|P|3|sg": [
+  "kṣudhyati"
+ ],
+ "04.0088|laṅ|P|1|du": [
+  "aśudhyāva"
+ ],
+ "04.0088|laṅ|P|1|pl": [
+  "aśudhyāma"
+ ],
+ "04.0088|laṅ|P|1|sg": [
+  "aśudhyam"
+ ],
+ "04.0088|laṅ|P|2|du": [
+  "aśudhyatam"
+ ],
+ "04.0088|laṅ|P|2|pl": [
+  "aśudhyata"
+ ],
+ "04.0088|laṅ|P|2|sg": [
+  "aśudhyaḥ"
+ ],
+ "04.0088|laṅ|P|3|du": [
+  "aśudhyatām"
+ ],
+ "04.0088|laṅ|P|3|pl": [
+  "aśudhyan"
+ ],
+ "04.0088|laṅ|P|3|sg": [
+  "aśudhyat",
+  "aśudhyad"
+ ],
+ "04.0088|laṭ|P|1|du": [
+  "śudhyāvaḥ"
+ ],
+ "04.0088|laṭ|P|1|pl": [
+  "śudhyāmaḥ"
+ ],
+ "04.0088|laṭ|P|1|sg": [
+  "śudhyāmi"
+ ],
+ "04.0088|laṭ|P|2|du": [
+  "śudhyathaḥ"
+ ],
+ "04.0088|laṭ|P|2|pl": [
+  "śudhyatha"
+ ],
+ "04.0088|laṭ|P|2|sg": [
+  "śudhyasi"
+ ],
+ "04.0088|laṭ|P|3|du": [
+  "śudhyataḥ"
+ ],
+ "04.0088|laṭ|P|3|pl": [
+  "śudhyanti"
+ ],
+ "04.0088|laṭ|P|3|sg": [
+  "śudhyati"
+ ],
+ "04.0089|laṅ|P|1|du": [
+  "asidhyāva"
+ ],
+ "04.0089|laṅ|P|1|pl": [
+  "asidhyāma"
+ ],
+ "04.0089|laṅ|P|1|sg": [
+  "asidhyam"
+ ],
+ "04.0089|laṅ|P|2|du": [
+  "asidhyatam"
+ ],
+ "04.0089|laṅ|P|2|pl": [
+  "asidhyata"
+ ],
+ "04.0089|laṅ|P|2|sg": [
+  "asidhyaḥ"
+ ],
+ "04.0089|laṅ|P|3|du": [
+  "asidhyatām"
+ ],
+ "04.0089|laṅ|P|3|pl": [
+  "asidhyan"
+ ],
+ "04.0089|laṅ|P|3|sg": [
+  "asidhyat",
+  "asidhyad"
+ ],
+ "04.0089|laṭ|P|1|du": [
+  "sidhyāvaḥ"
+ ],
+ "04.0089|laṭ|P|1|pl": [
+  "sidhyāmaḥ"
+ ],
+ "04.0089|laṭ|P|1|sg": [
+  "sidhyāmi"
+ ],
+ "04.0089|laṭ|P|2|du": [
+  "sidhyathaḥ"
+ ],
+ "04.0089|laṭ|P|2|pl": [
+  "sidhyatha"
+ ],
+ "04.0089|laṭ|P|2|sg": [
+  "sidhyasi"
+ ],
+ "04.0089|laṭ|P|3|du": [
+  "sidhyataḥ"
+ ],
+ "04.0089|laṭ|P|3|pl": [
+  "sidhyanti"
+ ],
+ "04.0089|laṭ|P|3|sg": [
+  "sidhyati"
+ ],
+ "04.0090|laṅ|P|1|du": [
+  "aradhyāva"
+ ],
+ "04.0090|laṅ|P|1|pl": [
+  "aradhyāma"
+ ],
+ "04.0090|laṅ|P|1|sg": [
+  "aradhyam"
+ ],
+ "04.0090|laṅ|P|2|du": [
+  "aradhyatam"
+ ],
+ "04.0090|laṅ|P|2|pl": [
+  "aradhyata"
+ ],
+ "04.0090|laṅ|P|2|sg": [
+  "aradhyaḥ"
+ ],
+ "04.0090|laṅ|P|3|du": [
+  "aradhyatām"
+ ],
+ "04.0090|laṅ|P|3|pl": [
+  "aradhyan"
+ ],
+ "04.0090|laṅ|P|3|sg": [
+  "aradhyat",
+  "aradhyad"
+ ],
+ "04.0090|laṭ|P|1|du": [
+  "radhyāvaḥ"
+ ],
+ "04.0090|laṭ|P|1|pl": [
+  "radhyāmaḥ"
+ ],
+ "04.0090|laṭ|P|1|sg": [
+  "radhyāmi"
+ ],
+ "04.0090|laṭ|P|2|du": [
+  "radhyathaḥ"
+ ],
+ "04.0090|laṭ|P|2|pl": [
+  "radhyatha"
+ ],
+ "04.0090|laṭ|P|2|sg": [
+  "radhyasi"
+ ],
+ "04.0090|laṭ|P|3|du": [
+  "radhyataḥ"
+ ],
+ "04.0090|laṭ|P|3|pl": [
+  "radhyanti"
+ ],
+ "04.0090|laṭ|P|3|sg": [
+  "radhyati"
+ ],
+ "04.0091|laṅ|P|1|du": [
+  "anaśyāva"
+ ],
+ "04.0091|laṅ|P|1|pl": [
+  "anaśyāma"
+ ],
+ "04.0091|laṅ|P|1|sg": [
+  "anaśyam"
+ ],
+ "04.0091|laṅ|P|2|du": [
+  "anaśyatam"
+ ],
+ "04.0091|laṅ|P|2|pl": [
+  "anaśyata"
+ ],
+ "04.0091|laṅ|P|2|sg": [
+  "anaśyaḥ"
+ ],
+ "04.0091|laṅ|P|3|du": [
+  "anaśyatām"
+ ],
+ "04.0091|laṅ|P|3|pl": [
+  "anaśyan"
+ ],
+ "04.0091|laṅ|P|3|sg": [
+  "anaśyat",
+  "anaśyad"
+ ],
+ "04.0091|laṭ|P|1|du": [
+  "naśyāvaḥ"
+ ],
+ "04.0091|laṭ|P|1|pl": [
+  "naśyāmaḥ"
+ ],
+ "04.0091|laṭ|P|1|sg": [
+  "naśyāmi"
+ ],
+ "04.0091|laṭ|P|2|du": [
+  "naśyathaḥ"
+ ],
+ "04.0091|laṭ|P|2|pl": [
+  "naśyatha"
+ ],
+ "04.0091|laṭ|P|2|sg": [
+  "naśyasi"
+ ],
+ "04.0091|laṭ|P|3|du": [
+  "naśyataḥ"
+ ],
+ "04.0091|laṭ|P|3|pl": [
+  "naśyanti"
+ ],
+ "04.0091|laṭ|P|3|sg": [
+  "naśyati"
+ ],
+ "04.0092|laṅ|P|1|du": [
+  "atṛpyāva"
+ ],
+ "04.0092|laṅ|P|1|pl": [
+  "atṛpyāma"
+ ],
+ "04.0092|laṅ|P|1|sg": [
+  "atṛpyam"
+ ],
+ "04.0092|laṅ|P|2|du": [
+  "atṛpyatam"
+ ],
+ "04.0092|laṅ|P|2|pl": [
+  "atṛpyata"
+ ],
+ "04.0092|laṅ|P|2|sg": [
+  "atṛpyaḥ"
+ ],
+ "04.0092|laṅ|P|3|du": [
+  "atṛpyatām"
+ ],
+ "04.0092|laṅ|P|3|pl": [
+  "atṛpyan"
+ ],
+ "04.0092|laṅ|P|3|sg": [
+  "atṛpyat",
+  "atṛpyad"
+ ],
+ "04.0092|laṭ|P|1|du": [
+  "tṛpyāvaḥ"
+ ],
+ "04.0092|laṭ|P|1|pl": [
+  "tṛpyāmaḥ"
+ ],
+ "04.0092|laṭ|P|1|sg": [
+  "tṛpyāmi"
+ ],
+ "04.0092|laṭ|P|2|du": [
+  "tṛpyathaḥ"
+ ],
+ "04.0092|laṭ|P|2|pl": [
+  "tṛpyatha"
+ ],
+ "04.0092|laṭ|P|2|sg": [
+  "tṛpyasi"
+ ],
+ "04.0092|laṭ|P|3|du": [
+  "tṛpyataḥ"
+ ],
+ "04.0092|laṭ|P|3|pl": [
+  "tṛpyanti"
+ ],
+ "04.0092|laṭ|P|3|sg": [
+  "tṛpyati"
+ ],
+ "04.0093|laṅ|P|1|du": [
+  "adṛpyāva"
+ ],
+ "04.0093|laṅ|P|1|pl": [
+  "adṛpyāma"
+ ],
+ "04.0093|laṅ|P|1|sg": [
+  "adṛpyam"
+ ],
+ "04.0093|laṅ|P|2|du": [
+  "adṛpyatam"
+ ],
+ "04.0093|laṅ|P|2|pl": [
+  "adṛpyata"
+ ],
+ "04.0093|laṅ|P|2|sg": [
+  "adṛpyaḥ"
+ ],
+ "04.0093|laṅ|P|3|du": [
+  "adṛpyatām"
+ ],
+ "04.0093|laṅ|P|3|pl": [
+  "adṛpyan"
+ ],
+ "04.0093|laṅ|P|3|sg": [
+  "adṛpyat",
+  "adṛpyad"
+ ],
+ "04.0093|laṭ|P|1|du": [
+  "dṛpyāvaḥ"
+ ],
+ "04.0093|laṭ|P|1|pl": [
+  "dṛpyāmaḥ"
+ ],
+ "04.0093|laṭ|P|1|sg": [
+  "dṛpyāmi"
+ ],
+ "04.0093|laṭ|P|2|du": [
+  "dṛpyathaḥ"
+ ],
+ "04.0093|laṭ|P|2|pl": [
+  "dṛpyatha"
+ ],
+ "04.0093|laṭ|P|2|sg": [
+  "dṛpyasi"
+ ],
+ "04.0093|laṭ|P|3|du": [
+  "dṛpyataḥ"
+ ],
+ "04.0093|laṭ|P|3|pl": [
+  "dṛpyanti"
+ ],
+ "04.0093|laṭ|P|3|sg": [
+  "dṛpyati"
+ ],
+ "04.0094|laṅ|P|1|du": [
+  "adruhyāva"
+ ],
+ "04.0094|laṅ|P|1|pl": [
+  "adruhyāma"
+ ],
+ "04.0094|laṅ|P|1|sg": [
+  "adruhyam"
+ ],
+ "04.0094|laṅ|P|2|du": [
+  "adruhyatam"
+ ],
+ "04.0094|laṅ|P|2|pl": [
+  "adruhyata"
+ ],
+ "04.0094|laṅ|P|2|sg": [
+  "adruhyaḥ"
+ ],
+ "04.0094|laṅ|P|3|du": [
+  "adruhyatām"
+ ],
+ "04.0094|laṅ|P|3|pl": [
+  "adruhyan"
+ ],
+ "04.0094|laṅ|P|3|sg": [
+  "adruhyat",
+  "adruhyad"
+ ],
+ "04.0094|laṭ|P|1|du": [
+  "druhyāvaḥ"
+ ],
+ "04.0094|laṭ|P|1|pl": [
+  "druhyāmaḥ"
+ ],
+ "04.0094|laṭ|P|1|sg": [
+  "druhyāmi"
+ ],
+ "04.0094|laṭ|P|2|du": [
+  "druhyathaḥ"
+ ],
+ "04.0094|laṭ|P|2|pl": [
+  "druhyatha"
+ ],
+ "04.0094|laṭ|P|2|sg": [
+  "druhyasi"
+ ],
+ "04.0094|laṭ|P|3|du": [
+  "druhyataḥ"
+ ],
+ "04.0094|laṭ|P|3|pl": [
+  "druhyanti"
+ ],
+ "04.0094|laṭ|P|3|sg": [
+  "druhyati"
+ ],
+ "04.0095|laṅ|P|1|du": [
+  "amuhyāva"
+ ],
+ "04.0095|laṅ|P|1|pl": [
+  "amuhyāma"
+ ],
+ "04.0095|laṅ|P|1|sg": [
+  "amuhyam"
+ ],
+ "04.0095|laṅ|P|2|du": [
+  "amuhyatam"
+ ],
+ "04.0095|laṅ|P|2|pl": [
+  "amuhyata"
+ ],
+ "04.0095|laṅ|P|2|sg": [
+  "amuhyaḥ"
+ ],
+ "04.0095|laṅ|P|3|du": [
+  "amuhyatām"
+ ],
+ "04.0095|laṅ|P|3|pl": [
+  "amuhyan"
+ ],
+ "04.0095|laṅ|P|3|sg": [
+  "amuhyat",
+  "amuhyad"
+ ],
+ "04.0095|laṭ|P|1|du": [
+  "muhyāvaḥ"
+ ],
+ "04.0095|laṭ|P|1|pl": [
+  "muhyāmaḥ"
+ ],
+ "04.0095|laṭ|P|1|sg": [
+  "muhyāmi"
+ ],
+ "04.0095|laṭ|P|2|du": [
+  "muhyathaḥ"
+ ],
+ "04.0095|laṭ|P|2|pl": [
+  "muhyatha"
+ ],
+ "04.0095|laṭ|P|2|sg": [
+  "muhyasi"
+ ],
+ "04.0095|laṭ|P|3|du": [
+  "muhyataḥ"
+ ],
+ "04.0095|laṭ|P|3|pl": [
+  "muhyanti"
+ ],
+ "04.0095|laṭ|P|3|sg": [
+  "muhyati"
+ ],
+ "04.0096|laṅ|P|1|du": [
+  "asnuhyāva"
+ ],
+ "04.0096|laṅ|P|1|pl": [
+  "asnuhyāma"
+ ],
+ "04.0096|laṅ|P|1|sg": [
+  "asnuhyam"
+ ],
+ "04.0096|laṅ|P|2|du": [
+  "asnuhyatam"
+ ],
+ "04.0096|laṅ|P|2|pl": [
+  "asnuhyata"
+ ],
+ "04.0096|laṅ|P|2|sg": [
+  "asnuhyaḥ"
+ ],
+ "04.0096|laṅ|P|3|du": [
+  "asnuhyatām"
+ ],
+ "04.0096|laṅ|P|3|pl": [
+  "asnuhyan"
+ ],
+ "04.0096|laṅ|P|3|sg": [
+  "asnuhyat",
+  "asnuhyad"
+ ],
+ "04.0096|laṭ|P|1|du": [
+  "snuhyāvaḥ"
+ ],
+ "04.0096|laṭ|P|1|pl": [
+  "snuhyāmaḥ"
+ ],
+ "04.0096|laṭ|P|1|sg": [
+  "snuhyāmi"
+ ],
+ "04.0096|laṭ|P|2|du": [
+  "snuhyathaḥ"
+ ],
+ "04.0096|laṭ|P|2|pl": [
+  "snuhyatha"
+ ],
+ "04.0096|laṭ|P|2|sg": [
+  "snuhyasi"
+ ],
+ "04.0096|laṭ|P|3|du": [
+  "snuhyataḥ"
+ ],
+ "04.0096|laṭ|P|3|pl": [
+  "snuhyanti"
+ ],
+ "04.0096|laṭ|P|3|sg": [
+  "snuhyati"
+ ],
+ "04.0097|laṅ|P|1|du": [
+  "asnihyāva"
+ ],
+ "04.0097|laṅ|P|1|pl": [
+  "asnihyāma"
+ ],
+ "04.0097|laṅ|P|1|sg": [
+  "asnihyam"
+ ],
+ "04.0097|laṅ|P|2|du": [
+  "asnihyatam"
+ ],
+ "04.0097|laṅ|P|2|pl": [
+  "asnihyata"
+ ],
+ "04.0097|laṅ|P|2|sg": [
+  "asnihyaḥ"
+ ],
+ "04.0097|laṅ|P|3|du": [
+  "asnihyatām"
+ ],
+ "04.0097|laṅ|P|3|pl": [
+  "asnihyan"
+ ],
+ "04.0097|laṅ|P|3|sg": [
+  "asnihyat",
+  "asnihyad"
+ ],
+ "04.0097|laṭ|P|1|du": [
+  "snihyāvaḥ"
+ ],
+ "04.0097|laṭ|P|1|pl": [
+  "snihyāmaḥ"
+ ],
+ "04.0097|laṭ|P|1|sg": [
+  "snihyāmi"
+ ],
+ "04.0097|laṭ|P|2|du": [
+  "snihyathaḥ"
+ ],
+ "04.0097|laṭ|P|2|pl": [
+  "snihyatha"
+ ],
+ "04.0097|laṭ|P|2|sg": [
+  "snihyasi"
+ ],
+ "04.0097|laṭ|P|3|du": [
+  "snihyataḥ"
+ ],
+ "04.0097|laṭ|P|3|pl": [
+  "snihyanti"
+ ],
+ "04.0097|laṭ|P|3|sg": [
+  "snihyati"
+ ],
+ "04.0098|laṅ|P|1|du": [
+  "aśāmyāva"
+ ],
+ "04.0098|laṅ|P|1|pl": [
+  "aśāmyāma"
+ ],
+ "04.0098|laṅ|P|1|sg": [
+  "aśāmyam"
+ ],
+ "04.0098|laṅ|P|2|du": [
+  "aśāmyatam"
+ ],
+ "04.0098|laṅ|P|2|pl": [
+  "aśāmyata"
+ ],
+ "04.0098|laṅ|P|2|sg": [
+  "aśāmyaḥ"
+ ],
+ "04.0098|laṅ|P|3|du": [
+  "aśāmyatām"
+ ],
+ "04.0098|laṅ|P|3|pl": [
+  "aśāmyan"
+ ],
+ "04.0098|laṅ|P|3|sg": [
+  "aśāmyat",
+  "aśāmyad"
+ ],
+ "04.0098|laṭ|P|1|du": [
+  "śāmyāvaḥ"
+ ],
+ "04.0098|laṭ|P|1|pl": [
+  "śāmyāmaḥ"
+ ],
+ "04.0098|laṭ|P|1|sg": [
+  "śāmyāmi"
+ ],
+ "04.0098|laṭ|P|2|du": [
+  "śāmyathaḥ"
+ ],
+ "04.0098|laṭ|P|2|pl": [
+  "śāmyatha"
+ ],
+ "04.0098|laṭ|P|2|sg": [
+  "śāmyasi"
+ ],
+ "04.0098|laṭ|P|3|du": [
+  "śāmyataḥ"
+ ],
+ "04.0098|laṭ|P|3|pl": [
+  "śāmyanti"
+ ],
+ "04.0098|laṭ|P|3|sg": [
+  "śāmyati"
+ ],
+ "04.0099|laṅ|P|1|du": [
+  "atāmyāva"
+ ],
+ "04.0099|laṅ|P|1|pl": [
+  "atāmyāma"
+ ],
+ "04.0099|laṅ|P|1|sg": [
+  "atāmyam"
+ ],
+ "04.0099|laṅ|P|2|du": [
+  "atāmyatam"
+ ],
+ "04.0099|laṅ|P|2|pl": [
+  "atāmyata"
+ ],
+ "04.0099|laṅ|P|2|sg": [
+  "atāmyaḥ"
+ ],
+ "04.0099|laṅ|P|3|du": [
+  "atāmyatām"
+ ],
+ "04.0099|laṅ|P|3|pl": [
+  "atāmyan"
+ ],
+ "04.0099|laṅ|P|3|sg": [
+  "atāmyat",
+  "atāmyad"
+ ],
+ "04.0099|laṭ|P|1|du": [
+  "tāmyāvaḥ"
+ ],
+ "04.0099|laṭ|P|1|pl": [
+  "tāmyāmaḥ"
+ ],
+ "04.0099|laṭ|P|1|sg": [
+  "tāmyāmi"
+ ],
+ "04.0099|laṭ|P|2|du": [
+  "tāmyathaḥ"
+ ],
+ "04.0099|laṭ|P|2|pl": [
+  "tāmyatha"
+ ],
+ "04.0099|laṭ|P|2|sg": [
+  "tāmyasi"
+ ],
+ "04.0099|laṭ|P|3|du": [
+  "tāmyataḥ"
+ ],
+ "04.0099|laṭ|P|3|pl": [
+  "tāmyanti"
+ ],
+ "04.0099|laṭ|P|3|sg": [
+  "tāmyati"
+ ],
+ "04.0100|laṅ|P|1|du": [
+  "adāmyāva"
+ ],
+ "04.0100|laṅ|P|1|pl": [
+  "adāmyāma"
+ ],
+ "04.0100|laṅ|P|1|sg": [
+  "adāmyam"
+ ],
+ "04.0100|laṅ|P|2|du": [
+  "adāmyatam"
+ ],
+ "04.0100|laṅ|P|2|pl": [
+  "adāmyata"
+ ],
+ "04.0100|laṅ|P|2|sg": [
+  "adāmyaḥ"
+ ],
+ "04.0100|laṅ|P|3|du": [
+  "adāmyatām"
+ ],
+ "04.0100|laṅ|P|3|pl": [
+  "adāmyan"
+ ],
+ "04.0100|laṅ|P|3|sg": [
+  "adāmyat",
+  "adāmyad"
+ ],
+ "04.0100|laṭ|P|1|du": [
+  "dāmyāvaḥ"
+ ],
+ "04.0100|laṭ|P|1|pl": [
+  "dāmyāmaḥ"
+ ],
+ "04.0100|laṭ|P|1|sg": [
+  "dāmyāmi"
+ ],
+ "04.0100|laṭ|P|2|du": [
+  "dāmyathaḥ"
+ ],
+ "04.0100|laṭ|P|2|pl": [
+  "dāmyatha"
+ ],
+ "04.0100|laṭ|P|2|sg": [
+  "dāmyasi"
+ ],
+ "04.0100|laṭ|P|3|du": [
+  "dāmyataḥ"
+ ],
+ "04.0100|laṭ|P|3|pl": [
+  "dāmyanti"
+ ],
+ "04.0100|laṭ|P|3|sg": [
+  "dāmyati"
+ ],
+ "04.0101|laṅ|P|1|du": [
+  "aśrāmyāva"
+ ],
+ "04.0101|laṅ|P|1|pl": [
+  "aśrāmyāma"
+ ],
+ "04.0101|laṅ|P|1|sg": [
+  "aśrāmyam"
+ ],
+ "04.0101|laṅ|P|2|du": [
+  "aśrāmyatam"
+ ],
+ "04.0101|laṅ|P|2|pl": [
+  "aśrāmyata"
+ ],
+ "04.0101|laṅ|P|2|sg": [
+  "aśrāmyaḥ"
+ ],
+ "04.0101|laṅ|P|3|du": [
+  "aśrāmyatām"
+ ],
+ "04.0101|laṅ|P|3|pl": [
+  "aśrāmyan"
+ ],
+ "04.0101|laṅ|P|3|sg": [
+  "aśrāmyat",
+  "aśrāmyad"
+ ],
+ "04.0101|laṭ|P|1|du": [
+  "śrāmyāvaḥ"
+ ],
+ "04.0101|laṭ|P|1|pl": [
+  "śrāmyāmaḥ"
+ ],
+ "04.0101|laṭ|P|1|sg": [
+  "śrāmyāmi"
+ ],
+ "04.0101|laṭ|P|2|du": [
+  "śrāmyathaḥ"
+ ],
+ "04.0101|laṭ|P|2|pl": [
+  "śrāmyatha"
+ ],
+ "04.0101|laṭ|P|2|sg": [
+  "śrāmyasi"
+ ],
+ "04.0101|laṭ|P|3|du": [
+  "śrāmyataḥ"
+ ],
+ "04.0101|laṭ|P|3|pl": [
+  "śrāmyanti"
+ ],
+ "04.0101|laṭ|P|3|sg": [
+  "śrāmyati"
+ ],
+ "04.0102|laṅ|P|1|du": [
+  "abhrāmyāva",
+  "abhramāva"
+ ],
+ "04.0102|laṅ|P|1|pl": [
+  "abhrāmyāma",
+  "abhramāma"
+ ],
+ "04.0102|laṅ|P|1|sg": [
+  "abhrāmyam",
+  "abhramam"
+ ],
+ "04.0102|laṅ|P|2|du": [
+  "abhrāmyatam",
+  "abhramatam"
+ ],
+ "04.0102|laṅ|P|2|pl": [
+  "abhrāmyata",
+  "abhramata"
+ ],
+ "04.0102|laṅ|P|2|sg": [
+  "abhrāmyaḥ",
+  "abhramaḥ"
+ ],
+ "04.0102|laṅ|P|3|du": [
+  "abhrāmyatām",
+  "abhramatām"
+ ],
+ "04.0102|laṅ|P|3|pl": [
+  "abhrāmyan",
+  "abhraman"
+ ],
+ "04.0102|laṅ|P|3|sg": [
+  "abhrāmyat",
+  "abhrāmyad",
+  "abhramat",
+  "abhramad"
+ ],
+ "04.0102|laṭ|P|1|du": [
+  "bhrāmyāvaḥ",
+  "bhramāvaḥ"
+ ],
+ "04.0102|laṭ|P|1|pl": [
+  "bhrāmyāmaḥ",
+  "bhramāmaḥ"
+ ],
+ "04.0102|laṭ|P|1|sg": [
+  "bhrāmyāmi",
+  "bhramāmi"
+ ],
+ "04.0102|laṭ|P|2|du": [
+  "bhrāmyathaḥ",
+  "bhramathaḥ"
+ ],
+ "04.0102|laṭ|P|2|pl": [
+  "bhrāmyatha",
+  "bhramatha"
+ ],
+ "04.0102|laṭ|P|2|sg": [
+  "bhrāmyasi",
+  "bhramasi"
+ ],
+ "04.0102|laṭ|P|3|du": [
+  "bhrāmyataḥ",
+  "bhramataḥ"
+ ],
+ "04.0102|laṭ|P|3|pl": [
+  "bhrāmyanti",
+  "bhramanti"
+ ],
+ "04.0102|laṭ|P|3|sg": [
+  "bhrāmyati",
+  "bhramati"
+ ],
+ "04.0103|laṅ|P|1|du": [
+  "akṣāmyāva"
+ ],
+ "04.0103|laṅ|P|1|pl": [
+  "akṣāmyāma"
+ ],
+ "04.0103|laṅ|P|1|sg": [
+  "akṣāmyam"
+ ],
+ "04.0103|laṅ|P|2|du": [
+  "akṣāmyatam"
+ ],
+ "04.0103|laṅ|P|2|pl": [
+  "akṣāmyata"
+ ],
+ "04.0103|laṅ|P|2|sg": [
+  "akṣāmyaḥ"
+ ],
+ "04.0103|laṅ|P|3|du": [
+  "akṣāmyatām"
+ ],
+ "04.0103|laṅ|P|3|pl": [
+  "akṣāmyan"
+ ],
+ "04.0103|laṅ|P|3|sg": [
+  "akṣāmyat",
+  "akṣāmyad"
+ ],
+ "04.0103|laṭ|P|1|du": [
+  "kṣāmyāvaḥ"
+ ],
+ "04.0103|laṭ|P|1|pl": [
+  "kṣāmyāmaḥ"
+ ],
+ "04.0103|laṭ|P|1|sg": [
+  "kṣāmyāmi"
+ ],
+ "04.0103|laṭ|P|2|du": [
+  "kṣāmyathaḥ"
+ ],
+ "04.0103|laṭ|P|2|pl": [
+  "kṣāmyatha"
+ ],
+ "04.0103|laṭ|P|2|sg": [
+  "kṣāmyasi"
+ ],
+ "04.0103|laṭ|P|3|du": [
+  "kṣāmyataḥ"
+ ],
+ "04.0103|laṭ|P|3|pl": [
+  "kṣāmyanti"
+ ],
+ "04.0103|laṭ|P|3|sg": [
+  "kṣāmyati"
+ ],
+ "04.0104|laṅ|P|1|du": [
+  "aklāmyāva",
+  "aklāmāva"
+ ],
+ "04.0104|laṅ|P|1|pl": [
+  "aklāmyāma",
+  "aklāmāma"
+ ],
+ "04.0104|laṅ|P|1|sg": [
+  "aklāmyam",
+  "aklāmam"
+ ],
+ "04.0104|laṅ|P|2|du": [
+  "aklāmyatam",
+  "aklāmatam"
+ ],
+ "04.0104|laṅ|P|2|pl": [
+  "aklāmyata",
+  "aklāmata"
+ ],
+ "04.0104|laṅ|P|2|sg": [
+  "aklāmyaḥ",
+  "aklāmaḥ"
+ ],
+ "04.0104|laṅ|P|3|du": [
+  "aklāmyatām",
+  "aklāmatām"
+ ],
+ "04.0104|laṅ|P|3|pl": [
+  "aklāmyan",
+  "aklāman"
+ ],
+ "04.0104|laṅ|P|3|sg": [
+  "aklāmyat",
+  "aklāmyad",
+  "aklāmat",
+  "aklāmad"
+ ],
+ "04.0104|laṭ|P|1|du": [
+  "klāmyāvaḥ",
+  "klāmāvaḥ"
+ ],
+ "04.0104|laṭ|P|1|pl": [
+  "klāmyāmaḥ",
+  "klāmāmaḥ"
+ ],
+ "04.0104|laṭ|P|1|sg": [
+  "klāmyāmi",
+  "klāmāmi"
+ ],
+ "04.0104|laṭ|P|2|du": [
+  "klāmyathaḥ",
+  "klāmathaḥ"
+ ],
+ "04.0104|laṭ|P|2|pl": [
+  "klāmyatha",
+  "klāmatha"
+ ],
+ "04.0104|laṭ|P|2|sg": [
+  "klāmyasi",
+  "klāmasi"
+ ],
+ "04.0104|laṭ|P|3|du": [
+  "klāmyataḥ",
+  "klāmataḥ"
+ ],
+ "04.0104|laṭ|P|3|pl": [
+  "klāmyanti",
+  "klāmanti"
+ ],
+ "04.0104|laṭ|P|3|sg": [
+  "klāmyati",
+  "klāmati"
+ ],
+ "04.0105|laṅ|P|1|du": [
+  "amādyāva"
+ ],
+ "04.0105|laṅ|P|1|pl": [
+  "amādyāma"
+ ],
+ "04.0105|laṅ|P|1|sg": [
+  "amādyam"
+ ],
+ "04.0105|laṅ|P|2|du": [
+  "amādyatam"
+ ],
+ "04.0105|laṅ|P|2|pl": [
+  "amādyata"
+ ],
+ "04.0105|laṅ|P|2|sg": [
+  "amādyaḥ"
+ ],
+ "04.0105|laṅ|P|3|du": [
+  "amādyatām"
+ ],
+ "04.0105|laṅ|P|3|pl": [
+  "amādyan"
+ ],
+ "04.0105|laṅ|P|3|sg": [
+  "amādyat",
+  "amādyad"
+ ],
+ "04.0105|laṭ|P|1|du": [
+  "mādyāvaḥ"
+ ],
+ "04.0105|laṭ|P|1|pl": [
+  "mādyāmaḥ"
+ ],
+ "04.0105|laṭ|P|1|sg": [
+  "mādyāmi"
+ ],
+ "04.0105|laṭ|P|2|du": [
+  "mādyathaḥ"
+ ],
+ "04.0105|laṭ|P|2|pl": [
+  "mādyatha"
+ ],
+ "04.0105|laṭ|P|2|sg": [
+  "mādyasi"
+ ],
+ "04.0105|laṭ|P|3|du": [
+  "mādyataḥ"
+ ],
+ "04.0105|laṭ|P|3|pl": [
+  "mādyanti"
+ ],
+ "04.0105|laṭ|P|3|sg": [
+  "mādyati"
+ ],
+ "04.0106|laṅ|P|1|du": [
+  "āsyāva"
+ ],
+ "04.0106|laṅ|P|1|pl": [
+  "āsyāma"
+ ],
+ "04.0106|laṅ|P|1|sg": [
+  "āsyam"
+ ],
+ "04.0106|laṅ|P|2|du": [
+  "āsyatam"
+ ],
+ "04.0106|laṅ|P|2|pl": [
+  "āsyata"
+ ],
+ "04.0106|laṅ|P|2|sg": [
+  "āsyaḥ"
+ ],
+ "04.0106|laṅ|P|3|du": [
+  "āsyatām"
+ ],
+ "04.0106|laṅ|P|3|pl": [
+  "āsyan"
+ ],
+ "04.0106|laṅ|P|3|sg": [
+  "āsyat",
+  "āsyad"
+ ],
+ "04.0106|laṭ|P|1|du": [
+  "asyāvaḥ"
+ ],
+ "04.0106|laṭ|P|1|pl": [
+  "asyāmaḥ"
+ ],
+ "04.0106|laṭ|P|1|sg": [
+  "asyāmi"
+ ],
+ "04.0106|laṭ|P|2|du": [
+  "asyathaḥ"
+ ],
+ "04.0106|laṭ|P|2|pl": [
+  "asyatha"
+ ],
+ "04.0106|laṭ|P|2|sg": [
+  "asyasi"
+ ],
+ "04.0106|laṭ|P|3|du": [
+  "asyataḥ"
+ ],
+ "04.0106|laṭ|P|3|pl": [
+  "asyanti"
+ ],
+ "04.0106|laṭ|P|3|sg": [
+  "asyati"
+ ],
+ "04.0107|laṅ|P|1|du": [
+  "ayasyāva",
+  "ayasāva"
+ ],
+ "04.0107|laṅ|P|1|pl": [
+  "ayasyāma",
+  "ayasāma"
+ ],
+ "04.0107|laṅ|P|1|sg": [
+  "ayasyam",
+  "ayasam"
+ ],
+ "04.0107|laṅ|P|2|du": [
+  "ayasyatam",
+  "ayasatam"
+ ],
+ "04.0107|laṅ|P|2|pl": [
+  "ayasyata",
+  "ayasata"
+ ],
+ "04.0107|laṅ|P|2|sg": [
+  "ayasyaḥ",
+  "ayasaḥ"
+ ],
+ "04.0107|laṅ|P|3|du": [
+  "ayasyatām",
+  "ayasatām"
+ ],
+ "04.0107|laṅ|P|3|pl": [
+  "ayasyan",
+  "ayasan"
+ ],
+ "04.0107|laṅ|P|3|sg": [
+  "ayasyat",
+  "ayasyad",
+  "ayasat",
+  "ayasad"
+ ],
+ "04.0107|laṭ|P|1|du": [
+  "yasyāvaḥ",
+  "yasāvaḥ"
+ ],
+ "04.0107|laṭ|P|1|pl": [
+  "yasyāmaḥ",
+  "yasāmaḥ"
+ ],
+ "04.0107|laṭ|P|1|sg": [
+  "yasyāmi",
+  "yasāmi"
+ ],
+ "04.0107|laṭ|P|2|du": [
+  "yasyathaḥ",
+  "yasathaḥ"
+ ],
+ "04.0107|laṭ|P|2|pl": [
+  "yasyatha",
+  "yasatha"
+ ],
+ "04.0107|laṭ|P|2|sg": [
+  "yasyasi",
+  "yasasi"
+ ],
+ "04.0107|laṭ|P|3|du": [
+  "yasyataḥ",
+  "yasataḥ"
+ ],
+ "04.0107|laṭ|P|3|pl": [
+  "yasyanti",
+  "yasanti"
+ ],
+ "04.0107|laṭ|P|3|sg": [
+  "yasyati",
+  "yasati"
+ ],
+ "04.0108|laṅ|P|1|du": [
+  "ajasyāva"
+ ],
+ "04.0108|laṅ|P|1|pl": [
+  "ajasyāma"
+ ],
+ "04.0108|laṅ|P|1|sg": [
+  "ajasyam"
+ ],
+ "04.0108|laṅ|P|2|du": [
+  "ajasyatam"
+ ],
+ "04.0108|laṅ|P|2|pl": [
+  "ajasyata"
+ ],
+ "04.0108|laṅ|P|2|sg": [
+  "ajasyaḥ"
+ ],
+ "04.0108|laṅ|P|3|du": [
+  "ajasyatām"
+ ],
+ "04.0108|laṅ|P|3|pl": [
+  "ajasyan"
+ ],
+ "04.0108|laṅ|P|3|sg": [
+  "ajasyat",
+  "ajasyad"
+ ],
+ "04.0108|laṭ|P|1|du": [
+  "jasyāvaḥ"
+ ],
+ "04.0108|laṭ|P|1|pl": [
+  "jasyāmaḥ"
+ ],
+ "04.0108|laṭ|P|1|sg": [
+  "jasyāmi"
+ ],
+ "04.0108|laṭ|P|2|du": [
+  "jasyathaḥ"
+ ],
+ "04.0108|laṭ|P|2|pl": [
+  "jasyatha"
+ ],
+ "04.0108|laṭ|P|2|sg": [
+  "jasyasi"
+ ],
+ "04.0108|laṭ|P|3|du": [
+  "jasyataḥ"
+ ],
+ "04.0108|laṭ|P|3|pl": [
+  "jasyanti"
+ ],
+ "04.0108|laṭ|P|3|sg": [
+  "jasyati"
+ ],
+ "04.0109|laṅ|P|1|du": [
+  "atasyāva"
+ ],
+ "04.0109|laṅ|P|1|pl": [
+  "atasyāma"
+ ],
+ "04.0109|laṅ|P|1|sg": [
+  "atasyam"
+ ],
+ "04.0109|laṅ|P|2|du": [
+  "atasyatam"
+ ],
+ "04.0109|laṅ|P|2|pl": [
+  "atasyata"
+ ],
+ "04.0109|laṅ|P|2|sg": [
+  "atasyaḥ"
+ ],
+ "04.0109|laṅ|P|3|du": [
+  "atasyatām"
+ ],
+ "04.0109|laṅ|P|3|pl": [
+  "atasyan"
+ ],
+ "04.0109|laṅ|P|3|sg": [
+  "atasyat",
+  "atasyad"
+ ],
+ "04.0109|laṭ|P|1|du": [
+  "tasyāvaḥ"
+ ],
+ "04.0109|laṭ|P|1|pl": [
+  "tasyāmaḥ"
+ ],
+ "04.0109|laṭ|P|1|sg": [
+  "tasyāmi"
+ ],
+ "04.0109|laṭ|P|2|du": [
+  "tasyathaḥ"
+ ],
+ "04.0109|laṭ|P|2|pl": [
+  "tasyatha"
+ ],
+ "04.0109|laṭ|P|2|sg": [
+  "tasyasi"
+ ],
+ "04.0109|laṭ|P|3|du": [
+  "tasyataḥ"
+ ],
+ "04.0109|laṭ|P|3|pl": [
+  "tasyanti"
+ ],
+ "04.0109|laṭ|P|3|sg": [
+  "tasyati"
+ ],
+ "04.0110|laṅ|P|1|du": [
+  "adasyāva"
+ ],
+ "04.0110|laṅ|P|1|pl": [
+  "adasyāma"
+ ],
+ "04.0110|laṅ|P|1|sg": [
+  "adasyam"
+ ],
+ "04.0110|laṅ|P|2|du": [
+  "adasyatam"
+ ],
+ "04.0110|laṅ|P|2|pl": [
+  "adasyata"
+ ],
+ "04.0110|laṅ|P|2|sg": [
+  "adasyaḥ"
+ ],
+ "04.0110|laṅ|P|3|du": [
+  "adasyatām"
+ ],
+ "04.0110|laṅ|P|3|pl": [
+  "adasyan"
+ ],
+ "04.0110|laṅ|P|3|sg": [
+  "adasyat",
+  "adasyad"
+ ],
+ "04.0110|laṭ|P|1|du": [
+  "dasyāvaḥ"
+ ],
+ "04.0110|laṭ|P|1|pl": [
+  "dasyāmaḥ"
+ ],
+ "04.0110|laṭ|P|1|sg": [
+  "dasyāmi"
+ ],
+ "04.0110|laṭ|P|2|du": [
+  "dasyathaḥ"
+ ],
+ "04.0110|laṭ|P|2|pl": [
+  "dasyatha"
+ ],
+ "04.0110|laṭ|P|2|sg": [
+  "dasyasi"
+ ],
+ "04.0110|laṭ|P|3|du": [
+  "dasyataḥ"
+ ],
+ "04.0110|laṭ|P|3|pl": [
+  "dasyanti"
+ ],
+ "04.0110|laṭ|P|3|sg": [
+  "dasyati"
+ ],
+ "04.0111|laṅ|P|1|du": [
+  "avasyāva"
+ ],
+ "04.0111|laṅ|P|1|pl": [
+  "avasyāma"
+ ],
+ "04.0111|laṅ|P|1|sg": [
+  "avasyam"
+ ],
+ "04.0111|laṅ|P|2|du": [
+  "avasyatam"
+ ],
+ "04.0111|laṅ|P|2|pl": [
+  "avasyata"
+ ],
+ "04.0111|laṅ|P|2|sg": [
+  "avasyaḥ"
+ ],
+ "04.0111|laṅ|P|3|du": [
+  "avasyatām"
+ ],
+ "04.0111|laṅ|P|3|pl": [
+  "avasyan"
+ ],
+ "04.0111|laṅ|P|3|sg": [
+  "avasyat",
+  "avasyad"
+ ],
+ "04.0111|laṭ|P|1|du": [
+  "vasyāvaḥ"
+ ],
+ "04.0111|laṭ|P|1|pl": [
+  "vasyāmaḥ"
+ ],
+ "04.0111|laṭ|P|1|sg": [
+  "vasyāmi"
+ ],
+ "04.0111|laṭ|P|2|du": [
+  "vasyathaḥ"
+ ],
+ "04.0111|laṭ|P|2|pl": [
+  "vasyatha"
+ ],
+ "04.0111|laṭ|P|2|sg": [
+  "vasyasi"
+ ],
+ "04.0111|laṭ|P|3|du": [
+  "vasyataḥ"
+ ],
+ "04.0111|laṭ|P|3|pl": [
+  "vasyanti"
+ ],
+ "04.0111|laṭ|P|3|sg": [
+  "vasyati"
+ ],
+ "04.0112|laṅ|P|1|du": [
+  "abasyāva"
+ ],
+ "04.0112|laṅ|P|1|pl": [
+  "abasyāma"
+ ],
+ "04.0112|laṅ|P|1|sg": [
+  "abasyam"
+ ],
+ "04.0112|laṅ|P|2|du": [
+  "abasyatam"
+ ],
+ "04.0112|laṅ|P|2|pl": [
+  "abasyata"
+ ],
+ "04.0112|laṅ|P|2|sg": [
+  "abasyaḥ"
+ ],
+ "04.0112|laṅ|P|3|du": [
+  "abasyatām"
+ ],
+ "04.0112|laṅ|P|3|pl": [
+  "abasyan"
+ ],
+ "04.0112|laṅ|P|3|sg": [
+  "abasyat",
+  "abasyad"
+ ],
+ "04.0112|laṭ|P|1|du": [
+  "basyāvaḥ"
+ ],
+ "04.0112|laṭ|P|1|pl": [
+  "basyāmaḥ"
+ ],
+ "04.0112|laṭ|P|1|sg": [
+  "basyāmi"
+ ],
+ "04.0112|laṭ|P|2|du": [
+  "basyathaḥ"
+ ],
+ "04.0112|laṭ|P|2|pl": [
+  "basyatha"
+ ],
+ "04.0112|laṭ|P|2|sg": [
+  "basyasi"
+ ],
+ "04.0112|laṭ|P|3|du": [
+  "basyataḥ"
+ ],
+ "04.0112|laṭ|P|3|pl": [
+  "basyanti"
+ ],
+ "04.0112|laṭ|P|3|sg": [
+  "basyati"
+ ],
+ "04.0113|laṅ|P|1|du": [
+  "ayusyāva"
+ ],
+ "04.0113|laṅ|P|1|pl": [
+  "ayusyāma"
+ ],
+ "04.0113|laṅ|P|1|sg": [
+  "ayusyam"
+ ],
+ "04.0113|laṅ|P|2|du": [
+  "ayusyatam"
+ ],
+ "04.0113|laṅ|P|2|pl": [
+  "ayusyata"
+ ],
+ "04.0113|laṅ|P|2|sg": [
+  "ayusyaḥ"
+ ],
+ "04.0113|laṅ|P|3|du": [
+  "ayusyatām"
+ ],
+ "04.0113|laṅ|P|3|pl": [
+  "ayusyan"
+ ],
+ "04.0113|laṅ|P|3|sg": [
+  "ayusyat",
+  "ayusyad"
+ ],
+ "04.0113|laṭ|P|1|du": [
+  "yusyāvaḥ"
+ ],
+ "04.0113|laṭ|P|1|pl": [
+  "yusyāmaḥ"
+ ],
+ "04.0113|laṭ|P|1|sg": [
+  "yusyāmi"
+ ],
+ "04.0113|laṭ|P|2|du": [
+  "yusyathaḥ"
+ ],
+ "04.0113|laṭ|P|2|pl": [
+  "yusyatha"
+ ],
+ "04.0113|laṭ|P|2|sg": [
+  "yusyasi"
+ ],
+ "04.0113|laṭ|P|3|du": [
+  "yusyataḥ"
+ ],
+ "04.0113|laṭ|P|3|pl": [
+  "yusyanti"
+ ],
+ "04.0113|laṭ|P|3|sg": [
+  "yusyati"
+ ],
+ "04.0114|laṅ|P|1|du": [
+  "avyuṣyāva"
+ ],
+ "04.0114|laṅ|P|1|pl": [
+  "avyuṣyāma"
+ ],
+ "04.0114|laṅ|P|1|sg": [
+  "avyuṣyam"
+ ],
+ "04.0114|laṅ|P|2|du": [
+  "avyuṣyatam"
+ ],
+ "04.0114|laṅ|P|2|pl": [
+  "avyuṣyata"
+ ],
+ "04.0114|laṅ|P|2|sg": [
+  "avyuṣyaḥ"
+ ],
+ "04.0114|laṅ|P|3|du": [
+  "avyuṣyatām"
+ ],
+ "04.0114|laṅ|P|3|pl": [
+  "avyuṣyan"
+ ],
+ "04.0114|laṅ|P|3|sg": [
+  "avyuṣyat",
+  "avyuṣyad"
+ ],
+ "04.0114|laṭ|P|1|du": [
+  "vyuṣyāvaḥ"
+ ],
+ "04.0114|laṭ|P|1|pl": [
+  "vyuṣyāmaḥ"
+ ],
+ "04.0114|laṭ|P|1|sg": [
+  "vyuṣyāmi"
+ ],
+ "04.0114|laṭ|P|2|du": [
+  "vyuṣyathaḥ"
+ ],
+ "04.0114|laṭ|P|2|pl": [
+  "vyuṣyatha"
+ ],
+ "04.0114|laṭ|P|2|sg": [
+  "vyuṣyasi"
+ ],
+ "04.0114|laṭ|P|3|du": [
+  "vyuṣyataḥ"
+ ],
+ "04.0114|laṭ|P|3|pl": [
+  "vyuṣyanti"
+ ],
+ "04.0114|laṭ|P|3|sg": [
+  "vyuṣyati"
+ ],
+ "04.0115|laṅ|P|1|du": [
+  "avyusyāva"
+ ],
+ "04.0115|laṅ|P|1|pl": [
+  "avyusyāma"
+ ],
+ "04.0115|laṅ|P|1|sg": [
+  "avyusyam"
+ ],
+ "04.0115|laṅ|P|2|du": [
+  "avyusyatam"
+ ],
+ "04.0115|laṅ|P|2|pl": [
+  "avyusyata"
+ ],
+ "04.0115|laṅ|P|2|sg": [
+  "avyusyaḥ"
+ ],
+ "04.0115|laṅ|P|3|du": [
+  "avyusyatām"
+ ],
+ "04.0115|laṅ|P|3|pl": [
+  "avyusyan"
+ ],
+ "04.0115|laṅ|P|3|sg": [
+  "avyusyat",
+  "avyusyad"
+ ],
+ "04.0115|laṭ|P|1|du": [
+  "vyusyāvaḥ"
+ ],
+ "04.0115|laṭ|P|1|pl": [
+  "vyusyāmaḥ"
+ ],
+ "04.0115|laṭ|P|1|sg": [
+  "vyusyāmi"
+ ],
+ "04.0115|laṭ|P|2|du": [
+  "vyusyathaḥ"
+ ],
+ "04.0115|laṭ|P|2|pl": [
+  "vyusyatha"
+ ],
+ "04.0115|laṭ|P|2|sg": [
+  "vyusyasi"
+ ],
+ "04.0115|laṭ|P|3|du": [
+  "vyusyataḥ"
+ ],
+ "04.0115|laṭ|P|3|pl": [
+  "vyusyanti"
+ ],
+ "04.0115|laṭ|P|3|sg": [
+  "vyusyati"
+ ],
+ "04.0116|laṅ|P|1|du": [
+  "abyusyāva"
+ ],
+ "04.0116|laṅ|P|1|pl": [
+  "abyusyāma"
+ ],
+ "04.0116|laṅ|P|1|sg": [
+  "abyusyam"
+ ],
+ "04.0116|laṅ|P|2|du": [
+  "abyusyatam"
+ ],
+ "04.0116|laṅ|P|2|pl": [
+  "abyusyata"
+ ],
+ "04.0116|laṅ|P|2|sg": [
+  "abyusyaḥ"
+ ],
+ "04.0116|laṅ|P|3|du": [
+  "abyusyatām"
+ ],
+ "04.0116|laṅ|P|3|pl": [
+  "abyusyan"
+ ],
+ "04.0116|laṅ|P|3|sg": [
+  "abyusyat",
+  "abyusyad"
+ ],
+ "04.0116|laṭ|P|1|du": [
+  "byusyāvaḥ"
+ ],
+ "04.0116|laṭ|P|1|pl": [
+  "byusyāmaḥ"
+ ],
+ "04.0116|laṭ|P|1|sg": [
+  "byusyāmi"
+ ],
+ "04.0116|laṭ|P|2|du": [
+  "byusyathaḥ"
+ ],
+ "04.0116|laṭ|P|2|pl": [
+  "byusyatha"
+ ],
+ "04.0116|laṭ|P|2|sg": [
+  "byusyasi"
+ ],
+ "04.0116|laṭ|P|3|du": [
+  "byusyataḥ"
+ ],
+ "04.0116|laṭ|P|3|pl": [
+  "byusyanti"
+ ],
+ "04.0116|laṭ|P|3|sg": [
+  "byusyati"
+ ],
+ "04.0117|laṅ|P|1|du": [
+  "abusyāva"
+ ],
+ "04.0117|laṅ|P|1|pl": [
+  "abusyāma"
+ ],
+ "04.0117|laṅ|P|1|sg": [
+  "abusyam"
+ ],
+ "04.0117|laṅ|P|2|du": [
+  "abusyatam"
+ ],
+ "04.0117|laṅ|P|2|pl": [
+  "abusyata"
+ ],
+ "04.0117|laṅ|P|2|sg": [
+  "abusyaḥ"
+ ],
+ "04.0117|laṅ|P|3|du": [
+  "abusyatām"
+ ],
+ "04.0117|laṅ|P|3|pl": [
+  "abusyan"
+ ],
+ "04.0117|laṅ|P|3|sg": [
+  "abusyat",
+  "abusyad"
+ ],
+ "04.0117|laṭ|P|1|du": [
+  "busyāvaḥ"
+ ],
+ "04.0117|laṭ|P|1|pl": [
+  "busyāmaḥ"
+ ],
+ "04.0117|laṭ|P|1|sg": [
+  "busyāmi"
+ ],
+ "04.0117|laṭ|P|2|du": [
+  "busyathaḥ"
+ ],
+ "04.0117|laṭ|P|2|pl": [
+  "busyatha"
+ ],
+ "04.0117|laṭ|P|2|sg": [
+  "busyasi"
+ ],
+ "04.0117|laṭ|P|3|du": [
+  "busyataḥ"
+ ],
+ "04.0117|laṭ|P|3|pl": [
+  "busyanti"
+ ],
+ "04.0117|laṭ|P|3|sg": [
+  "busyati"
+ ],
+ "04.0118|laṅ|P|1|du": [
+  "avusyāva"
+ ],
+ "04.0118|laṅ|P|1|pl": [
+  "avusyāma"
+ ],
+ "04.0118|laṅ|P|1|sg": [
+  "avusyam"
+ ],
+ "04.0118|laṅ|P|2|du": [
+  "avusyatam"
+ ],
+ "04.0118|laṅ|P|2|pl": [
+  "avusyata"
+ ],
+ "04.0118|laṅ|P|2|sg": [
+  "avusyaḥ"
+ ],
+ "04.0118|laṅ|P|3|du": [
+  "avusyatām"
+ ],
+ "04.0118|laṅ|P|3|pl": [
+  "avusyan"
+ ],
+ "04.0118|laṅ|P|3|sg": [
+  "avusyat",
+  "avusyad"
+ ],
+ "04.0118|laṭ|P|1|du": [
+  "vusyāvaḥ"
+ ],
+ "04.0118|laṭ|P|1|pl": [
+  "vusyāmaḥ"
+ ],
+ "04.0118|laṭ|P|1|sg": [
+  "vusyāmi"
+ ],
+ "04.0118|laṭ|P|2|du": [
+  "vusyathaḥ"
+ ],
+ "04.0118|laṭ|P|2|pl": [
+  "vusyatha"
+ ],
+ "04.0118|laṭ|P|2|sg": [
+  "vusyasi"
+ ],
+ "04.0118|laṭ|P|3|du": [
+  "vusyataḥ"
+ ],
+ "04.0118|laṭ|P|3|pl": [
+  "vusyanti"
+ ],
+ "04.0118|laṭ|P|3|sg": [
+  "vusyati"
+ ],
+ "04.0119|laṅ|P|1|du": [
+  "apyuṣyāva"
+ ],
+ "04.0119|laṅ|P|1|pl": [
+  "apyuṣyāma"
+ ],
+ "04.0119|laṅ|P|1|sg": [
+  "apyuṣyam"
+ ],
+ "04.0119|laṅ|P|2|du": [
+  "apyuṣyatam"
+ ],
+ "04.0119|laṅ|P|2|pl": [
+  "apyuṣyata"
+ ],
+ "04.0119|laṅ|P|2|sg": [
+  "apyuṣyaḥ"
+ ],
+ "04.0119|laṅ|P|3|du": [
+  "apyuṣyatām"
+ ],
+ "04.0119|laṅ|P|3|pl": [
+  "apyuṣyan"
+ ],
+ "04.0119|laṅ|P|3|sg": [
+  "apyuṣyat",
+  "apyuṣyad"
+ ],
+ "04.0119|laṭ|P|1|du": [
+  "pyuṣyāvaḥ"
+ ],
+ "04.0119|laṭ|P|1|pl": [
+  "pyuṣyāmaḥ"
+ ],
+ "04.0119|laṭ|P|1|sg": [
+  "pyuṣyāmi"
+ ],
+ "04.0119|laṭ|P|2|du": [
+  "pyuṣyathaḥ"
+ ],
+ "04.0119|laṭ|P|2|pl": [
+  "pyuṣyatha"
+ ],
+ "04.0119|laṭ|P|2|sg": [
+  "pyuṣyasi"
+ ],
+ "04.0119|laṭ|P|3|du": [
+  "pyuṣyataḥ"
+ ],
+ "04.0119|laṭ|P|3|pl": [
+  "pyuṣyanti"
+ ],
+ "04.0119|laṭ|P|3|sg": [
+  "pyuṣyati"
+ ],
+ "04.0120|laṅ|P|1|du": [
+  "apyusyāva"
+ ],
+ "04.0120|laṅ|P|1|pl": [
+  "apyusyāma"
+ ],
+ "04.0120|laṅ|P|1|sg": [
+  "apyusyam"
+ ],
+ "04.0120|laṅ|P|2|du": [
+  "apyusyatam"
+ ],
+ "04.0120|laṅ|P|2|pl": [
+  "apyusyata"
+ ],
+ "04.0120|laṅ|P|2|sg": [
+  "apyusyaḥ"
+ ],
+ "04.0120|laṅ|P|3|du": [
+  "apyusyatām"
+ ],
+ "04.0120|laṅ|P|3|pl": [
+  "apyusyan"
+ ],
+ "04.0120|laṅ|P|3|sg": [
+  "apyusyat",
+  "apyusyad"
+ ],
+ "04.0120|laṭ|P|1|du": [
+  "pyusyāvaḥ"
+ ],
+ "04.0120|laṭ|P|1|pl": [
+  "pyusyāmaḥ"
+ ],
+ "04.0120|laṭ|P|1|sg": [
+  "pyusyāmi"
+ ],
+ "04.0120|laṭ|P|2|du": [
+  "pyusyathaḥ"
+ ],
+ "04.0120|laṭ|P|2|pl": [
+  "pyusyatha"
+ ],
+ "04.0120|laṭ|P|2|sg": [
+  "pyusyasi"
+ ],
+ "04.0120|laṭ|P|3|du": [
+  "pyusyataḥ"
+ ],
+ "04.0120|laṭ|P|3|pl": [
+  "pyusyanti"
+ ],
+ "04.0120|laṭ|P|3|sg": [
+  "pyusyati"
+ ],
+ "04.0121|laṅ|P|1|du": [
+  "apuṣyāva"
+ ],
+ "04.0121|laṅ|P|1|pl": [
+  "apuṣyāma"
+ ],
+ "04.0121|laṅ|P|1|sg": [
+  "apuṣyam"
+ ],
+ "04.0121|laṅ|P|2|du": [
+  "apuṣyatam"
+ ],
+ "04.0121|laṅ|P|2|pl": [
+  "apuṣyata"
+ ],
+ "04.0121|laṅ|P|2|sg": [
+  "apuṣyaḥ"
+ ],
+ "04.0121|laṅ|P|3|du": [
+  "apuṣyatām"
+ ],
+ "04.0121|laṅ|P|3|pl": [
+  "apuṣyan"
+ ],
+ "04.0121|laṅ|P|3|sg": [
+  "apuṣyat",
+  "apuṣyad"
+ ],
+ "04.0121|laṭ|P|1|du": [
+  "puṣyāvaḥ"
+ ],
+ "04.0121|laṭ|P|1|pl": [
+  "puṣyāmaḥ"
+ ],
+ "04.0121|laṭ|P|1|sg": [
+  "puṣyāmi"
+ ],
+ "04.0121|laṭ|P|2|du": [
+  "puṣyathaḥ"
+ ],
+ "04.0121|laṭ|P|2|pl": [
+  "puṣyatha"
+ ],
+ "04.0121|laṭ|P|2|sg": [
+  "puṣyasi"
+ ],
+ "04.0121|laṭ|P|3|du": [
+  "puṣyataḥ"
+ ],
+ "04.0121|laṭ|P|3|pl": [
+  "puṣyanti"
+ ],
+ "04.0121|laṭ|P|3|sg": [
+  "puṣyati"
+ ],
+ "04.0122|laṅ|P|1|du": [
+  "apluṣyāva"
+ ],
+ "04.0122|laṅ|P|1|pl": [
+  "apluṣyāma"
+ ],
+ "04.0122|laṅ|P|1|sg": [
+  "apluṣyam"
+ ],
+ "04.0122|laṅ|P|2|du": [
+  "apluṣyatam"
+ ],
+ "04.0122|laṅ|P|2|pl": [
+  "apluṣyata"
+ ],
+ "04.0122|laṅ|P|2|sg": [
+  "apluṣyaḥ"
+ ],
+ "04.0122|laṅ|P|3|du": [
+  "apluṣyatām"
+ ],
+ "04.0122|laṅ|P|3|pl": [
+  "apluṣyan"
+ ],
+ "04.0122|laṅ|P|3|sg": [
+  "apluṣyat",
+  "apluṣyad"
+ ],
+ "04.0122|laṭ|P|1|du": [
+  "pluṣyāvaḥ"
+ ],
+ "04.0122|laṭ|P|1|pl": [
+  "pluṣyāmaḥ"
+ ],
+ "04.0122|laṭ|P|1|sg": [
+  "pluṣyāmi"
+ ],
+ "04.0122|laṭ|P|2|du": [
+  "pluṣyathaḥ"
+ ],
+ "04.0122|laṭ|P|2|pl": [
+  "pluṣyatha"
+ ],
+ "04.0122|laṭ|P|2|sg": [
+  "pluṣyasi"
+ ],
+ "04.0122|laṭ|P|3|du": [
+  "pluṣyataḥ"
+ ],
+ "04.0122|laṭ|P|3|pl": [
+  "pluṣyanti"
+ ],
+ "04.0122|laṭ|P|3|sg": [
+  "pluṣyati"
+ ],
+ "04.0123|laṅ|P|1|du": [
+  "avisyāva"
+ ],
+ "04.0123|laṅ|P|1|pl": [
+  "avisyāma"
+ ],
+ "04.0123|laṅ|P|1|sg": [
+  "avisyam"
+ ],
+ "04.0123|laṅ|P|2|du": [
+  "avisyatam"
+ ],
+ "04.0123|laṅ|P|2|pl": [
+  "avisyata"
+ ],
+ "04.0123|laṅ|P|2|sg": [
+  "avisyaḥ"
+ ],
+ "04.0123|laṅ|P|3|du": [
+  "avisyatām"
+ ],
+ "04.0123|laṅ|P|3|pl": [
+  "avisyan"
+ ],
+ "04.0123|laṅ|P|3|sg": [
+  "avisyat",
+  "avisyad"
+ ],
+ "04.0123|laṭ|P|1|du": [
+  "visyāvaḥ"
+ ],
+ "04.0123|laṭ|P|1|pl": [
+  "visyāmaḥ"
+ ],
+ "04.0123|laṭ|P|1|sg": [
+  "visyāmi"
+ ],
+ "04.0123|laṭ|P|2|du": [
+  "visyathaḥ"
+ ],
+ "04.0123|laṭ|P|2|pl": [
+  "visyatha"
+ ],
+ "04.0123|laṭ|P|2|sg": [
+  "visyasi"
+ ],
+ "04.0123|laṭ|P|3|du": [
+  "visyataḥ"
+ ],
+ "04.0123|laṭ|P|3|pl": [
+  "visyanti"
+ ],
+ "04.0123|laṭ|P|3|sg": [
+  "visyati"
+ ],
+ "04.0124|laṅ|P|1|du": [
+  "abisyāva"
+ ],
+ "04.0124|laṅ|P|1|pl": [
+  "abisyāma"
+ ],
+ "04.0124|laṅ|P|1|sg": [
+  "abisyam"
+ ],
+ "04.0124|laṅ|P|2|du": [
+  "abisyatam"
+ ],
+ "04.0124|laṅ|P|2|pl": [
+  "abisyata"
+ ],
+ "04.0124|laṅ|P|2|sg": [
+  "abisyaḥ"
+ ],
+ "04.0124|laṅ|P|3|du": [
+  "abisyatām"
+ ],
+ "04.0124|laṅ|P|3|pl": [
+  "abisyan"
+ ],
+ "04.0124|laṅ|P|3|sg": [
+  "abisyat",
+  "abisyad"
+ ],
+ "04.0124|laṭ|P|1|du": [
+  "bisyāvaḥ"
+ ],
+ "04.0124|laṭ|P|1|pl": [
+  "bisyāmaḥ"
+ ],
+ "04.0124|laṭ|P|1|sg": [
+  "bisyāmi"
+ ],
+ "04.0124|laṭ|P|2|du": [
+  "bisyathaḥ"
+ ],
+ "04.0124|laṭ|P|2|pl": [
+  "bisyatha"
+ ],
+ "04.0124|laṭ|P|2|sg": [
+  "bisyasi"
+ ],
+ "04.0124|laṭ|P|3|du": [
+  "bisyataḥ"
+ ],
+ "04.0124|laṭ|P|3|pl": [
+  "bisyanti"
+ ],
+ "04.0124|laṭ|P|3|sg": [
+  "bisyati"
+ ],
+ "04.0125|laṅ|P|1|du": [
+  "akusyāva"
+ ],
+ "04.0125|laṅ|P|1|pl": [
+  "akusyāma"
+ ],
+ "04.0125|laṅ|P|1|sg": [
+  "akusyam"
+ ],
+ "04.0125|laṅ|P|2|du": [
+  "akusyatam"
+ ],
+ "04.0125|laṅ|P|2|pl": [
+  "akusyata"
+ ],
+ "04.0125|laṅ|P|2|sg": [
+  "akusyaḥ"
+ ],
+ "04.0125|laṅ|P|3|du": [
+  "akusyatām"
+ ],
+ "04.0125|laṅ|P|3|pl": [
+  "akusyan"
+ ],
+ "04.0125|laṅ|P|3|sg": [
+  "akusyat",
+  "akusyad"
+ ],
+ "04.0125|laṭ|P|1|du": [
+  "kusyāvaḥ"
+ ],
+ "04.0125|laṭ|P|1|pl": [
+  "kusyāmaḥ"
+ ],
+ "04.0125|laṭ|P|1|sg": [
+  "kusyāmi"
+ ],
+ "04.0125|laṭ|P|2|du": [
+  "kusyathaḥ"
+ ],
+ "04.0125|laṭ|P|2|pl": [
+  "kusyatha"
+ ],
+ "04.0125|laṭ|P|2|sg": [
+  "kusyasi"
+ ],
+ "04.0125|laṭ|P|3|du": [
+  "kusyataḥ"
+ ],
+ "04.0125|laṭ|P|3|pl": [
+  "kusyanti"
+ ],
+ "04.0125|laṭ|P|3|sg": [
+  "kusyati"
+ ],
+ "04.0126|laṅ|P|1|du": [
+  "akuśyāva"
+ ],
+ "04.0126|laṅ|P|1|pl": [
+  "akuśyāma"
+ ],
+ "04.0126|laṅ|P|1|sg": [
+  "akuśyam"
+ ],
+ "04.0126|laṅ|P|2|du": [
+  "akuśyatam"
+ ],
+ "04.0126|laṅ|P|2|pl": [
+  "akuśyata"
+ ],
+ "04.0126|laṅ|P|2|sg": [
+  "akuśyaḥ"
+ ],
+ "04.0126|laṅ|P|3|du": [
+  "akuśyatām"
+ ],
+ "04.0126|laṅ|P|3|pl": [
+  "akuśyan"
+ ],
+ "04.0126|laṅ|P|3|sg": [
+  "akuśyat",
+  "akuśyad"
+ ],
+ "04.0126|laṭ|P|1|du": [
+  "kuśyāvaḥ"
+ ],
+ "04.0126|laṭ|P|1|pl": [
+  "kuśyāmaḥ"
+ ],
+ "04.0126|laṭ|P|1|sg": [
+  "kuśyāmi"
+ ],
+ "04.0126|laṭ|P|2|du": [
+  "kuśyathaḥ"
+ ],
+ "04.0126|laṭ|P|2|pl": [
+  "kuśyatha"
+ ],
+ "04.0126|laṭ|P|2|sg": [
+  "kuśyasi"
+ ],
+ "04.0126|laṭ|P|3|du": [
+  "kuśyataḥ"
+ ],
+ "04.0126|laṭ|P|3|pl": [
+  "kuśyanti"
+ ],
+ "04.0126|laṭ|P|3|sg": [
+  "kuśyati"
+ ],
+ "04.0127|laṅ|P|1|du": [
+  "asvidyāva"
+ ],
+ "04.0127|laṅ|P|1|pl": [
+  "asvidyāma"
+ ],
+ "04.0127|laṅ|P|1|sg": [
+  "asvidyam"
+ ],
+ "04.0127|laṅ|P|2|du": [
+  "asvidyatam"
+ ],
+ "04.0127|laṅ|P|2|pl": [
+  "asvidyata"
+ ],
+ "04.0127|laṅ|P|2|sg": [
+  "asvidyaḥ"
+ ],
+ "04.0127|laṅ|P|3|du": [
+  "asvidyatām"
+ ],
+ "04.0127|laṅ|P|3|pl": [
+  "asvidyan"
+ ],
+ "04.0127|laṅ|P|3|sg": [
+  "asvidyat",
+  "asvidyad"
+ ],
+ "04.0127|laṭ|P|1|du": [
+  "svidyāvaḥ"
+ ],
+ "04.0127|laṭ|P|1|pl": [
+  "svidyāmaḥ"
+ ],
+ "04.0127|laṭ|P|1|sg": [
+  "svidyāmi"
+ ],
+ "04.0127|laṭ|P|2|du": [
+  "svidyathaḥ"
+ ],
+ "04.0127|laṭ|P|2|pl": [
+  "svidyatha"
+ ],
+ "04.0127|laṭ|P|2|sg": [
+  "svidyasi"
+ ],
+ "04.0127|laṭ|P|3|du": [
+  "svidyataḥ"
+ ],
+ "04.0127|laṭ|P|3|pl": [
+  "svidyanti"
+ ],
+ "04.0127|laṭ|P|3|sg": [
+  "svidyati"
+ ],
+ "04.0128|laṅ|P|1|du": [
+  "akṣamyāva"
+ ],
+ "04.0128|laṅ|P|1|pl": [
+  "akṣamyāma"
+ ],
+ "04.0128|laṅ|P|1|sg": [
+  "akṣamyam"
+ ],
+ "04.0128|laṅ|P|2|du": [
+  "akṣamyatam"
+ ],
+ "04.0128|laṅ|P|2|pl": [
+  "akṣamyata"
+ ],
+ "04.0128|laṅ|P|2|sg": [
+  "akṣamyaḥ"
+ ],
+ "04.0128|laṅ|P|3|du": [
+  "akṣamyatām"
+ ],
+ "04.0128|laṅ|P|3|pl": [
+  "akṣamyan"
+ ],
+ "04.0128|laṅ|P|3|sg": [
+  "akṣamyat",
+  "akṣamyad"
+ ],
+ "04.0128|laṭ|P|1|du": [
+  "kṣamyāvaḥ"
+ ],
+ "04.0128|laṭ|P|1|pl": [
+  "kṣamyāmaḥ"
+ ],
+ "04.0128|laṭ|P|1|sg": [
+  "kṣamyāmi"
+ ],
+ "04.0128|laṭ|P|2|du": [
+  "kṣamyathaḥ"
+ ],
+ "04.0128|laṭ|P|2|pl": [
+  "kṣamyatha"
+ ],
+ "04.0128|laṭ|P|2|sg": [
+  "kṣamyasi"
+ ],
+ "04.0128|laṭ|P|3|du": [
+  "kṣamyataḥ"
+ ],
+ "04.0128|laṭ|P|3|pl": [
+  "kṣamyanti"
+ ],
+ "04.0128|laṭ|P|3|sg": [
+  "kṣamyati"
+ ],
+ "04.0129|laṅ|P|1|du": [
+  "abusyāva"
+ ],
+ "04.0129|laṅ|P|1|pl": [
+  "abusyāma"
+ ],
+ "04.0129|laṅ|P|1|sg": [
+  "abusyam"
+ ],
+ "04.0129|laṅ|P|2|du": [
+  "abusyatam"
+ ],
+ "04.0129|laṅ|P|2|pl": [
+  "abusyata"
+ ],
+ "04.0129|laṅ|P|2|sg": [
+  "abusyaḥ"
+ ],
+ "04.0129|laṅ|P|3|du": [
+  "abusyatām"
+ ],
+ "04.0129|laṅ|P|3|pl": [
+  "abusyan"
+ ],
+ "04.0129|laṅ|P|3|sg": [
+  "abusyat",
+  "abusyad"
+ ],
+ "04.0129|laṭ|P|1|du": [
+  "busyāvaḥ"
+ ],
+ "04.0129|laṭ|P|1|pl": [
+  "busyāmaḥ"
+ ],
+ "04.0129|laṭ|P|1|sg": [
+  "busyāmi"
+ ],
+ "04.0129|laṭ|P|2|du": [
+  "busyathaḥ"
+ ],
+ "04.0129|laṭ|P|2|pl": [
+  "busyatha"
+ ],
+ "04.0129|laṭ|P|2|sg": [
+  "busyasi"
+ ],
+ "04.0129|laṭ|P|3|du": [
+  "busyataḥ"
+ ],
+ "04.0129|laṭ|P|3|pl": [
+  "busyanti"
+ ],
+ "04.0129|laṭ|P|3|sg": [
+  "busyati"
+ ],
+ "04.0130|laṅ|P|1|du": [
+  "amusyāva"
+ ],
+ "04.0130|laṅ|P|1|pl": [
+  "amusyāma"
+ ],
+ "04.0130|laṅ|P|1|sg": [
+  "amusyam"
+ ],
+ "04.0130|laṅ|P|2|du": [
+  "amusyatam"
+ ],
+ "04.0130|laṅ|P|2|pl": [
+  "amusyata"
+ ],
+ "04.0130|laṅ|P|2|sg": [
+  "amusyaḥ"
+ ],
+ "04.0130|laṅ|P|3|du": [
+  "amusyatām"
+ ],
+ "04.0130|laṅ|P|3|pl": [
+  "amusyan"
+ ],
+ "04.0130|laṅ|P|3|sg": [
+  "amusyat",
+  "amusyad"
+ ],
+ "04.0130|laṭ|P|1|du": [
+  "musyāvaḥ"
+ ],
+ "04.0130|laṭ|P|1|pl": [
+  "musyāmaḥ"
+ ],
+ "04.0130|laṭ|P|1|sg": [
+  "musyāmi"
+ ],
+ "04.0130|laṭ|P|2|du": [
+  "musyathaḥ"
+ ],
+ "04.0130|laṭ|P|2|pl": [
+  "musyatha"
+ ],
+ "04.0130|laṭ|P|2|sg": [
+  "musyasi"
+ ],
+ "04.0130|laṭ|P|3|du": [
+  "musyataḥ"
+ ],
+ "04.0130|laṭ|P|3|pl": [
+  "musyanti"
+ ],
+ "04.0130|laṭ|P|3|sg": [
+  "musyati"
+ ],
+ "04.0131|laṅ|P|1|du": [
+  "amasyāva"
+ ],
+ "04.0131|laṅ|P|1|pl": [
+  "amasyāma"
+ ],
+ "04.0131|laṅ|P|1|sg": [
+  "amasyam"
+ ],
+ "04.0131|laṅ|P|2|du": [
+  "amasyatam"
+ ],
+ "04.0131|laṅ|P|2|pl": [
+  "amasyata"
+ ],
+ "04.0131|laṅ|P|2|sg": [
+  "amasyaḥ"
+ ],
+ "04.0131|laṅ|P|3|du": [
+  "amasyatām"
+ ],
+ "04.0131|laṅ|P|3|pl": [
+  "amasyan"
+ ],
+ "04.0131|laṅ|P|3|sg": [
+  "amasyat",
+  "amasyad"
+ ],
+ "04.0131|laṭ|P|1|du": [
+  "masyāvaḥ"
+ ],
+ "04.0131|laṭ|P|1|pl": [
+  "masyāmaḥ"
+ ],
+ "04.0131|laṭ|P|1|sg": [
+  "masyāmi"
+ ],
+ "04.0131|laṭ|P|2|du": [
+  "masyathaḥ"
+ ],
+ "04.0131|laṭ|P|2|pl": [
+  "masyatha"
+ ],
+ "04.0131|laṭ|P|2|sg": [
+  "masyasi"
+ ],
+ "04.0131|laṭ|P|3|du": [
+  "masyataḥ"
+ ],
+ "04.0131|laṭ|P|3|pl": [
+  "masyanti"
+ ],
+ "04.0131|laṭ|P|3|sg": [
+  "masyati"
+ ],
+ "04.0132|laṅ|P|1|du": [
+  "asamyāva"
+ ],
+ "04.0132|laṅ|P|1|pl": [
+  "asamyāma"
+ ],
+ "04.0132|laṅ|P|1|sg": [
+  "asamyam"
+ ],
+ "04.0132|laṅ|P|2|du": [
+  "asamyatam"
+ ],
+ "04.0132|laṅ|P|2|pl": [
+  "asamyata"
+ ],
+ "04.0132|laṅ|P|2|sg": [
+  "asamyaḥ"
+ ],
+ "04.0132|laṅ|P|3|du": [
+  "asamyatām"
+ ],
+ "04.0132|laṅ|P|3|pl": [
+  "asamyan"
+ ],
+ "04.0132|laṅ|P|3|sg": [
+  "asamyat",
+  "asamyad"
+ ],
+ "04.0132|laṭ|P|1|du": [
+  "samyāvaḥ"
+ ],
+ "04.0132|laṭ|P|1|pl": [
+  "samyāmaḥ"
+ ],
+ "04.0132|laṭ|P|1|sg": [
+  "samyāmi"
+ ],
+ "04.0132|laṭ|P|2|du": [
+  "samyathaḥ"
+ ],
+ "04.0132|laṭ|P|2|pl": [
+  "samyatha"
+ ],
+ "04.0132|laṭ|P|2|sg": [
+  "samyasi"
+ ],
+ "04.0132|laṭ|P|3|du": [
+  "samyataḥ"
+ ],
+ "04.0132|laṭ|P|3|pl": [
+  "samyanti"
+ ],
+ "04.0132|laṭ|P|3|sg": [
+  "samyati"
+ ],
+ "04.0133|laṅ|P|1|du": [
+  "aluṭyāva"
+ ],
+ "04.0133|laṅ|P|1|pl": [
+  "aluṭyāma"
+ ],
+ "04.0133|laṅ|P|1|sg": [
+  "aluṭyam"
+ ],
+ "04.0133|laṅ|P|2|du": [
+  "aluṭyatam"
+ ],
+ "04.0133|laṅ|P|2|pl": [
+  "aluṭyata"
+ ],
+ "04.0133|laṅ|P|2|sg": [
+  "aluṭyaḥ"
+ ],
+ "04.0133|laṅ|P|3|du": [
+  "aluṭyatām"
+ ],
+ "04.0133|laṅ|P|3|pl": [
+  "aluṭyan"
+ ],
+ "04.0133|laṅ|P|3|sg": [
+  "aluṭyat",
+  "aluṭyad"
+ ],
+ "04.0133|laṭ|P|1|du": [
+  "luṭyāvaḥ"
+ ],
+ "04.0133|laṭ|P|1|pl": [
+  "luṭyāmaḥ"
+ ],
+ "04.0133|laṭ|P|1|sg": [
+  "luṭyāmi"
+ ],
+ "04.0133|laṭ|P|2|du": [
+  "luṭyathaḥ"
+ ],
+ "04.0133|laṭ|P|2|pl": [
+  "luṭyatha"
+ ],
+ "04.0133|laṭ|P|2|sg": [
+  "luṭyasi"
+ ],
+ "04.0133|laṭ|P|3|du": [
+  "luṭyataḥ"
+ ],
+ "04.0133|laṭ|P|3|pl": [
+  "luṭyanti"
+ ],
+ "04.0133|laṭ|P|3|sg": [
+  "luṭyati"
+ ],
+ "04.0134|laṅ|P|1|du": [
+  "aluṭhyāva"
+ ],
+ "04.0134|laṅ|P|1|pl": [
+  "aluṭhyāma"
+ ],
+ "04.0134|laṅ|P|1|sg": [
+  "aluṭhyam"
+ ],
+ "04.0134|laṅ|P|2|du": [
+  "aluṭhyatam"
+ ],
+ "04.0134|laṅ|P|2|pl": [
+  "aluṭhyata"
+ ],
+ "04.0134|laṅ|P|2|sg": [
+  "aluṭhyaḥ"
+ ],
+ "04.0134|laṅ|P|3|du": [
+  "aluṭhyatām"
+ ],
+ "04.0134|laṅ|P|3|pl": [
+  "aluṭhyan"
+ ],
+ "04.0134|laṅ|P|3|sg": [
+  "aluṭhyat",
+  "aluṭhyad"
+ ],
+ "04.0134|laṭ|P|1|du": [
+  "luṭhyāvaḥ"
+ ],
+ "04.0134|laṭ|P|1|pl": [
+  "luṭhyāmaḥ"
+ ],
+ "04.0134|laṭ|P|1|sg": [
+  "luṭhyāmi"
+ ],
+ "04.0134|laṭ|P|2|du": [
+  "luṭhyathaḥ"
+ ],
+ "04.0134|laṭ|P|2|pl": [
+  "luṭhyatha"
+ ],
+ "04.0134|laṭ|P|2|sg": [
+  "luṭhyasi"
+ ],
+ "04.0134|laṭ|P|3|du": [
+  "luṭhyataḥ"
+ ],
+ "04.0134|laṭ|P|3|pl": [
+  "luṭhyanti"
+ ],
+ "04.0134|laṭ|P|3|sg": [
+  "luṭhyati"
+ ],
+ "04.0135|laṅ|P|1|du": [
+  "aucyāva"
+ ],
+ "04.0135|laṅ|P|1|pl": [
+  "aucyāma"
+ ],
+ "04.0135|laṅ|P|1|sg": [
+  "aucyam"
+ ],
+ "04.0135|laṅ|P|2|du": [
+  "aucyatam"
+ ],
+ "04.0135|laṅ|P|2|pl": [
+  "aucyata"
+ ],
+ "04.0135|laṅ|P|2|sg": [
+  "aucyaḥ"
+ ],
+ "04.0135|laṅ|P|3|du": [
+  "aucyatām"
+ ],
+ "04.0135|laṅ|P|3|pl": [
+  "aucyan"
+ ],
+ "04.0135|laṅ|P|3|sg": [
+  "aucyat",
+  "aucyad"
+ ],
+ "04.0135|laṭ|P|1|du": [
+  "ucyāvaḥ"
+ ],
+ "04.0135|laṭ|P|1|pl": [
+  "ucyāmaḥ"
+ ],
+ "04.0135|laṭ|P|1|sg": [
+  "ucyāmi"
+ ],
+ "04.0135|laṭ|P|2|du": [
+  "ucyathaḥ"
+ ],
+ "04.0135|laṭ|P|2|pl": [
+  "ucyatha"
+ ],
+ "04.0135|laṭ|P|2|sg": [
+  "ucyasi"
+ ],
+ "04.0135|laṭ|P|3|du": [
+  "ucyataḥ"
+ ],
+ "04.0135|laṭ|P|3|pl": [
+  "ucyanti"
+ ],
+ "04.0135|laṭ|P|3|sg": [
+  "ucyati"
+ ],
+ "04.0136|laṅ|P|1|du": [
+  "abhṛśyāva"
+ ],
+ "04.0136|laṅ|P|1|pl": [
+  "abhṛśyāma"
+ ],
+ "04.0136|laṅ|P|1|sg": [
+  "abhṛśyam"
+ ],
+ "04.0136|laṅ|P|2|du": [
+  "abhṛśyatam"
+ ],
+ "04.0136|laṅ|P|2|pl": [
+  "abhṛśyata"
+ ],
+ "04.0136|laṅ|P|2|sg": [
+  "abhṛśyaḥ"
+ ],
+ "04.0136|laṅ|P|3|du": [
+  "abhṛśyatām"
+ ],
+ "04.0136|laṅ|P|3|pl": [
+  "abhṛśyan"
+ ],
+ "04.0136|laṅ|P|3|sg": [
+  "abhṛśyat",
+  "abhṛśyad"
+ ],
+ "04.0136|laṭ|P|1|du": [
+  "bhṛśyāvaḥ"
+ ],
+ "04.0136|laṭ|P|1|pl": [
+  "bhṛśyāmaḥ"
+ ],
+ "04.0136|laṭ|P|1|sg": [
+  "bhṛśyāmi"
+ ],
+ "04.0136|laṭ|P|2|du": [
+  "bhṛśyathaḥ"
+ ],
+ "04.0136|laṭ|P|2|pl": [
+  "bhṛśyatha"
+ ],
+ "04.0136|laṭ|P|2|sg": [
+  "bhṛśyasi"
+ ],
+ "04.0136|laṭ|P|3|du": [
+  "bhṛśyataḥ"
+ ],
+ "04.0136|laṭ|P|3|pl": [
+  "bhṛśyanti"
+ ],
+ "04.0136|laṭ|P|3|sg": [
+  "bhṛśyati"
+ ],
+ "04.0137|laṅ|P|1|du": [
+  "astimyāva"
+ ],
+ "04.0137|laṅ|P|1|pl": [
+  "astimyāma"
+ ],
+ "04.0137|laṅ|P|1|sg": [
+  "astimyam"
+ ],
+ "04.0137|laṅ|P|2|du": [
+  "astimyatam"
+ ],
+ "04.0137|laṅ|P|2|pl": [
+  "astimyata"
+ ],
+ "04.0137|laṅ|P|2|sg": [
+  "astimyaḥ"
+ ],
+ "04.0137|laṅ|P|3|du": [
+  "astimyatām"
+ ],
+ "04.0137|laṅ|P|3|pl": [
+  "astimyan"
+ ],
+ "04.0137|laṅ|P|3|sg": [
+  "astimyat",
+  "astimyad"
+ ],
+ "04.0137|laṭ|P|1|du": [
+  "stimyāvaḥ"
+ ],
+ "04.0137|laṭ|P|1|pl": [
+  "stimyāmaḥ"
+ ],
+ "04.0137|laṭ|P|1|sg": [
+  "stimyāmi"
+ ],
+ "04.0137|laṭ|P|2|du": [
+  "stimyathaḥ"
+ ],
+ "04.0137|laṭ|P|2|pl": [
+  "stimyatha"
+ ],
+ "04.0137|laṭ|P|2|sg": [
+  "stimyasi"
+ ],
+ "04.0137|laṭ|P|3|du": [
+  "stimyataḥ"
+ ],
+ "04.0137|laṭ|P|3|pl": [
+  "stimyanti"
+ ],
+ "04.0137|laṭ|P|3|sg": [
+  "stimyati"
+ ],
+ "04.0138|laṅ|P|1|du": [
+  "abhraśyāva"
+ ],
+ "04.0138|laṅ|P|1|pl": [
+  "abhraśyāma"
+ ],
+ "04.0138|laṅ|P|1|sg": [
+  "abhraśyam"
+ ],
+ "04.0138|laṅ|P|2|du": [
+  "abhraśyatam"
+ ],
+ "04.0138|laṅ|P|2|pl": [
+  "abhraśyata"
+ ],
+ "04.0138|laṅ|P|2|sg": [
+  "abhraśyaḥ"
+ ],
+ "04.0138|laṅ|P|3|du": [
+  "abhraśyatām"
+ ],
+ "04.0138|laṅ|P|3|pl": [
+  "abhraśyan"
+ ],
+ "04.0138|laṅ|P|3|sg": [
+  "abhraśyat",
+  "abhraśyad"
+ ],
+ "04.0138|laṭ|P|1|du": [
+  "bhraśyāvaḥ"
+ ],
+ "04.0138|laṭ|P|1|pl": [
+  "bhraśyāmaḥ"
+ ],
+ "04.0138|laṭ|P|1|sg": [
+  "bhraśyāmi"
+ ],
+ "04.0138|laṭ|P|2|du": [
+  "bhraśyathaḥ"
+ ],
+ "04.0138|laṭ|P|2|pl": [
+  "bhraśyatha"
+ ],
+ "04.0138|laṭ|P|2|sg": [
+  "bhraśyasi"
+ ],
+ "04.0138|laṭ|P|3|du": [
+  "bhraśyataḥ"
+ ],
+ "04.0138|laṭ|P|3|pl": [
+  "bhraśyanti"
+ ],
+ "04.0138|laṭ|P|3|sg": [
+  "bhraśyati"
+ ],
+ "04.0139|laṅ|P|1|du": [
+  "avṛśyāva"
+ ],
+ "04.0139|laṅ|P|1|pl": [
+  "avṛśyāma"
+ ],
+ "04.0139|laṅ|P|1|sg": [
+  "avṛśyam"
+ ],
+ "04.0139|laṅ|P|2|du": [
+  "avṛśyatam"
+ ],
+ "04.0139|laṅ|P|2|pl": [
+  "avṛśyata"
+ ],
+ "04.0139|laṅ|P|2|sg": [
+  "avṛśyaḥ"
+ ],
+ "04.0139|laṅ|P|3|du": [
+  "avṛśyatām"
+ ],
+ "04.0139|laṅ|P|3|pl": [
+  "avṛśyan"
+ ],
+ "04.0139|laṅ|P|3|sg": [
+  "avṛśyat",
+  "avṛśyad"
+ ],
+ "04.0139|laṭ|P|1|du": [
+  "vṛśyāvaḥ"
+ ],
+ "04.0139|laṭ|P|1|pl": [
+  "vṛśyāmaḥ"
+ ],
+ "04.0139|laṭ|P|1|sg": [
+  "vṛśyāmi"
+ ],
+ "04.0139|laṭ|P|2|du": [
+  "vṛśyathaḥ"
+ ],
+ "04.0139|laṭ|P|2|pl": [
+  "vṛśyatha"
+ ],
+ "04.0139|laṭ|P|2|sg": [
+  "vṛśyasi"
+ ],
+ "04.0139|laṭ|P|3|du": [
+  "vṛśyataḥ"
+ ],
+ "04.0139|laṭ|P|3|pl": [
+  "vṛśyanti"
+ ],
+ "04.0139|laṭ|P|3|sg": [
+  "vṛśyati"
+ ],
+ "04.0140|laṅ|P|1|du": [
+  "akṛśyāva"
+ ],
+ "04.0140|laṅ|P|1|pl": [
+  "akṛśyāma"
+ ],
+ "04.0140|laṅ|P|1|sg": [
+  "akṛśyam"
+ ],
+ "04.0140|laṅ|P|2|du": [
+  "akṛśyatam"
+ ],
+ "04.0140|laṅ|P|2|pl": [
+  "akṛśyata"
+ ],
+ "04.0140|laṅ|P|2|sg": [
+  "akṛśyaḥ"
+ ],
+ "04.0140|laṅ|P|3|du": [
+  "akṛśyatām"
+ ],
+ "04.0140|laṅ|P|3|pl": [
+  "akṛśyan"
+ ],
+ "04.0140|laṅ|P|3|sg": [
+  "akṛśyat",
+  "akṛśyad"
+ ],
+ "04.0140|laṭ|P|1|du": [
+  "kṛśyāvaḥ"
+ ],
+ "04.0140|laṭ|P|1|pl": [
+  "kṛśyāmaḥ"
+ ],
+ "04.0140|laṭ|P|1|sg": [
+  "kṛśyāmi"
+ ],
+ "04.0140|laṭ|P|2|du": [
+  "kṛśyathaḥ"
+ ],
+ "04.0140|laṭ|P|2|pl": [
+  "kṛśyatha"
+ ],
+ "04.0140|laṭ|P|2|sg": [
+  "kṛśyasi"
+ ],
+ "04.0140|laṭ|P|3|du": [
+  "kṛśyataḥ"
+ ],
+ "04.0140|laṭ|P|3|pl": [
+  "kṛśyanti"
+ ],
+ "04.0140|laṭ|P|3|sg": [
+  "kṛśyati"
+ ],
+ "04.0141|laṅ|P|1|du": [
+  "atṛṣyāva"
+ ],
+ "04.0141|laṅ|P|1|pl": [
+  "atṛṣyāma"
+ ],
+ "04.0141|laṅ|P|1|sg": [
+  "atṛṣyam"
+ ],
+ "04.0141|laṅ|P|2|du": [
+  "atṛṣyatam"
+ ],
+ "04.0141|laṅ|P|2|pl": [
+  "atṛṣyata"
+ ],
+ "04.0141|laṅ|P|2|sg": [
+  "atṛṣyaḥ"
+ ],
+ "04.0141|laṅ|P|3|du": [
+  "atṛṣyatām"
+ ],
+ "04.0141|laṅ|P|3|pl": [
+  "atṛṣyan"
+ ],
+ "04.0141|laṅ|P|3|sg": [
+  "atṛṣyat",
+  "atṛṣyad"
+ ],
+ "04.0141|laṭ|P|1|du": [
+  "tṛṣyāvaḥ"
+ ],
+ "04.0141|laṭ|P|1|pl": [
+  "tṛṣyāmaḥ"
+ ],
+ "04.0141|laṭ|P|1|sg": [
+  "tṛṣyāmi"
+ ],
+ "04.0141|laṭ|P|2|du": [
+  "tṛṣyathaḥ"
+ ],
+ "04.0141|laṭ|P|2|pl": [
+  "tṛṣyatha"
+ ],
+ "04.0141|laṭ|P|2|sg": [
+  "tṛṣyasi"
+ ],
+ "04.0141|laṭ|P|3|du": [
+  "tṛṣyataḥ"
+ ],
+ "04.0141|laṭ|P|3|pl": [
+  "tṛṣyanti"
+ ],
+ "04.0141|laṭ|P|3|sg": [
+  "tṛṣyati"
+ ],
+ "04.0142|laṅ|P|1|du": [
+  "ahṛṣyāva"
+ ],
+ "04.0142|laṅ|P|1|pl": [
+  "ahṛṣyāma"
+ ],
+ "04.0142|laṅ|P|1|sg": [
+  "ahṛṣyam"
+ ],
+ "04.0142|laṅ|P|2|du": [
+  "ahṛṣyatam"
+ ],
+ "04.0142|laṅ|P|2|pl": [
+  "ahṛṣyata"
+ ],
+ "04.0142|laṅ|P|2|sg": [
+  "ahṛṣyaḥ"
+ ],
+ "04.0142|laṅ|P|3|du": [
+  "ahṛṣyatām"
+ ],
+ "04.0142|laṅ|P|3|pl": [
+  "ahṛṣyan"
+ ],
+ "04.0142|laṅ|P|3|sg": [
+  "ahṛṣyat",
+  "ahṛṣyad"
+ ],
+ "04.0142|laṭ|P|1|du": [
+  "hṛṣyāvaḥ"
+ ],
+ "04.0142|laṭ|P|1|pl": [
+  "hṛṣyāmaḥ"
+ ],
+ "04.0142|laṭ|P|1|sg": [
+  "hṛṣyāmi"
+ ],
+ "04.0142|laṭ|P|2|du": [
+  "hṛṣyathaḥ"
+ ],
+ "04.0142|laṭ|P|2|pl": [
+  "hṛṣyatha"
+ ],
+ "04.0142|laṭ|P|2|sg": [
+  "hṛṣyasi"
+ ],
+ "04.0142|laṭ|P|3|du": [
+  "hṛṣyataḥ"
+ ],
+ "04.0142|laṭ|P|3|pl": [
+  "hṛṣyanti"
+ ],
+ "04.0142|laṭ|P|3|sg": [
+  "hṛṣyati"
+ ],
+ "04.0143|laṅ|P|1|du": [
+  "aruṣyāva"
+ ],
+ "04.0143|laṅ|P|1|pl": [
+  "aruṣyāma"
+ ],
+ "04.0143|laṅ|P|1|sg": [
+  "aruṣyam"
+ ],
+ "04.0143|laṅ|P|2|du": [
+  "aruṣyatam"
+ ],
+ "04.0143|laṅ|P|2|pl": [
+  "aruṣyata"
+ ],
+ "04.0143|laṅ|P|2|sg": [
+  "aruṣyaḥ"
+ ],
+ "04.0143|laṅ|P|3|du": [
+  "aruṣyatām"
+ ],
+ "04.0143|laṅ|P|3|pl": [
+  "aruṣyan"
+ ],
+ "04.0143|laṅ|P|3|sg": [
+  "aruṣyat",
+  "aruṣyad"
+ ],
+ "04.0143|laṭ|P|1|du": [
+  "ruṣyāvaḥ"
+ ],
+ "04.0143|laṭ|P|1|pl": [
+  "ruṣyāmaḥ"
+ ],
+ "04.0143|laṭ|P|1|sg": [
+  "ruṣyāmi"
+ ],
+ "04.0143|laṭ|P|2|du": [
+  "ruṣyathaḥ"
+ ],
+ "04.0143|laṭ|P|2|pl": [
+  "ruṣyatha"
+ ],
+ "04.0143|laṭ|P|2|sg": [
+  "ruṣyasi"
+ ],
+ "04.0143|laṭ|P|3|du": [
+  "ruṣyataḥ"
+ ],
+ "04.0143|laṭ|P|3|pl": [
+  "ruṣyanti"
+ ],
+ "04.0143|laṭ|P|3|sg": [
+  "ruṣyati"
+ ],
+ "04.0144|laṅ|P|1|du": [
+  "ariṣyāva"
+ ],
+ "04.0144|laṅ|P|1|pl": [
+  "ariṣyāma"
+ ],
+ "04.0144|laṅ|P|1|sg": [
+  "ariṣyam"
+ ],
+ "04.0144|laṅ|P|2|du": [
+  "ariṣyatam"
+ ],
+ "04.0144|laṅ|P|2|pl": [
+  "ariṣyata"
+ ],
+ "04.0144|laṅ|P|2|sg": [
+  "ariṣyaḥ"
+ ],
+ "04.0144|laṅ|P|3|du": [
+  "ariṣyatām"
+ ],
+ "04.0144|laṅ|P|3|pl": [
+  "ariṣyan"
+ ],
+ "04.0144|laṅ|P|3|sg": [
+  "ariṣyat",
+  "ariṣyad"
+ ],
+ "04.0144|laṭ|P|1|du": [
+  "riṣyāvaḥ"
+ ],
+ "04.0144|laṭ|P|1|pl": [
+  "riṣyāmaḥ"
+ ],
+ "04.0144|laṭ|P|1|sg": [
+  "riṣyāmi"
+ ],
+ "04.0144|laṭ|P|2|du": [
+  "riṣyathaḥ"
+ ],
+ "04.0144|laṭ|P|2|pl": [
+  "riṣyatha"
+ ],
+ "04.0144|laṭ|P|2|sg": [
+  "riṣyasi"
+ ],
+ "04.0144|laṭ|P|3|du": [
+  "riṣyataḥ"
+ ],
+ "04.0144|laṭ|P|3|pl": [
+  "riṣyanti"
+ ],
+ "04.0144|laṭ|P|3|sg": [
+  "riṣyati"
+ ],
+ "04.0145|laṅ|P|1|du": [
+  "aḍipyāva"
+ ],
+ "04.0145|laṅ|P|1|pl": [
+  "aḍipyāma"
+ ],
+ "04.0145|laṅ|P|1|sg": [
+  "aḍipyam"
+ ],
+ "04.0145|laṅ|P|2|du": [
+  "aḍipyatam"
+ ],
+ "04.0145|laṅ|P|2|pl": [
+  "aḍipyata"
+ ],
+ "04.0145|laṅ|P|2|sg": [
+  "aḍipyaḥ"
+ ],
+ "04.0145|laṅ|P|3|du": [
+  "aḍipyatām"
+ ],
+ "04.0145|laṅ|P|3|pl": [
+  "aḍipyan"
+ ],
+ "04.0145|laṅ|P|3|sg": [
+  "aḍipyat",
+  "aḍipyad"
+ ],
+ "04.0145|laṭ|P|1|du": [
+  "ḍipyāvaḥ"
+ ],
+ "04.0145|laṭ|P|1|pl": [
+  "ḍipyāmaḥ"
+ ],
+ "04.0145|laṭ|P|1|sg": [
+  "ḍipyāmi"
+ ],
+ "04.0145|laṭ|P|2|du": [
+  "ḍipyathaḥ"
+ ],
+ "04.0145|laṭ|P|2|pl": [
+  "ḍipyatha"
+ ],
+ "04.0145|laṭ|P|2|sg": [
+  "ḍipyasi"
+ ],
+ "04.0145|laṭ|P|3|du": [
+  "ḍipyataḥ"
+ ],
+ "04.0145|laṭ|P|3|pl": [
+  "ḍipyanti"
+ ],
+ "04.0145|laṭ|P|3|sg": [
+  "ḍipyati"
+ ],
+ "04.0146|laṅ|P|1|du": [
+  "akupyāva"
+ ],
+ "04.0146|laṅ|P|1|pl": [
+  "akupyāma"
+ ],
+ "04.0146|laṅ|P|1|sg": [
+  "akupyam"
+ ],
+ "04.0146|laṅ|P|2|du": [
+  "akupyatam"
+ ],
+ "04.0146|laṅ|P|2|pl": [
+  "akupyata"
+ ],
+ "04.0146|laṅ|P|2|sg": [
+  "akupyaḥ"
+ ],
+ "04.0146|laṅ|P|3|du": [
+  "akupyatām"
+ ],
+ "04.0146|laṅ|P|3|pl": [
+  "akupyan"
+ ],
+ "04.0146|laṅ|P|3|sg": [
+  "akupyat",
+  "akupyad"
+ ],
+ "04.0146|laṭ|P|1|du": [
+  "kupyāvaḥ"
+ ],
+ "04.0146|laṭ|P|1|pl": [
+  "kupyāmaḥ"
+ ],
+ "04.0146|laṭ|P|1|sg": [
+  "kupyāmi"
+ ],
+ "04.0146|laṭ|P|2|du": [
+  "kupyathaḥ"
+ ],
+ "04.0146|laṭ|P|2|pl": [
+  "kupyatha"
+ ],
+ "04.0146|laṭ|P|2|sg": [
+  "kupyasi"
+ ],
+ "04.0146|laṭ|P|3|du": [
+  "kupyataḥ"
+ ],
+ "04.0146|laṭ|P|3|pl": [
+  "kupyanti"
+ ],
+ "04.0146|laṭ|P|3|sg": [
+  "kupyati"
+ ],
+ "04.0147|laṅ|P|1|du": [
+  "agupyāva"
+ ],
+ "04.0147|laṅ|P|1|pl": [
+  "agupyāma"
+ ],
+ "04.0147|laṅ|P|1|sg": [
+  "agupyam"
+ ],
+ "04.0147|laṅ|P|2|du": [
+  "agupyatam"
+ ],
+ "04.0147|laṅ|P|2|pl": [
+  "agupyata"
+ ],
+ "04.0147|laṅ|P|2|sg": [
+  "agupyaḥ"
+ ],
+ "04.0147|laṅ|P|3|du": [
+  "agupyatām"
+ ],
+ "04.0147|laṅ|P|3|pl": [
+  "agupyan"
+ ],
+ "04.0147|laṅ|P|3|sg": [
+  "agupyat",
+  "agupyad"
+ ],
+ "04.0147|laṭ|P|1|du": [
+  "gupyāvaḥ"
+ ],
+ "04.0147|laṭ|P|1|pl": [
+  "gupyāmaḥ"
+ ],
+ "04.0147|laṭ|P|1|sg": [
+  "gupyāmi"
+ ],
+ "04.0147|laṭ|P|2|du": [
+  "gupyathaḥ"
+ ],
+ "04.0147|laṭ|P|2|pl": [
+  "gupyatha"
+ ],
+ "04.0147|laṭ|P|2|sg": [
+  "gupyasi"
+ ],
+ "04.0147|laṭ|P|3|du": [
+  "gupyataḥ"
+ ],
+ "04.0147|laṭ|P|3|pl": [
+  "gupyanti"
+ ],
+ "04.0147|laṭ|P|3|sg": [
+  "gupyati"
+ ],
+ "04.0148|laṅ|P|1|du": [
+  "ayupyāva"
+ ],
+ "04.0148|laṅ|P|1|pl": [
+  "ayupyāma"
+ ],
+ "04.0148|laṅ|P|1|sg": [
+  "ayupyam"
+ ],
+ "04.0148|laṅ|P|2|du": [
+  "ayupyatam"
+ ],
+ "04.0148|laṅ|P|2|pl": [
+  "ayupyata"
+ ],
+ "04.0148|laṅ|P|2|sg": [
+  "ayupyaḥ"
+ ],
+ "04.0148|laṅ|P|3|du": [
+  "ayupyatām"
+ ],
+ "04.0148|laṅ|P|3|pl": [
+  "ayupyan"
+ ],
+ "04.0148|laṅ|P|3|sg": [
+  "ayupyat",
+  "ayupyad"
+ ],
+ "04.0148|laṭ|P|1|du": [
+  "yupyāvaḥ"
+ ],
+ "04.0148|laṭ|P|1|pl": [
+  "yupyāmaḥ"
+ ],
+ "04.0148|laṭ|P|1|sg": [
+  "yupyāmi"
+ ],
+ "04.0148|laṭ|P|2|du": [
+  "yupyathaḥ"
+ ],
+ "04.0148|laṭ|P|2|pl": [
+  "yupyatha"
+ ],
+ "04.0148|laṭ|P|2|sg": [
+  "yupyasi"
+ ],
+ "04.0148|laṭ|P|3|du": [
+  "yupyataḥ"
+ ],
+ "04.0148|laṭ|P|3|pl": [
+  "yupyanti"
+ ],
+ "04.0148|laṭ|P|3|sg": [
+  "yupyati"
+ ],
+ "04.0149|laṅ|P|1|du": [
+  "arupyāva"
+ ],
+ "04.0149|laṅ|P|1|pl": [
+  "arupyāma"
+ ],
+ "04.0149|laṅ|P|1|sg": [
+  "arupyam"
+ ],
+ "04.0149|laṅ|P|2|du": [
+  "arupyatam"
+ ],
+ "04.0149|laṅ|P|2|pl": [
+  "arupyata"
+ ],
+ "04.0149|laṅ|P|2|sg": [
+  "arupyaḥ"
+ ],
+ "04.0149|laṅ|P|3|du": [
+  "arupyatām"
+ ],
+ "04.0149|laṅ|P|3|pl": [
+  "arupyan"
+ ],
+ "04.0149|laṅ|P|3|sg": [
+  "arupyat",
+  "arupyad"
+ ],
+ "04.0149|laṭ|P|1|du": [
+  "rupyāvaḥ"
+ ],
+ "04.0149|laṭ|P|1|pl": [
+  "rupyāmaḥ"
+ ],
+ "04.0149|laṭ|P|1|sg": [
+  "rupyāmi"
+ ],
+ "04.0149|laṭ|P|2|du": [
+  "rupyathaḥ"
+ ],
+ "04.0149|laṭ|P|2|pl": [
+  "rupyatha"
+ ],
+ "04.0149|laṭ|P|2|sg": [
+  "rupyasi"
+ ],
+ "04.0149|laṭ|P|3|du": [
+  "rupyataḥ"
+ ],
+ "04.0149|laṭ|P|3|pl": [
+  "rupyanti"
+ ],
+ "04.0149|laṭ|P|3|sg": [
+  "rupyati"
+ ],
+ "04.0150|laṅ|P|1|du": [
+  "alupyāva"
+ ],
+ "04.0150|laṅ|P|1|pl": [
+  "alupyāma"
+ ],
+ "04.0150|laṅ|P|1|sg": [
+  "alupyam"
+ ],
+ "04.0150|laṅ|P|2|du": [
+  "alupyatam"
+ ],
+ "04.0150|laṅ|P|2|pl": [
+  "alupyata"
+ ],
+ "04.0150|laṅ|P|2|sg": [
+  "alupyaḥ"
+ ],
+ "04.0150|laṅ|P|3|du": [
+  "alupyatām"
+ ],
+ "04.0150|laṅ|P|3|pl": [
+  "alupyan"
+ ],
+ "04.0150|laṅ|P|3|sg": [
+  "alupyat",
+  "alupyad"
+ ],
+ "04.0150|laṭ|P|1|du": [
+  "lupyāvaḥ"
+ ],
+ "04.0150|laṭ|P|1|pl": [
+  "lupyāmaḥ"
+ ],
+ "04.0150|laṭ|P|1|sg": [
+  "lupyāmi"
+ ],
+ "04.0150|laṭ|P|2|du": [
+  "lupyathaḥ"
+ ],
+ "04.0150|laṭ|P|2|pl": [
+  "lupyatha"
+ ],
+ "04.0150|laṭ|P|2|sg": [
+  "lupyasi"
+ ],
+ "04.0150|laṭ|P|3|du": [
+  "lupyataḥ"
+ ],
+ "04.0150|laṭ|P|3|pl": [
+  "lupyanti"
+ ],
+ "04.0150|laṭ|P|3|sg": [
+  "lupyati"
+ ],
+ "04.0151|laṅ|P|1|du": [
+  "astupyāva"
+ ],
+ "04.0151|laṅ|P|1|pl": [
+  "astupyāma"
+ ],
+ "04.0151|laṅ|P|1|sg": [
+  "astupyam"
+ ],
+ "04.0151|laṅ|P|2|du": [
+  "astupyatam"
+ ],
+ "04.0151|laṅ|P|2|pl": [
+  "astupyata"
+ ],
+ "04.0151|laṅ|P|2|sg": [
+  "astupyaḥ"
+ ],
+ "04.0151|laṅ|P|3|du": [
+  "astupyatām"
+ ],
+ "04.0151|laṅ|P|3|pl": [
+  "astupyan"
+ ],
+ "04.0151|laṅ|P|3|sg": [
+  "astupyat",
+  "astupyad"
+ ],
+ "04.0151|laṭ|P|1|du": [
+  "stupyāvaḥ"
+ ],
+ "04.0151|laṭ|P|1|pl": [
+  "stupyāmaḥ"
+ ],
+ "04.0151|laṭ|P|1|sg": [
+  "stupyāmi"
+ ],
+ "04.0151|laṭ|P|2|du": [
+  "stupyathaḥ"
+ ],
+ "04.0151|laṭ|P|2|pl": [
+  "stupyatha"
+ ],
+ "04.0151|laṭ|P|2|sg": [
+  "stupyasi"
+ ],
+ "04.0151|laṭ|P|3|du": [
+  "stupyataḥ"
+ ],
+ "04.0151|laṭ|P|3|pl": [
+  "stupyanti"
+ ],
+ "04.0151|laṭ|P|3|sg": [
+  "stupyati"
+ ],
+ "04.0152|laṅ|P|1|du": [
+  "astūpyāva"
+ ],
+ "04.0152|laṅ|P|1|pl": [
+  "astūpyāma"
+ ],
+ "04.0152|laṅ|P|1|sg": [
+  "astūpyam"
+ ],
+ "04.0152|laṅ|P|2|du": [
+  "astūpyatam"
+ ],
+ "04.0152|laṅ|P|2|pl": [
+  "astūpyata"
+ ],
+ "04.0152|laṅ|P|2|sg": [
+  "astūpyaḥ"
+ ],
+ "04.0152|laṅ|P|3|du": [
+  "astūpyatām"
+ ],
+ "04.0152|laṅ|P|3|pl": [
+  "astūpyan"
+ ],
+ "04.0152|laṅ|P|3|sg": [
+  "astūpyat",
+  "astūpyad"
+ ],
+ "04.0152|laṭ|P|1|du": [
+  "stūpyāvaḥ"
+ ],
+ "04.0152|laṭ|P|1|pl": [
+  "stūpyāmaḥ"
+ ],
+ "04.0152|laṭ|P|1|sg": [
+  "stūpyāmi"
+ ],
+ "04.0152|laṭ|P|2|du": [
+  "stūpyathaḥ"
+ ],
+ "04.0152|laṭ|P|2|pl": [
+  "stūpyatha"
+ ],
+ "04.0152|laṭ|P|2|sg": [
+  "stūpyasi"
+ ],
+ "04.0152|laṭ|P|3|du": [
+  "stūpyataḥ"
+ ],
+ "04.0152|laṭ|P|3|pl": [
+  "stūpyanti"
+ ],
+ "04.0152|laṭ|P|3|sg": [
+  "stūpyati"
+ ],
+ "04.0153|laṅ|P|1|du": [
+  "alubhyāva"
+ ],
+ "04.0153|laṅ|P|1|pl": [
+  "alubhyāma"
+ ],
+ "04.0153|laṅ|P|1|sg": [
+  "alubhyam"
+ ],
+ "04.0153|laṅ|P|2|du": [
+  "alubhyatam"
+ ],
+ "04.0153|laṅ|P|2|pl": [
+  "alubhyata"
+ ],
+ "04.0153|laṅ|P|2|sg": [
+  "alubhyaḥ"
+ ],
+ "04.0153|laṅ|P|3|du": [
+  "alubhyatām"
+ ],
+ "04.0153|laṅ|P|3|pl": [
+  "alubhyan"
+ ],
+ "04.0153|laṅ|P|3|sg": [
+  "alubhyat",
+  "alubhyad"
+ ],
+ "04.0153|laṭ|P|1|du": [
+  "lubhyāvaḥ"
+ ],
+ "04.0153|laṭ|P|1|pl": [
+  "lubhyāmaḥ"
+ ],
+ "04.0153|laṭ|P|1|sg": [
+  "lubhyāmi"
+ ],
+ "04.0153|laṭ|P|2|du": [
+  "lubhyathaḥ"
+ ],
+ "04.0153|laṭ|P|2|pl": [
+  "lubhyatha"
+ ],
+ "04.0153|laṭ|P|2|sg": [
+  "lubhyasi"
+ ],
+ "04.0153|laṭ|P|3|du": [
+  "lubhyataḥ"
+ ],
+ "04.0153|laṭ|P|3|pl": [
+  "lubhyanti"
+ ],
+ "04.0153|laṭ|P|3|sg": [
+  "lubhyati"
+ ],
+ "04.0154|laṅ|P|1|du": [
+  "akṣubhyāva"
+ ],
+ "04.0154|laṅ|P|1|pl": [
+  "akṣubhyāma"
+ ],
+ "04.0154|laṅ|P|1|sg": [
+  "akṣubhyam"
+ ],
+ "04.0154|laṅ|P|2|du": [
+  "akṣubhyatam"
+ ],
+ "04.0154|laṅ|P|2|pl": [
+  "akṣubhyata"
+ ],
+ "04.0154|laṅ|P|2|sg": [
+  "akṣubhyaḥ"
+ ],
+ "04.0154|laṅ|P|3|du": [
+  "akṣubhyatām"
+ ],
+ "04.0154|laṅ|P|3|pl": [
+  "akṣubhyan"
+ ],
+ "04.0154|laṅ|P|3|sg": [
+  "akṣubhyat",
+  "akṣubhyad"
+ ],
+ "04.0154|laṭ|P|1|du": [
+  "kṣubhyāvaḥ"
+ ],
+ "04.0154|laṭ|P|1|pl": [
+  "kṣubhyāmaḥ"
+ ],
+ "04.0154|laṭ|P|1|sg": [
+  "kṣubhyāmi"
+ ],
+ "04.0154|laṭ|P|2|du": [
+  "kṣubhyathaḥ"
+ ],
+ "04.0154|laṭ|P|2|pl": [
+  "kṣubhyatha"
+ ],
+ "04.0154|laṭ|P|2|sg": [
+  "kṣubhyasi"
+ ],
+ "04.0154|laṭ|P|3|du": [
+  "kṣubhyataḥ"
+ ],
+ "04.0154|laṭ|P|3|pl": [
+  "kṣubhyanti"
+ ],
+ "04.0154|laṭ|P|3|sg": [
+  "kṣubhyati"
+ ],
+ "04.0155|laṅ|P|1|du": [
+  "anabhyāva"
+ ],
+ "04.0155|laṅ|P|1|pl": [
+  "anabhyāma"
+ ],
+ "04.0155|laṅ|P|1|sg": [
+  "anabhyam"
+ ],
+ "04.0155|laṅ|P|2|du": [
+  "anabhyatam"
+ ],
+ "04.0155|laṅ|P|2|pl": [
+  "anabhyata"
+ ],
+ "04.0155|laṅ|P|2|sg": [
+  "anabhyaḥ"
+ ],
+ "04.0155|laṅ|P|3|du": [
+  "anabhyatām"
+ ],
+ "04.0155|laṅ|P|3|pl": [
+  "anabhyan"
+ ],
+ "04.0155|laṅ|P|3|sg": [
+  "anabhyat",
+  "anabhyad"
+ ],
+ "04.0155|laṭ|P|1|du": [
+  "nabhyāvaḥ"
+ ],
+ "04.0155|laṭ|P|1|pl": [
+  "nabhyāmaḥ"
+ ],
+ "04.0155|laṭ|P|1|sg": [
+  "nabhyāmi"
+ ],
+ "04.0155|laṭ|P|2|du": [
+  "nabhyathaḥ"
+ ],
+ "04.0155|laṭ|P|2|pl": [
+  "nabhyatha"
+ ],
+ "04.0155|laṭ|P|2|sg": [
+  "nabhyasi"
+ ],
+ "04.0155|laṭ|P|3|du": [
+  "nabhyataḥ"
+ ],
+ "04.0155|laṭ|P|3|pl": [
+  "nabhyanti"
+ ],
+ "04.0155|laṭ|P|3|sg": [
+  "nabhyati"
+ ],
+ "04.0156|laṅ|P|1|du": [
+  "atubhyāva"
+ ],
+ "04.0156|laṅ|P|1|pl": [
+  "atubhyāma"
+ ],
+ "04.0156|laṅ|P|1|sg": [
+  "atubhyam"
+ ],
+ "04.0156|laṅ|P|2|du": [
+  "atubhyatam"
+ ],
+ "04.0156|laṅ|P|2|pl": [
+  "atubhyata"
+ ],
+ "04.0156|laṅ|P|2|sg": [
+  "atubhyaḥ"
+ ],
+ "04.0156|laṅ|P|3|du": [
+  "atubhyatām"
+ ],
+ "04.0156|laṅ|P|3|pl": [
+  "atubhyan"
+ ],
+ "04.0156|laṅ|P|3|sg": [
+  "atubhyat",
+  "atubhyad"
+ ],
+ "04.0156|laṭ|P|1|du": [
+  "tubhyāvaḥ"
+ ],
+ "04.0156|laṭ|P|1|pl": [
+  "tubhyāmaḥ"
+ ],
+ "04.0156|laṭ|P|1|sg": [
+  "tubhyāmi"
+ ],
+ "04.0156|laṭ|P|2|du": [
+  "tubhyathaḥ"
+ ],
+ "04.0156|laṭ|P|2|pl": [
+  "tubhyatha"
+ ],
+ "04.0156|laṭ|P|2|sg": [
+  "tubhyasi"
+ ],
+ "04.0156|laṭ|P|3|du": [
+  "tubhyataḥ"
+ ],
+ "04.0156|laṭ|P|3|pl": [
+  "tubhyanti"
+ ],
+ "04.0156|laṭ|P|3|sg": [
+  "tubhyati"
+ ],
+ "04.0157|laṅ|P|1|du": [
+  "aklidyāva"
+ ],
+ "04.0157|laṅ|P|1|pl": [
+  "aklidyāma"
+ ],
+ "04.0157|laṅ|P|1|sg": [
+  "aklidyam"
+ ],
+ "04.0157|laṅ|P|2|du": [
+  "aklidyatam"
+ ],
+ "04.0157|laṅ|P|2|pl": [
+  "aklidyata"
+ ],
+ "04.0157|laṅ|P|2|sg": [
+  "aklidyaḥ"
+ ],
+ "04.0157|laṅ|P|3|du": [
+  "aklidyatām"
+ ],
+ "04.0157|laṅ|P|3|pl": [
+  "aklidyan"
+ ],
+ "04.0157|laṅ|P|3|sg": [
+  "aklidyat",
+  "aklidyad"
+ ],
+ "04.0157|laṭ|P|1|du": [
+  "klidyāvaḥ"
+ ],
+ "04.0157|laṭ|P|1|pl": [
+  "klidyāmaḥ"
+ ],
+ "04.0157|laṭ|P|1|sg": [
+  "klidyāmi"
+ ],
+ "04.0157|laṭ|P|2|du": [
+  "klidyathaḥ"
+ ],
+ "04.0157|laṭ|P|2|pl": [
+  "klidyatha"
+ ],
+ "04.0157|laṭ|P|2|sg": [
+  "klidyasi"
+ ],
+ "04.0157|laṭ|P|3|du": [
+  "klidyataḥ"
+ ],
+ "04.0157|laṭ|P|3|pl": [
+  "klidyanti"
+ ],
+ "04.0157|laṭ|P|3|sg": [
+  "klidyati"
+ ],
+ "04.0158|laṅ|P|1|du": [
+  "amedyāva"
+ ],
+ "04.0158|laṅ|P|1|pl": [
+  "amedyāma"
+ ],
+ "04.0158|laṅ|P|1|sg": [
+  "amedyam"
+ ],
+ "04.0158|laṅ|P|2|du": [
+  "amedyatam"
+ ],
+ "04.0158|laṅ|P|2|pl": [
+  "amedyata"
+ ],
+ "04.0158|laṅ|P|2|sg": [
+  "amedyaḥ"
+ ],
+ "04.0158|laṅ|P|3|du": [
+  "amedyatām"
+ ],
+ "04.0158|laṅ|P|3|pl": [
+  "amedyan"
+ ],
+ "04.0158|laṅ|P|3|sg": [
+  "amedyat",
+  "amedyad"
+ ],
+ "04.0158|laṭ|P|1|du": [
+  "medyāvaḥ"
+ ],
+ "04.0158|laṭ|P|1|pl": [
+  "medyāmaḥ"
+ ],
+ "04.0158|laṭ|P|1|sg": [
+  "medyāmi"
+ ],
+ "04.0158|laṭ|P|2|du": [
+  "medyathaḥ"
+ ],
+ "04.0158|laṭ|P|2|pl": [
+  "medyatha"
+ ],
+ "04.0158|laṭ|P|2|sg": [
+  "medyasi"
+ ],
+ "04.0158|laṭ|P|3|du": [
+  "medyataḥ"
+ ],
+ "04.0158|laṭ|P|3|pl": [
+  "medyanti"
+ ],
+ "04.0158|laṭ|P|3|sg": [
+  "medyati"
+ ],
+ "04.0159|laṅ|P|1|du": [
+  "akṣvidyāva"
+ ],
+ "04.0159|laṅ|P|1|pl": [
+  "akṣvidyāma"
+ ],
+ "04.0159|laṅ|P|1|sg": [
+  "akṣvidyam"
+ ],
+ "04.0159|laṅ|P|2|du": [
+  "akṣvidyatam"
+ ],
+ "04.0159|laṅ|P|2|pl": [
+  "akṣvidyata"
+ ],
+ "04.0159|laṅ|P|2|sg": [
+  "akṣvidyaḥ"
+ ],
+ "04.0159|laṅ|P|3|du": [
+  "akṣvidyatām"
+ ],
+ "04.0159|laṅ|P|3|pl": [
+  "akṣvidyan"
+ ],
+ "04.0159|laṅ|P|3|sg": [
+  "akṣvidyat",
+  "akṣvidyad"
+ ],
+ "04.0159|laṭ|P|1|du": [
+  "kṣvidyāvaḥ"
+ ],
+ "04.0159|laṭ|P|1|pl": [
+  "kṣvidyāmaḥ"
+ ],
+ "04.0159|laṭ|P|1|sg": [
+  "kṣvidyāmi"
+ ],
+ "04.0159|laṭ|P|2|du": [
+  "kṣvidyathaḥ"
+ ],
+ "04.0159|laṭ|P|2|pl": [
+  "kṣvidyatha"
+ ],
+ "04.0159|laṭ|P|2|sg": [
+  "kṣvidyasi"
+ ],
+ "04.0159|laṭ|P|3|du": [
+  "kṣvidyataḥ"
+ ],
+ "04.0159|laṭ|P|3|pl": [
+  "kṣvidyanti"
+ ],
+ "04.0159|laṭ|P|3|sg": [
+  "kṣvidyati"
+ ],
+ "04.0160|laṅ|P|1|du": [
+  "ārdhyāva"
+ ],
+ "04.0160|laṅ|P|1|pl": [
+  "ārdhyāma"
+ ],
+ "04.0160|laṅ|P|1|sg": [
+  "ārdhyam"
+ ],
+ "04.0160|laṅ|P|2|du": [
+  "ārdhyatam"
+ ],
+ "04.0160|laṅ|P|2|pl": [
+  "ārdhyata"
+ ],
+ "04.0160|laṅ|P|2|sg": [
+  "ārdhyaḥ"
+ ],
+ "04.0160|laṅ|P|3|du": [
+  "ārdhyatām"
+ ],
+ "04.0160|laṅ|P|3|pl": [
+  "ārdhyan"
+ ],
+ "04.0160|laṅ|P|3|sg": [
+  "ārdhyat",
+  "ārdhyad"
+ ],
+ "04.0160|laṭ|P|1|du": [
+  "ṛdhyāvaḥ"
+ ],
+ "04.0160|laṭ|P|1|pl": [
+  "ṛdhyāmaḥ"
+ ],
+ "04.0160|laṭ|P|1|sg": [
+  "ṛdhyāmi"
+ ],
+ "04.0160|laṭ|P|2|du": [
+  "ṛdhyathaḥ"
+ ],
+ "04.0160|laṭ|P|2|pl": [
+  "ṛdhyatha"
+ ],
+ "04.0160|laṭ|P|2|sg": [
+  "ṛdhyasi"
+ ],
+ "04.0160|laṭ|P|3|du": [
+  "ṛdhyataḥ"
+ ],
+ "04.0160|laṭ|P|3|pl": [
+  "ṛdhyanti"
+ ],
+ "04.0160|laṭ|P|3|sg": [
+  "ṛdhyati"
+ ],
+ "04.0161|laṅ|P|1|du": [
+  "agṛdhyāva"
+ ],
+ "04.0161|laṅ|P|1|pl": [
+  "agṛdhyāma"
+ ],
+ "04.0161|laṅ|P|1|sg": [
+  "agṛdhyam"
+ ],
+ "04.0161|laṅ|P|2|du": [
+  "agṛdhyatam"
+ ],
+ "04.0161|laṅ|P|2|pl": [
+  "agṛdhyata"
+ ],
+ "04.0161|laṅ|P|2|sg": [
+  "agṛdhyaḥ"
+ ],
+ "04.0161|laṅ|P|3|du": [
+  "agṛdhyatām"
+ ],
+ "04.0161|laṅ|P|3|pl": [
+  "agṛdhyan"
+ ],
+ "04.0161|laṅ|P|3|sg": [
+  "agṛdhyat",
+  "agṛdhyad"
+ ],
+ "04.0161|laṭ|P|1|du": [
+  "gṛdhyāvaḥ"
+ ],
+ "04.0161|laṭ|P|1|pl": [
+  "gṛdhyāmaḥ"
+ ],
+ "04.0161|laṭ|P|1|sg": [
+  "gṛdhyāmi"
+ ],
+ "04.0161|laṭ|P|2|du": [
+  "gṛdhyathaḥ"
+ ],
+ "04.0161|laṭ|P|2|pl": [
+  "gṛdhyatha"
+ ],
+ "04.0161|laṭ|P|2|sg": [
+  "gṛdhyasi"
+ ],
+ "04.0161|laṭ|P|3|du": [
+  "gṛdhyataḥ"
+ ],
+ "04.0161|laṭ|P|3|pl": [
+  "gṛdhyanti"
+ ],
+ "04.0161|laṭ|P|3|sg": [
+  "gṛdhyati"
+ ],
  "06.0001|laṅ|P|1|du": [
   "atudāva"
  ],

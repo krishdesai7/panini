@@ -8,8 +8,8 @@ from panini.edits import AddTags, InsertTerm, ReplaceTerm
 from panini.lexicon import middle_voice_markers, middle_voice_reason
 from panini.meta import substitute_term
 from panini.model import Coreference, Number, Site, State, Term, TermKind, Time
-from panini.rules.base import Find, Rewrite, Rule, dhatu_index, is_pratyaya
-from panini.rules.readings import TUDADI_ASIDE
+from panini.rules.base import Find, Optionality, Rewrite, Rule, dhatu_index, is_pratyaya
+from panini.rules.readings import DIVADI_ASIDE, TUDADI_ASIDE
 from panini.translit import slp1_to_iast
 
 PADA_TAGS = ("parasmaipada", "ātmanepada")
@@ -259,18 +259,69 @@ def _find_3168(st: State) -> list[Site]:
     return []
 
 
+def _insert_vikarana(upadesha: str) -> Rewrite:
+    return lambda st, site: (
+        InsertTerm(
+            site.spans[1].term,
+            Term.from_upadesha(TermKind.VIKARANA, upadesha, frozenset({"pratyaya"})),
+        ),
+    )
+
+
 R_3_1_68 = Rule(
     "3.1.68",
     _find_3168,
-    lambda st, site: (
-        InsertTerm(
-            site.spans[1].term,
-            Term.from_upadesha(TermKind.VIKARANA, "Sap", frozenset({"pratyaya"})),
-        ),
-    ),
+    _insert_vikarana("Sap"),
     note=lambda st, site: (
         "the {stem suffix|vikaraṇa} śap is added before a {present-system|sārvadhātuka} ending denoting the agent"
     ),
+)
+
+
+# These divādi roots take śyan optionally, with śap in the other branch.
+# The other roots named by 3.1.70 belong to the earlier classes.
+_OPTIONAL_3170 = frozenset({"trasI~", "Bramu~", "klamu~"})
+_OPTIONAL_3171 = frozenset({"yasu~"})
+_OPTIONAL_SYAN = _OPTIONAL_3170 | _OPTIONAL_3171
+
+
+def _divadi_suffix(condition: Callable[[Term], bool]) -> Find:
+    def find(st: State) -> list[Site]:
+        sites = _find_3168(st)
+        if sites:
+            root = st.terms[sites[0].spans[0].term]
+            if root.has_tag("divādi") and condition(root):
+                return sites
+        return []
+
+    return find
+
+
+R_3_1_69 = Rule(
+    "3.1.69",
+    _divadi_suffix(lambda root: root.upadesha not in _OPTIONAL_SYAN),
+    _insert_vikarana("Syan"),
+    blocks=("3.1.68",),
+    note=lambda st, site: (
+        "after a root of the div class the {stem suffix|vikaraṇa} is śyan"
+    ),
+    history=lambda st, site: DIVADI_ASIDE,
+)
+R_3_1_70 = Rule(
+    "3.1.70",
+    _divadi_suffix(lambda root: root.upadesha in _OPTIONAL_3170),
+    _insert_vikarana("Syan"),
+    blocks=("3.1.68",),
+    optional=Optionality.VA,
+    note=lambda st, site: f"{slp1_to_iast(_root(st).text)} can take either śyan or śap",
+)
+R_3_1_71 = Rule(
+    "3.1.71",
+    _divadi_suffix(lambda root: root.upadesha in _OPTIONAL_3171),
+    _insert_vikarana("Syan"),
+    blocks=("3.1.68",),
+    optional=Optionality.VA,
+    note=lambda st, site: "yas can take either śyan or śap without a preverb",
 )
 
 
@@ -287,12 +338,7 @@ def _find_3177(st: State) -> list[Site]:
 R_3_1_77 = Rule(
     "3.1.77",
     _find_3177,
-    lambda st, site: (
-        InsertTerm(
-            site.spans[1].term,
-            Term.from_upadesha(TermKind.VIKARANA, "Sa", frozenset({"pratyaya"})),
-        ),
-    ),
+    _insert_vikarana("Sa"),
     blocks=("3.1.68",),
     note=lambda st, site: (
         "after a root of the tud class the {stem suffix|vikaraṇa} is śa instead of śap"
@@ -372,6 +418,9 @@ RULES = (
     R_3_4_78,
     R_3_4_113,
     R_3_1_68,
+    R_3_1_69,
+    R_3_1_70,
+    R_3_1_71,
     R_3_1_77,
     R_1_2_4,
     R_1_4_13,

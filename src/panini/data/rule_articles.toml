@@ -457,6 +457,7 @@ citations = [
 ]
 
 [articles."3.1.68".related]
+"3.1.69" = "Prescribes [[śyan]] for roots of the [[div]] class."
 "3.1.77" = "Prescribes [[śa]] in the same environment for roots of the [[tud]] class."
 "3.4.113" = "Classifies the ending and the [[ś]]-marked stem suffix."
 "7.3.84" = "Prescribes full grade before [[śap]] for a final close syllabic."
@@ -468,6 +469,80 @@ note = "The ending [[ti]] licenses the insertion of [[śap]] between [[bhū]] an
 [[articles."3.1.68".examples]]
 request = { root = "01.0002", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
 note = "The middle ending [[te]] likewise denotes the agent in [[edhate]] and licenses the same stem suffix after [[edh]]."
+
+[articles."3.1.69"]
+kind = "operation"
+explanation = """
+The ablative [[divādibhyaḥ]] names the roots of the class beginning with [[div]].
+When a {present-system ending|sārvadhātuka} denotes the agent, these roots
+take [[śyan]]. The initial [[ś]] and final [[n]] are markers, leaving [[ya]].
+The [[ś]] gives the suffix present-system status under 3.4.113. In the
+absence of [[p]], 1.2.4 makes the suffix count as marked [[ṅ]], and 1.1.5
+blocks the general full-grade rule.
+
+The Kāśikā explains the final [[n]] as a marker for accent. The Vedic
+stem has initial accent, as in [[dī́vya]]. The engine displays the
+unaccented forms.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "3.1.67–69, 6.1.197" },
+  { source = "kashika", role = "commentary", locator = "on 3.1.69" },
+]
+
+[articles."3.1.69".related]
+"3.1.68" = "Supplies the default suffix [[śap]]."
+"1.3.3" = "Identifies final [[n]] as a marker."
+"1.3.8" = "Identifies initial [[ś]] as a marker."
+"1.2.4" = "Makes [[śyan]] count as marked [[ṅ]]."
+"1.1.5" = "Blocks general full grade before [[śyan]]."
+"3.1.70" = "Makes this suffix optional for certain roots."
+"3.1.71" = "Makes this suffix optional for unprefixed [[yas]]."
+"8.2.77" = "Lengthens the [[i]] of [[div]] before the [[y]] of the suffix."
+
+[[articles."3.1.69".examples]]
+request = { root = "04.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "After insertion and marker deletion, [[div + ya + ti]] is ready for 8.2.77, which gives [[dīvyati]]."
+
+[articles."3.1.70"]
+kind = "operation"
+explanation = """
+[[Vā]] gives the roots named in the rule a choice of stem suffix.
+For the divādi roots [[tras]], [[bhram]] and [[klam]], this makes the
+[[śyan]] of 3.1.69 optional. With [[śyan]] declined, [[śap]] applies.
+"""
+scope = "The explorer implements the three divādi roots named here."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "3.1.68–70" },
+  { source = "kashika", role = "commentary", locator = "on 3.1.70" },
+]
+
+[articles."3.1.70".related]
+"3.1.69" = "Normally prescribes [[śyan]] for divādi roots."
+"7.3.74" = "Lengthens [[bhram]] when [[śyan]] is chosen."
+
+[[articles."3.1.70".examples]]
+request = { root = "04.0102", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The preferred stem gives [[bhrāmyati]]. The [[śap]] branch gives [[bhramati]]."
+
+[articles."3.1.71"]
+kind = "operation"
+explanation = """
+Read [[vā]] from 3.1.70 and [[śyan]] from 3.1.69. [[Anupasargāt]]
+restricts the option to [[yas]] used without a {preverb|upasarga}.
+"""
+scope = "The explorer derives unprefixed forms."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "3.1.69–71" },
+  { source = "kashika", role = "commentary", locator = "on 3.1.71" },
+]
+
+[articles."3.1.71".related]
+"3.1.68" = "Supplies [[śap]] when [[śyan]] is declined."
+"3.1.70" = "Supplies the option marker [[vā]]."
+
+[[articles."3.1.71".examples]]
+request = { root = "04.0107", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "Choosing [[śyan]] gives [[yasyati]]. Choosing [[śap]] gives [[yasati]]."
 
 [articles."3.1.77"]
 kind = "operation"
@@ -734,10 +809,10 @@ explanation = """
 The genitive list identifies the roots eligible for
 {vowel weakening|samprasāraṇa}, including [[prach]]. Rule 6.1.15
 supplies the condition ‘before an affix marked [[k]]’, and [[ṅiti ca]]
-extends it to affixes marked [[ṅ]]. In class 6, [[śa]] counts as
-[[ṅ]]-marked under 1.2.4.
+extends it to affixes marked [[ṅ]]. The class 6 suffix [[śa]] and
+the class 4 suffix [[śyan]] both count as [[ṅ]]-marked under 1.2.4.
 """
-scope = "The explorer applies the rule to the listed class 6 roots in its present and imperfect derivations."
+scope = "The explorer applies the rule to the listed roots in classes 4 and 6 in its present and imperfect derivations."
 citations = [
   { source = "astadhyayi", role = "text", locator = "1.1.45, 6.1.15–16" },
   { source = "kashika", role = "commentary", locator = "on 6.1.16" },
@@ -745,7 +820,7 @@ citations = [
 
 [articles."6.1.16".related]
 "1.1.45" = "Defines which vowels count as the result of weakening."
-"1.2.4" = "Makes the stem suffix [[śa]] count as marked [[ṅ]]."
+"1.2.4" = "Makes the stem suffixes [[śa]] and [[śyan]] count as marked [[ṅ]]."
 "6.1.15" = "Supplies the [[k]]-marked affix condition."
 "6.1.108" = "Merges the new [[ṛ]] and the following [[a]]."
 
@@ -877,7 +952,7 @@ explanation = """
 The deletion of [[n]] carries over from 6.4.23. It applies to a
 {penultimate|upadhā} nasal in a consonant-final root before an affix
 marked [[k]] or [[ṅ]]. A root marked [[i]] is exempt. Rule 1.2.4
-brings the stem suffix [[śa]] into this environment in class 6.
+brings the stem suffixes [[śa]] and [[śyan]] into this environment.
 """
 scope = "In the explorer, the deletion targets a penultimate [[n]] from the taught root. An [[n]] supplied by [[num]] survives."
 citations = [
@@ -887,7 +962,7 @@ citations = [
 
 [articles."6.4.24".related]
 "1.1.65" = "Defines the penultimate sound."
-"1.2.4" = "Makes [[śa]] count as marked [[ṅ]]."
+"1.2.4" = "Makes [[śa]] and [[śyan]] count as marked [[ṅ]]."
 "7.1.59.1" = "Restores a nasal to the [[tṛmph]] group before [[śa]]."
 
 [[articles."6.4.24".examples]]
@@ -1102,6 +1177,85 @@ note = "The root [[pā]] ‘drink’ becomes [[piba]] before [[śap]]. Its final
 request = { root = "01.1143", tense = "laṭ", person = 3, number = "sg", voice = "active" }
 note = "The substitute [[paśya]] replaces [[dṛś]] ‘see’ before [[śap]]. The same vowel merger yields [[paśyati]]."
 
+[articles."7.3.71"]
+kind = "operation"
+explanation = """
+[[Otaḥ]] identifies final [[o]] as the target. [[Lopaḥ]] ‘deletion’
+carries over from 7.3.70, and [[śyani]] specifies the following suffix.
+This gives the consonant stems of [[śyati]], [[chyati]], [[syati]] and [[dyati]].
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "7.3.70–71" },
+  { source = "kashika", role = "commentary", locator = "on 7.3.71" },
+]
+
+[articles."7.3.71".related]
+"3.1.69" = "Introduces [[śyan]] after the divādi roots."
+
+[[articles."7.3.71".examples]]
+request = { root = "04.0040", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The [[o]] of [[śo]] drops before [[ya]], giving [[śyati]]."
+
+[articles."7.3.74"]
+kind = "operation"
+explanation = """
+The eight entries are [[śam]], [[tam]], [[dam]], [[śram]], [[bhram]],
+[[kṣam]], [[klam]] and [[mad]]. Their short [[a]] lengthens before
+[[śyan]]. The later divādi entry for [[kṣam]] belongs outside the eight.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "7.3.74" },
+  { source = "kashika", role = "commentary", locator = "on 7.3.74" },
+]
+
+[articles."7.3.74".related]
+"3.1.69" = "Supplies [[śyan]] in the regular divādi stems."
+"3.1.70" = "Makes [[śyan]] optional for [[bhram]] and [[klam]]."
+"7.3.75" = "Also accounts for [[klam]] lengthening in the [[śap]] branch."
+
+[[articles."7.3.74".examples]]
+request = { root = "04.0098", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "[[Śam]] becomes [[śām]] before [[ya]], giving [[śāmyati]]."
+
+[articles."7.3.79"]
+kind = "operation"
+explanation = """
+The condition [[śiti]] ‘before an affix marked [[ś]]’ carries over from 7.3.75.
+The Kāśikā identifies the [[jan]] named here as the divādi root.
+"""
+scope = "The explorer implements the substitution of [[jā]] for divādi [[jan]]."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "7.3.75, 7.3.79" },
+  { source = "kashika", role = "commentary", locator = "on 7.3.79" },
+]
+
+[articles."7.3.79".related]
+"3.1.69" = "Supplies the affix [[śyan]], with its marker [[ś]]."
+
+[[articles."7.3.79".examples]]
+request = { root = "04.0044", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
+note = "The substitute [[jā]] takes the place of [[jan]] before [[ya]], giving [[jāyate]]."
+
+[articles."7.3.82"]
+kind = "operation"
+explanation = """
+Read [[śiti]] from 7.3.75. The divādi root [[mid]] takes {full grade|guṇa}
+before an affix marked [[ś]]. This specific rule permits full grade
+even though [[śyan]] counts as marked [[ṅ]] under 1.2.4.
+"""
+citations = [
+  { source = "astadhyayi", role = "text", locator = "7.3.75, 7.3.82" },
+  { source = "kashika", role = "commentary", locator = "on 7.3.82" },
+]
+
+[articles."7.3.82".related]
+"1.1.5" = "Normally blocks full grade before an affix counted as [[ṅ]]-marked."
+"7.3.86" = "Accounts for full grade in bhvādi [[mid]] before [[śap]]."
+
+[[articles."7.3.82".examples]]
+request = { root = "04.0158", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "The vowel [[i]] takes its full grade [[e]] before [[ya]], giving [[medyati]]."
+
 [articles."7.3.84"]
 kind = "operation"
 explanation = """
@@ -1183,6 +1337,31 @@ citations = [
 [[articles."7.4.28".examples]]
 request = { root = "06.0139", tense = "laṭ", person = 3, number = "sg", voice = "middle" }
 note = "Before [[śa]], [[ri]] replaces the [[ṛ]] of [[mṛ]], giving [[mri]]. The next sound change to the root is [[mri]] → [[mriy]] under 6.4.77."
+
+[articles."8.2.77"]
+kind = "operation"
+explanation = """
+The preceding rule supplies the operation. A penultimate
+{close syllabic|ik} in a root ending in [[r]] or [[v]] is lengthened.
+[[Hali]] extends the operation to the position before a {consonant|hal}.
+"""
+scope = "The explorer applies the consonant environment, including [[y]] of [[śyan]]."
+citations = [
+  { source = "astadhyayi", role = "text", locator = "8.2.76–78" },
+  { source = "kashika", role = "commentary", locator = "on 8.2.77" },
+]
+
+[articles."8.2.77".related]
+"3.1.69" = "Introduces the [[y]]-initial suffix in [[dīvyati]]."
+"7.1.100" = "Supplies the [[ir]] that lengthens to [[īr]] in [[jīryati]]."
+
+[[articles."8.2.77".examples]]
+request = { root = "04.0001", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "[[Div]] ends in [[v]] and the next sound is [[y]]. Its short [[i]] becomes [[ī]]."
+
+[[articles."8.2.77".examples]]
+request = { root = "04.0025", tense = "laṭ", person = 3, number = "sg", voice = "active" }
+note = "After 7.1.100, [[jir]] ends in [[r]] before [[y]]. The same rule gives [[jīryati]]."
 
 [articles."8.3.24"]
 kind = "operation"

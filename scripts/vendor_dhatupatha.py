@@ -1,7 +1,7 @@
-"""Vendor the bhvādi and tudādi sections of Vidyut's dhātupāṭha into src/panini/data.
+"""Vendor the supported sections of Vidyut's dhātupāṭha into src/panini/data.
 
 Run with `uv run --group dev python scripts/vendor_dhatupatha.py`. Keeps rows whose code starts
-with the section's prefix (`01.`, `06.`) and whose dhātu is not `-` (a placeholder). Columns:
+with the section's prefix (`01.`, `04.`, `06.`) and whose dhātu is not `-` (a placeholder). Columns:
 code, dhatu (SLP1), artha (SLP1).
 """
 
@@ -11,7 +11,11 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "build/vidyut-data/prakriya/dhatupatha.tsv"
 DATA = ROOT / "src/panini/data"
 # list-code prefix -> vendored file
-SECTIONS = {"01": "dhatupatha_bhvadi.tsv", "06": "dhatupatha_tudadi.tsv"}
+SECTIONS = {
+    "01": "dhatupatha_bhvadi.tsv",
+    "04": "dhatupatha_divadi.tsv",
+    "06": "dhatupatha_tudadi.tsv",
+}
 
 # Entries that are not recited upadeśas, rewritten as one. Vidyut special-cases the same entry
 # (vidyut-prakriya/src/dhatu_karya.rs, "an anomalous root from our dhatupatha"), reading the root

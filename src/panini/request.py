@@ -150,7 +150,7 @@ _NU = "deferred to the athematic classes"
 _TWO = "the engine would show only one, so it waits for optional rules"
 _DESID = "takes a desiderative stem here, which this engine doesn't derive yet"
 
-# Roots of the bhvādi and tudādi sections whose laṭ/laṅ stems need machinery outside this slice:
+# Roots whose laṭ/laṅ stems need machinery outside the supported scope:
 # code -> (reason, governing sūtra).
 OUT_OF_SCOPE: dict[str, tuple[str, str]] = {
     "01.1092": (f"śru forms a nu-present (śṛṇoti), {_NU}", "3.1.74"),

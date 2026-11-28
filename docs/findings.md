@@ -472,3 +472,45 @@ derivation search (extended siddha) comes in.
   stays. Slice 1.5's worry that a 6.4.24 note "would mislead" was about a near-miss note;
   this is a resolver loser line. 6.4.77 and 7.1.100 show as deferred competitors in bhvādi
   for the same reason (585 and 54 forms).
+
+## Slice 3: divādi
+
+The vendored divādi section contains 161 entries (`04.0001`–`04.0161`).
+Laṭ and laṅ use the same person and number machinery as the other thematic
+classes. Marker-based voice agrees with Vidyut for every divādi root in the
+laṭ third-person singular. All 3,006 divādi requests agree with Vidyut 0.4,
+including alternatives. The earlier classes retain their 18 documented
+8.4.65 differences.
+
+**The regular stem.** 3.1.69 inserts _śyan_ in the environment of 3.1.68.
+Once 1.3.3, 1.3.8 and 1.3.9 leave _ya_, 3.4.113 and 1.2.4 make it count
+as marked _ṅ_, so 1.1.5 blocks general guṇa. In _div + ya + ti_, 8.2.77
+then lengthens the penultimate _i_ of the v-final root before _y_:
+_dīvyati_. The Kāśikā identifies the _n_ in _śyan_ as an accent marker.
+The rule catalogue gives the Vedic example _dī́v·ya·ti_. Generated forms
+follow the other slices and display unaccented IAST.
+[Kāśikā on 3.1.69](https://sanskritdocuments.org/~sanskrit/learning_tools/ashtadhyayi/vyakhya/3/3.1.69.htm),
+[Kāśikā on 8.2.77](https://sanskritdocuments.org/~sanskrit/learning_tools/ashtadhyayi/vyakhya/8/8.2.77.htm).
+
+**Optional stems.** 3.1.70 gives divādi _tras_, _bhram_ and _klam_ a
+choice of _śyan_ and _śap_, and 3.1.71 gives unprefixed _yas_ the same
+choice. The engine follows its existing reading of _vā_ and displays the
+_śyan_ form first. The other branch uses 3.1.68 and runs through the
+same ending and sandhi rules. For _klam_, 7.3.74 supplies the lengthening
+in _klāmyati_, and 7.3.75 supplies it in _klāmati_. The bhvādi and tudādi
+entries named in 3.1.70 retain their existing availability notices.
+[Kāśikā on 3.1.70](https://sanskritdocuments.org/~sanskrit/learning_tools/ashtadhyayi/vyakhya/3/3.1.70.htm).
+
+| Rule | Divādi example |
+| --- | --- |
+| 6.1.16 and 6.1.108 | _vyadh_ → _vidh_ in _vidhyati_. |
+| 6.4.24 | _rañj_ → _raj_ in _rajyate_. |
+| 7.1.100 and 8.2.77 | _jṝ_ → _jir_ → _jīr_ in _jīryati_. The final _ṣ_ in the taught _jṝṣ_ is a marker under 1.3.3. |
+| 7.3.71 | Final _o_ drops before _śyan_: _śo_ → _ś_ in _śyati_. |
+| 7.3.74 | The eight entries beginning with _śam_ lengthen before _śyan_: _śāmyati_. The later _kṣam_ (04.0128) gives _kṣamyati_. |
+| 7.3.79 | Divādi _jan_ is replaced by _jā_ before the ś-marked suffix in _jāyate_. |
+| 7.3.82 | The specific guṇa prescription for divādi _mid_ gives _medyati_ and overrides 1.1.5. |
+
+The source distinguishes the two _iṣ_ entries. Divādi _iṣa_ gives _iṣyati_,
+while bhvādi _iṣu_ gives _icchati_ under 7.3.77. Dhātupāṭha codes select the
+intended entry where a citation name is shared.

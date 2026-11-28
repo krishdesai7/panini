@@ -204,14 +204,39 @@ R_8_2_21 = Rule(
 )
 
 
-# 8.2.78 upadhāyāṃ ca (with 8.2.76 rvor upadhāyā dīrgha ikaḥ and 8.2.77 hali ca carried over):
-# an ik before an r/v that is the upadhā of a root, when a consonant follows. The earlier
-# 8.2.76 (root ending in r/v, ik as upadhā, at a pause) and 8.2.77 (the same, before a consonant
-# ending) need an r/v-final root with a short ik upadhā; no bhvādi root has one, so they never
-# apply. 8.2.79 na bhakurchurām excludes the roots kur and chur, which are not bhvādi roots.
+# 8.2.77 hali ca: the penultimate ik of an r/v-final root lengthens before a consonant.
 _DIRGHA = {"i": "I", "u": "U", "f": "F", "x": "X"}
 
 
+def _find_8277(st: State) -> list[Site]:
+    return [
+        Site.at(i, k - 1)
+        for (i, k, char), (j, _, following) in itertools.pairwise(word_sounds(st))
+        if i != j
+        and char in "rv"
+        and st.terms[i].kind is TermKind.ROOT
+        and st.terms[i].upadha in _DIRGHA
+        and following in HAL
+    ]
+
+
+def _lengthen_ik(st: State, site: Site) -> tuple[ReplaceSounds]:
+    sp = site.spans[0]
+    return _replace(sp.term, sp.start, _DIRGHA[st.terms[sp.term].sounds[sp.start].char])
+
+
+R_8_2_77 = Rule(
+    "8.2.77",
+    _find_8277,
+    _lengthen_ik,
+    note=lambda st, site: (
+        "a {close syllabic|ik} before final r or v of the {root|dhātu} lengthens "
+        "when a {consonant|hal} follows the root"
+    ),
+)
+
+
+# 8.2.78 upadhāyāṃ ca: also lengthen when r/v is itself the penultimate sound of the root.
 def _find_8278(st: State) -> list[Site]:
     out: list[Site] = []
     for n, t in enumerate(st.terms):
@@ -230,11 +255,7 @@ def _find_8278(st: State) -> list[Site]:
 R_8_2_78 = Rule(
     "8.2.78",
     _find_8278,
-    lambda st, site: _replace(
-        site.spans[0].term,
-        site.spans[0].start,
-        _DIRGHA[st.terms[site.spans[0].term].sounds[site.spans[0].start].char],
-    ),
+    _lengthen_ik,
     note=lambda st, site: (
         "the {close syllabic|ik} "
         f"{slp1_to_iast(st.terms[site.spans[0].term].sounds[site.spans[0].start].char)} is lengthened "
@@ -468,6 +489,7 @@ RULES = (
     R_8_2_23,
     R_8_2_39,
     R_8_2_66,
+    R_8_2_77,
     R_8_2_78,
     R_8_3_15,
     R_8_3_24,

@@ -22,7 +22,7 @@ def _unavailable(req: Request) -> tuple[str, str]:
 
 
 def test_lexicon_loads_whole_section() -> None:
-    assert len(ROOTS) == 1156 + 174
+    assert len(ROOTS) == 1156 + 161 + 174
     assert "01.0933" not in ROOTS
     assert ROOTS["01.0001"].upadesha == "BU"
     assert ROOTS["01.0001"].meaning == "to be, become"
@@ -192,7 +192,9 @@ def test_cch_reading_applies_to_bhvadi_only() -> None:
     assert ROOTS["06.0016"].upadesha == "fCa~"
 
 
-@pytest.mark.parametrize("name", ["uch", "uchī", "uñch", "nud", "śad", "sad"])
+@pytest.mark.parametrize(
+    "name", ["uch", "uchī", "uñch", "nud", "śad", "sad", "bhram", "mid"]
+)
 def test_names_shared_across_classes_are_ambiguous(name) -> None:
     with pytest.raises(AmbiguousRoot):
         lookup_root(name)

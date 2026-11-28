@@ -230,6 +230,18 @@ gloss = "Before a {present-system affix|sārvadhātuka} in the passive or impers
 text = "kartari śap"
 gloss = "When a {present-system affix|sārvadhātuka} denoting the agent follows, the {stem suffix|vikaraṇa} [[śap]] is added after the root (3.1.1, 3.1.2, 3.1.22)."
 
+["3.1.69"]
+text = "divādibhyaḥ śyan"
+gloss = "Before a {present-system affix|sārvadhātuka} denoting the agent, the roots of the div class take the {stem suffix|vikaraṇa} [[śyan]] in place of [[śap]]."
+
+["3.1.70"]
+text = "vā bhrāśabhlāśabhramukramuklamutrasitruṭilaṣaḥ"
+gloss = "For [[bhrāś]], [[bhlāś]], [[bhram]], [[kram]], [[klam]], [[tras]], [[truṭ]] and [[laṣ]], [[śyan]] is optional."
+
+["3.1.71"]
+text = "yaso 'nupasargāt"
+gloss = "Without a {preverb|upasarga}, [[yas]] optionally takes [[śyan]]."
+
 ["3.1.77"]
 text = "tudādibhyaḥ śaḥ"
 gloss = "After the roots of the tud class the {stem suffix|vikaraṇa} śa is added instead of śap (3.1.68), before a {present-system affix|sārvadhātuka} denoting the agent."
@@ -386,6 +398,10 @@ gloss = "A {simple syllabic|ak} and the initial vowel of the case ending [[am]] 
 text = "samprasāraṇāc ca"
 gloss = "After a {vowel-weakening|samprasāraṇa} vowel, a following vowel and it are replaced by the first of the two."
 
+["6.1.197"]
+text = "ñnityādir nityam"
+gloss = "The initial vowel is high-pitched (udātta) in a formation ending in an affix marked [[ñ]] or [[n]]."
+
 ["6.4.1"]
 text = "aṅgasya"
 gloss = "(Heading over 6.4.1–7.4.97) The following operations apply to a {base|aṅga}."
@@ -401,8 +417,6 @@ gloss = "After the stem suffix śna (the na of the seventh class), n is dropped.
 ["6.4.24"]
 text = "aniditāṃ hala upadhāyāḥ kṅiti"
 gloss = "Before an affix marked with [[k]] or [[ṅ]], the penultimate nasal of a root ending in a {consonant|hal} is dropped, unless the root is marked with [[i]]."
-# Traced since slice 1.6: in laṭ and laṅ only śa (tudādi, 3.1.77) counts as marked ṅ; śap is
-# marked p, so bhvādi roots never meet 6.4.24 there.
 
 ["6.4.25"]
 text = "daṃśasañjasvañjāṃ śapi"
@@ -468,6 +482,14 @@ gloss = "After a base in a, the yā of the optative is replaced by iy."
 text = "āto ṅitaḥ"
 gloss = "After a base ending in a, the ā of an ending marked with ṅ (or treated as such) is replaced by iy."
 
+["7.3.70"]
+text = "ghor lopo leṭi vā"
+gloss = "Before Vedic leṭ the final of a root designated {ghu|ghu} is optionally deleted."
+
+["7.3.71"]
+text = "otaḥ śyani"
+gloss = "Before [[śyan]], a base loses its final [[o]]."
+
 ["7.3.74"]
 text = "śamām aṣṭānāṃ dīrghaḥ śyani"
 gloss = "Before the {stem suffix|vikaraṇa} śyan, the vowel of the eight roots beginning with śam is lengthened."
@@ -483,6 +505,10 @@ gloss = "Before an affix marked with ś, the final of iṣ, gam and yam is repla
 ["7.3.78"]
 text = "pāghrādhmāsthāmnādāṇdṛśyartisartiśadasadāṃ pibajighradhamatiṣṭhamanayacchapaśyarcchadhauśīyasīdāḥ"
 gloss = "Before an affix marked ś, pā, ghrā, dhmā, sthā, mnā, dāṇ, dṛś, ṛ, sṛ, śad and sad are replaced by piba, jighra, dhama, tiṣṭha, mana, yaccha, paśya, ṛccha, dhau, śīya and sīda."
+
+["7.3.79"]
+text = "jñājanor jā"
+gloss = "Before an affix marked ś, [[jñā]] and the divādi root [[jan]] are replaced by [[jā]]."
 
 ["7.3.82"]
 text = "mider guṇaḥ"
@@ -542,11 +568,11 @@ gloss = "At the end of a word, s (and the final of sajuṣ) is replaced by ru."
 
 ["8.2.76"]
 text = "rvor upadhāyā dīrgha ikaḥ"
-gloss = "(Heading) The {close syllabic|ik} that stands in the {penultimate position|upadhā} of a root ending in [[r]] or [[v]] is lengthened."
+gloss = "At the end of a word, the {close syllabic|ik} that stands in the {penultimate position|upadhā} of a root ending in [[r]] or [[v]] is lengthened."
 
 ["8.2.77"]
 text = "hali ca"
-gloss = "Also before a {consonant|hal}."
+gloss = "Before a {consonant|hal}, the penultimate {close syllabic|ik} of a root ending in [[r]] or [[v]] is lengthened."
 
 ["8.2.78"]
 text = "upadhāyāṃ ca"

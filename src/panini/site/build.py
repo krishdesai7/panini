@@ -142,6 +142,8 @@ MARKER_NOTES: dict[str, str] = {
     "mip|p": _STRONG,
     "śap|ś": "ś: makes śap a present-system affix (3.4.113)",
     "śap|p": "p: śap does not count as ṅ-marked, so the root takes full grade before it (bhū → bho)",
+    "śyan|ś": "ś: makes śyan a present-system affix (3.4.113)",
+    "śyan|n": "n: marks the stem for initial accent (6.1.197), as in dī́vya",
     "mahiṅ|ṅ": "ṅ: closes the abbreviation tiṅ (tip … mahiṅ), the name for all the personal endings",
     "aṭ|ṭ": _AUGMENT,
     "āṭ|ṭ": _AUGMENT,
@@ -156,6 +158,10 @@ GANA_LABELS: dict[str, tuple[str, str]] = {
     "bhvādi": (
         "class 1 · thematic, full grade",
         "bhvādi (the bhū class, first gaṇa of the Dhātupāṭha)",
+    ),
+    "divādi": (
+        "class 4 · thematic, -ya-",
+        "divādi (the div class, fourth gaṇa of the Dhātupāṭha)",
     ),
     "tudādi": (
         "class 6 · thematic, zero grade",

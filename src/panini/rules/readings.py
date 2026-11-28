@@ -128,6 +128,23 @@ READS: dict[str, tuple[tuple[str, str], ...]] = {
             "sārvadhātuke ‘before a {present-system affix|sārvadhātuka}’ carries over",
         ),
     ),
+    "3.1.69": (
+        *STEM_AFFIX,
+        (ABL, "divādibhyaḥ (ablative): after roots beginning with div in the list"),
+        (
+            "3.1.67",
+            "sārvadhātuke ‘before a {present-system affix|sārvadhātuka}’ carries over",
+        ),
+        ("3.1.68", "kartari ‘denoting the agent’ carries over"),
+    ),
+    "3.1.70": (
+        ("3.1.69", "śyan carries over as the optional suffix"),
+        ("3.1.68", "śap supplies the other stem"),
+    ),
+    "3.1.71": (
+        ("3.1.69", "śyan carries over as the optional suffix"),
+        ("3.1.70", "vā ‘preferably’ carries over"),
+    ),
     "3.1.77": (
         *STEM_AFFIX,
         (
@@ -296,10 +313,29 @@ READS: dict[str, tuple[tuple[str, str], ...]] = {
             "tuk, marked k, goes at the end of what it is added to: the long vowel, right before the ch",
         ),
     ),
+    "7.3.71": (
+        (BASE, "an operation on the {base|aṅga} (heading)"),
+        ("7.3.70", "lopaḥ ‘deletion’ carries over"),
+        (GEN, "otaḥ (genitive): [[o]] is what is deleted"),
+        (LOC, "śyani (locative): before [[śyan]]"),
+    ),
+    "7.3.74": (
+        (BASE, "an operation on the {base|aṅga} (heading)"),
+        (LOC, "śyani (locative): before [[śyan]]"),
+    ),
     "7.3.75": (
         (BASE, "an operation on the {base|aṅga} (heading)"),
         ("7.3.74", "dīrghaḥ ‘a long vowel’ carries over"),
         (LOC, "śiti (locative): before an affix marked ś"),
+    ),
+    "7.3.79": (
+        (BASE, "an operation on the {base|aṅga} (heading)"),
+        ("7.3.75", "śiti ‘before an affix marked ś’ carries over"),
+    ),
+    "7.3.82": (
+        (BASE, "an operation on the {base|aṅga} (heading)"),
+        ("7.3.75", "śiti ‘before an affix marked ś’ carries over"),
+        ("1.1.3", "{full grade|guṇa} applies to a {close syllabic|ik}"),
     ),
     "7.2.81": (
         (BASE, "an operation on the {base|aṅga} (heading)"),
@@ -420,10 +456,17 @@ READS: dict[str, tuple[tuple[str, str], ...]] = {
         (WORD, "padasya ‘at the end of a {word|pada}’ (heading)"),
         (GEN, "sasajuṣaḥ (genitive): s is what is replaced"),
     ),
+    "8.2.77": (
+        (
+            "8.2.76",
+            "the penultimate {close syllabic|ik} of an r- or v-final root lengthens",
+        ),
+        (LOC, "hali (locative): before a {consonant|hal}"),
+    ),
     "8.2.78": (
         (
             "8.2.76",
-            "the heading supplies lengthening of a {close syllabic|ik} in the environment with [[r]] or [[v]]",
+            "the lengthening of a {close syllabic|ik} in the environment with [[r]] or [[v]] carries over",
         ),
         ("8.2.77", "the condition ‘before a {consonant|hal}’ carries over"),
         (
@@ -498,6 +541,10 @@ SK_PRESENT = "a present in *-sḱe-"
 TUDADI_ASIDE = Aside(
     "the Indo-European *tudé- type, accented on the thematic vowel "
     "(accent is not shown yet)"
+)
+DIVADI_ASIDE = Aside(
+    "the Vedic class with a root-accented stem in -ya-, as in dī́v·ya·ti "
+    "(accent is not shown in the derived forms)"
 )
 
 # Historical asides for the substituted present stems (7.3.77, 7.3.78), keyed by upadeśa.

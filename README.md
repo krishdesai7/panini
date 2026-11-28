@@ -11,13 +11,13 @@ tripādī runs once in sūtra order. Where the tradition is divided, the engine
 follows Paul Kiparsky's analysis. The design is in
 `docs/superpowers/specs/2026-11-24-prakriya-engine-design.md`.
 
-It covers laṭ (present) and laṅ (imperfect) of the whole bhvādi class (class 1,
-thematic, full grade) and the whole tudādi class (class 6, thematic, zero grade), in
-both voices where the root allows them: 1,132 of the 1,156 bhvādi roots and 172 of the
-174 tudādi roots. The others need present stems or suffixes the engine doesn't derive
-yet, or are a variant reading the sources conjugate against the sūtra. 24,858 of 24,876
-forms match the reference (Vidyut 0.4). The 18 that don't need a rule not yet modelled
-(8.4.65), documented in `docs/findings.md`.
+It covers laṭ (present) and laṅ (imperfect) in the voices each root allows.
+Coverage includes 1,132 of the 1,156 bhvādi roots (class 1, thematic, full
+grade), all 161 divādi roots (class 4, thematic in *-ya-*), and 172 of the
+174 tudādi roots (class 6, thematic, zero grade). Of 27,882 paradigm
+requests, 27,864 agree with the Vidyut 0.4 reference. The 18 differences
+involve optional cluster simplification under 8.4.65. See
+[`docs/findings.md`](docs/findings.md) for scope and the reference comparison.
 
 ## Use
 
@@ -25,6 +25,7 @@ forms match the reference (Vidyut 0.4). The 18 that don't need a rule not yet mo
 uv run panini site --open              # build the explorer and its rule pages under build/
 uv run panini serve --open             # serve every root locally, deriving one root at a time
 uv run panini derive paṭh present 3 sg # one derivation in the terminal
+uv run panini derive div laṭ 3 sg -v   # dīvyati, with the śyan and lengthening steps
 uv run panini derive bhū laṅ 3 pl -v   # -v adds the competitors each step beat
 ```
 
@@ -45,7 +46,7 @@ Export the [rule catalogue](docs/rule-catalog.md) as JSON with
 
 ```sh
 uv run pytest                                  # fast tests
-uv run pytest -m slow                          # every form of the class against the reference
+uv run pytest -m slow                          # full paradigms against the reference
 uv run --group dev scripts/make_reference.py   # regenerate the reference forms (Vidyut)
 ```
 

@@ -288,11 +288,68 @@ R_6_1_73 = _tuk_rule("6.1.73", True, "short")
 R_6_1_75 = _tuk_rule("6.1.75", False, "long")
 
 
-# 7.3.75 ṣṭhivuklamyācamāṃ śiti: ṣṭhiv, klam and ācam take a long vowel before an affix marked ś.
-# ācam is cam after the preverb ā, outside this scope (no preverbs). klam (klamu~) is a divādi root:
-# it belongs to a later slice, where the note must say what 7.3.75 displaces there instead of guṇa.
-# Only ṣṭhiv is in the bhvādi list.
-LENGTHENED_BEFORE_SHIT = ("zWiv",)
+# 7.3.71 otaḥ śyani: final o is deleted before śyan (śo → ś-y-a).
+def _find_7371(st: State) -> list[Site]:
+    return [
+        Site.at(i, len(t.sounds) - 1)
+        for i, (t, nxt) in enumerate(itertools.pairwise(st.terms))
+        if t.kind is TermKind.ROOT and t.antya == "o" and nxt.upadesha == "Syan"
+    ]
+
+
+R_7_3_71 = Rule(
+    "7.3.71",
+    _find_7371,
+    lambda st, site: (DeleteSounds(site.spans[0].term, (site.spans[0].start,)),),
+    note=lambda st, site: "the final [[o]] of the base is dropped before [[śyan]]",
+)
+
+
+def _lengthen(st: State, site: Site) -> tuple[ReplaceSounds]:
+    sp = site.spans[0]
+    return (
+        ReplaceSounds(
+            sp.term,
+            sp.start,
+            sp.end,
+            _sounds(dirgha(st.terms[sp.term].sounds[sp.start].char)),
+        ),
+    )
+
+
+# 7.3.74 śamām aṣṭānāṃ dīrghaḥ śyani: exactly the eight entries beginning with śam.
+# The later kṣam (kṣamū̃ṣ) and the bhvādi bhram are separate entries.
+_SAMADI = frozenset(
+    {"Samu~", "tamu~", "damu~", "Sramu~", "Bramu~", "kzamU~", "klamu~", "madI~"}
+)
+
+
+def _find_7374(st: State) -> list[Site]:
+    return [
+        Site.at(i, len(t.sounds) - 2)
+        for i, (t, nxt) in enumerate(itertools.pairwise(st.terms))
+        if t.kind is TermKind.ROOT
+        and t.has_tag("divādi")
+        and t.upadesha in _SAMADI
+        and t.upadha == "a"
+        and nxt.upadesha == "Syan"
+    ]
+
+
+R_7_3_74 = Rule(
+    "7.3.74",
+    _find_7374,
+    _lengthen,
+    blocks=("7.3.75",),
+    note=lambda st, site: (
+        f"{citation_name(st.terms[site.spans[0].term].upadesha)} is one of the eight roots "
+        "beginning with śam, so its [[a]] lengthens before [[śyan]]"
+    ),
+)
+
+
+# 7.3.75 ṣṭhivuklamyācamāṃ śiti: ācam needs the preverb ā, outside this scope.
+LENGTHENED_BEFORE_SHIT = ("zWiv", "klam")
 
 
 def _find_7375(st: State) -> list[Site]:
@@ -308,28 +365,24 @@ def _find_7375(st: State) -> list[Site]:
     return out
 
 
+def _note_7375(st: State, site: Site) -> str:
+    i = site.spans[0].term
+    t, nxt = st.terms[i : i + 2]
+    note = (
+        f"{slp1_to_iast(t.text)} gets a long vowel "
+        f"before an affix marked ś ({slp1_to_iast(nxt.upadesha)})"
+    )
+    if t.upadha in IK and nxt.has_marker("p"):
+        note += "; this takes the place of the {full grade|guṇa} of 7.3.86"
+    return note
+
+
 R_7_3_75 = Rule(
     "7.3.75",
     _find_7375,
-    lambda st, site: (
-        ReplaceSounds(
-            site.spans[0].term,
-            site.spans[0].start,
-            site.spans[0].end,
-            (
-                Sound(
-                    dirgha(
-                        st.terms[site.spans[0].term].sounds[site.spans[0].start].char
-                    )
-                ),
-            ),
-        ),
-    ),
+    _lengthen,
     blocks=("7.3.86",),
-    note=lambda st, site: (
-        f"{slp1_to_iast(st.terms[site.spans[0].term].text)} gets a long vowel "
-        "before an affix marked ś (śap); this takes the place of the {full grade|guṇa} of 7.3.86"
-    ),
+    note=_note_7375,
 )
 
 
@@ -556,6 +609,53 @@ R_7_3_78_OPT = replace(
 )
 
 
+# 7.3.79 jñājanor jā: the divādi jan is replaced by jā before an affix marked ś.
+def _find_7379(st: State) -> list[Site]:
+    return [
+        Site.term(i)
+        for i, (t, nxt) in enumerate(itertools.pairwise(st.terms))
+        if t.kind is TermKind.ROOT
+        and t.upadesha == "janI~"
+        and t.text == "jan"
+        and nxt.has_marker("S")
+    ]
+
+
+R_7_3_79 = Rule(
+    "7.3.79",
+    _find_7379,
+    lambda st, site: substitution_edit(st, site.spans[0].term, "jA"),
+    note=lambda st, site: (
+        "the divādi root [[jan]] becomes [[jā]] before an affix marked ś"
+    ),
+)
+
+
+# 7.3.82 mider guṇaḥ: the divādi mid takes guṇa before a śit affix despite its ṅ status.
+def _find_7382(st: State) -> list[Site]:
+    return [
+        Site.at(i, len(t.sounds) - 2)
+        for i in _before_sarvadhatuka(st)
+        if (t := st.terms[i]).kind is TermKind.ROOT
+        and t.has_tag("divādi")
+        and t.upadesha == "YimidA~"
+        and t.upadha == "i"
+        and st.terms[_next_term(st, i)].has_marker("S")
+    ]
+
+
+R_7_3_82 = Rule(
+    "7.3.82",
+    _find_7382,
+    _rewrite_7384,
+    blocks=("1.1.5", "7.3.86"),
+    note=lambda st, site: (
+        "[[mid]] takes {full grade|guṇa} before an affix marked ś, overriding 1.1.5"
+    ),
+    operation="guṇa",
+)
+
+
 # 6.4.25 daṃśasañjasvañjāṃ śapi, 6.4.26 rañjeś ca: these roots lose their penultimate nasal before
 # śap (na lopaḥ from 6.4.23, upadhāyāḥ from 6.4.24), extending 6.4.24's loss before a kit/ṅit affix.
 # The roots are named by their upadeśa, accents removed: da\nSa~, za\nja~, zva\nja~\, ra\nja~^.
@@ -596,8 +696,8 @@ R_6_4_26 = _nasal_loss("6.4.26")
 
 # 6.4.24 aniditāṃ hala upadhāyāḥ kṅiti: a root not marked with i, ending in a consonant, loses
 # its penultimate n before an affix marked k or ṅ (or counting as such, 1.2.4). In laṭ/laṅ that is
-# only śa (3.1.77): śap is marked p. An augment n (num) is not touched: num added by 7.1.59 would
-# otherwise be pointless (the tradition's vidhāna-sāmarthya), and Vidyut agrees.
+# śa (3.1.77) or śyan (3.1.69): śap is marked p. An augment n (num) is not touched: num
+# added by 7.1.59 would otherwise be pointless (the tradition's vidhāna-sāmarthya).
 def _find_6424(st: State) -> list[Site]:
     out: list[Site] = []
     for i in _before_sarvadhatuka(st):
@@ -782,7 +882,7 @@ R_7_4_28 = Rule(
 # ig yaṇaḥ samprasāraṇam). In tudādi: vyac (vicati), vrasc, prach, bhrasj. Only the semivowel right
 # before the vowel weakens (6.1.37 na samprasāraṇe samprasāraṇam keeps vy- from becoming *ui-),
 # and the term is tagged so the rule does not apply again.
-SAMPRASARANA_ROOTS = frozenset({"vyaca~", "o~vrascU~", "praCa~", "Brasja~"})
+SAMPRASARANA_ROOTS = frozenset({"vyaDa~", "vyaca~", "o~vrascU~", "praCa~", "Brasja~"})
 SAMPRASARANA = "samprasāraṇa"  # tag on a root whose semivowel has weakened (6.1.16)
 VOWEL_OF = {"y": "i", "v": "u", "r": "f", "l": "x"}
 
@@ -932,12 +1032,15 @@ R_6_4_89 = Rule(
 RULES = (
     R_7_3_84,
     R_7_3_86,
+    R_7_3_82,
     R_7_3_101,
     R_7_1_3,
     R_7_1_5,
     R_7_3_77,
     R_6_1_73,
     R_6_1_75,
+    R_7_3_71,
+    R_7_3_74,
     R_7_3_75,
     R_7_2_81,
     R_1_1_5,
@@ -945,6 +1048,7 @@ RULES = (
     R_7_1_61,
     R_7_3_78,
     R_7_3_78_OPT,
+    R_7_3_79,
     R_6_4_25,
     R_6_4_26,
     R_6_4_24,

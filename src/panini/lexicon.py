@@ -1,4 +1,4 @@
-"""The lexicon: the bhvādi section of the dhātupāṭha, upadeśas in SLP1 as in Vidyut's list."""
+"""The lexicon: sections of the dhātupāṭha, with upadeśas in SLP1 as in Vidyut's list."""
 
 from __future__ import annotations
 
@@ -42,7 +42,9 @@ def _strip_markers(sounds: _Recited) -> tuple[_Recited, bool]:
     sounds = _strip_initial_markers(sounds)
     nasal_vowels = [k for k, (_, nasal) in enumerate(sounds) if nasal]
     if not nasal_vowels:
-        if len(sounds) > 1 and sounds[-1][0] in "NY":  # ṅ, ñ marker
+        bare = "".join(c for c, _ in sounds)
+        if len(sounds) > 1 and (sounds[-1][0] in "NY" or bare in {"jFz", "JFz"}):
+            # Final ṅ, ñ, and the ṣ of jṝṣ and jhṝṣ are markers (1.3.3).
             sounds = sounds[:-1]
         return sounds, False
     # A final i~ marks the root idit; i~r (dṛś, df\Si~r) is the marker ir, which adds no nasal.
@@ -1244,6 +1246,17 @@ ENGLISH = {
     "01.1163": "to call, challenge",
     "01.1164": "to speak, say",
     "01.1165": "to swell, grow",
+    "04.0001": "to play, seek to win, transact, shine, praise, rejoice, be intoxicated, sleep, desire, go",
+    "04.0010": "to dance, move the limbs",
+    "04.0025": "to grow old",
+    "04.0040": "to thin, make slender",
+    "04.0044": "to appear, be born",
+    "04.0078": "to pierce, strike",
+    "04.0098": "to grow quiet, subside",
+    "04.0102": "to be unsteady, wander",
+    "04.0104": "to grow weary",
+    "04.0107": "to strive",
+    "04.0158": "to become moist",
     "06.0001": "to strike, push",
     "06.0002": "to push, impel",
     "06.0003": "to point, show",
@@ -1415,7 +1428,7 @@ ENGLISH = {
     "06.0173": "to shape, form, carve",
 }
 
-# The slice-1 seven, then the 7.3.78 roots, then six tudādi roots (slice 1.6).
+# The slice-1 seven, the 7.3.78 roots, and examples of the other thematic classes.
 FEATURED: tuple[str, ...] = (
     "01.0001",
     "01.0381",
@@ -1440,6 +1453,17 @@ FEATURED: tuple[str, ...] = (
     "06.0149",
     "06.0145",
     "06.0139",
+    "04.0001",
+    "04.0010",
+    "04.0025",
+    "04.0040",
+    "04.0044",
+    "04.0078",
+    "04.0098",
+    "04.0102",
+    "04.0104",
+    "04.0107",
+    "04.0158",
 )
 
 # The upadeśas as the dhātupāṭha teaches them, for roots stored in another spelling
@@ -1452,9 +1476,10 @@ TAUGHT_AS: dict[str, tuple[str, ...]] = {
 
 # The sections of the root list in scope: list-code prefix -> gaṇa, and the vendored file of each
 # (scripts/vendor_dhatupatha.py).
-GANAS: dict[str, str] = {"01": "bhvādi", "06": "tudādi"}
+GANAS: dict[str, str] = {"01": "bhvādi", "04": "divādi", "06": "tudādi"}
 SECTION_FILES: dict[str, str] = {
     "01": "dhatupatha_bhvadi.tsv",
+    "04": "dhatupatha_divadi.tsv",
     "06": "dhatupatha_tudadi.tsv",
 }
 

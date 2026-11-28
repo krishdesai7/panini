@@ -46,6 +46,27 @@ def test_tudadi_articles_show_why_the_root_vowel_keeps_its_grade() -> None:
     assert blocking["result"] == "tudati"
 
 
+def test_divadi_articles_show_suffix_insertion_and_vowel_lengthening() -> None:
+    rules = build_catalog()["rules"]
+    suffix = rules["3.1.69"]
+    (insertion,) = suffix["examples"]
+    lengthening, _ = rules["8.2.77"]["examples"]
+    assert "3.1.68" in suffix["engine"]["blocks"]
+    assert insertion["request"]["key"] == lengthening["request"]["key"]
+    assert insertion["step_number"] < lengthening["step_number"]
+    assert [term["iast"] for term in lengthening["step"]["before"]] == [
+        "div",
+        "ya",
+        "ti",
+    ]
+    assert [term["iast"] for term in lengthening["step"]["after"]] == [
+        "dīv",
+        "ya",
+        "ti",
+    ]
+    assert lengthening["result"] == "dīvyati"
+
+
 def test_substitution_article_shows_the_effect_of_both_inherited_markers() -> None:
     article = build_catalog()["rules"].get("1.1.56")
     assert article is not None
