@@ -417,6 +417,7 @@ ENGLISH = {
     "01.0287": "to kill, transgress, go beyond",
     "01.0288": "to surround, wrap",
     "01.0289": "to stir, strive, act",
+    "01.0290": "to assemble, collect, heap together",
     "01.0291": "to heap up, accumulate",
     "01.0292": "to shake, stir, rub",
     "01.0293": "to burst open, bloom",
