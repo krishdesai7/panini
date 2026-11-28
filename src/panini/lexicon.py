@@ -376,6 +376,8 @@ ENGLISH = {
     "01.0245": "to glide, sweep, wander",
     "01.0246": "to glide, sweep, wander",
     "01.0247": "to wander, roam",
+    "01.0249": "to go, move",
+    "01.0250": "to go, move",
     "01.0251": "to go, move",
     "01.0252": "to go, move",
     "01.0253": "to go, move",
