@@ -336,6 +336,8 @@ ENGLISH = {
     "01.0204": "to shine",
     "01.0205": "to shine",
     "01.0207": "to move, drive",
+    "01.0208": "to serve, enjoy, approach",
+    "01.0209": "to serve, attend or wait upon",
     "01.0210": "to grieve, mourn",
     "01.0211": "to utter a shrill cry, contract",
     "01.0213": "to curve or make crooked, become or be crooked",
