@@ -7,8 +7,9 @@
 body { font: 400 var(--fs-18)/1.55 var(--serif); color: var(--ink); margin: 0; }
 
 :root {
-  --iast: "Monaspace Xenon", var(--serif);
-  --iast-scale: 0.92;
+  --iast: "Panini IAST", "Monaspace Xenon", var(--serif);
+  /* Match Xenon's lowercase height to Cochineal. */
+  --iast-scale: 0.83;
 }
 [lang="sa-Latn"] {
   font-family: var(--iast);
@@ -169,7 +170,7 @@ ol.steps > li::before { content: counter(step); color: var(--faint); text-align:
   content: "";
   position: absolute;
   left: 50%;
-  bottom: -0.2em;
+  bottom: 0;
   width: 0.15em;
   height: 0.15em;
   border-radius: 50%;

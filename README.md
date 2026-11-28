@@ -49,6 +49,11 @@ uv run pytest -m slow                          # every form of the class against
 uv run --group dev scripts/make_reference.py   # regenerate the reference forms (Vidyut)
 ```
 
+The explorer and rule pages embed Panini IAST, a subset of Monaspace Xenon Var
+with precomposed IAST glyphs. To regenerate it, install HarfBuzz (`hb-shape`) and
+run `uv run scripts/make_iast_webfont.py SOURCE` with the Xenon variable WOFF2 or
+TTF from the [Monaspace v1.400 release](https://github.com/githubnext/monaspace/releases/tag/v1.400).
+
 ## Limitations
 
 See `docs/findings.md`. Notable ones: no optional doubling (8.4.46–47), no
