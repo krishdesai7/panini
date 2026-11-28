@@ -7,9 +7,9 @@ and which were reviewed (including via UChicago DSAL Apte/Macdonell) and intenti
 
 | Section | Total | Glossed | Reviewed & left unglossed | Not yet reviewed |
 | --- | ---: | ---: | ---: | ---: |
-| Bhvādi (`01.*`) | 1156 | 995 | 161 | 0 |
+| Bhvādi (`01.*`) | 1156 | 1001 | 155 | 0 |
 | Tudādi (`06.*`) | 174 | 147 | 27 | 0 |
-| **Total** | **1330** | **1142** | **188** | **0** |
+| **Total** | **1330** | **1148** | **182** | **0** |
 
 - All `FEATURED` roots (23) are glossed.
 - Both Bhvādi (`01.0001`–`01.1166`) and Tudādi (`06.0001`–`06.0174`) are fully reviewed.
@@ -29,9 +29,7 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 
 | Code | Upadeśa | Traditional *artha* |
 | --- | --- | --- |
-| `01.0067` | bhidĩ | avayave |
 | `01.0114` | ṣvakkã\ | gatau |
-| `01.0143` | ṇakhĩ | gatau |
 | `01.0160` | śvelṛ̃ | calane |
 | `01.0164` | rigĩ | gatau |
 | `01.0166` | kharkhã | hasane |
@@ -43,24 +41,20 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `01.0181` | varbã | gatau |
 | `01.0182` | babhrã | gatau |
 | `01.0185` | majã | śabde |
-| `01.0196` | mucĩ\ | kalkane kathane ca |
 | `01.0206` | kāḍṛ̃\ | anādare |
 | `01.0208` | pebṛ̃\ | sevane |
 | `01.0209` | plebṛ̃\ | sevane |
 | `01.0212` | kuncã | gatikauṭilyālpībhāvayoḥ |
 | `01.0221` | mluncũ | gatau |
 | `01.0229` | ṣasjã | gatau |
-| `01.0231` | gujĩ | avyakte śabde |
 | `01.0239` | hurchā̃ | kauṭilye |
 | `01.0241` | sphurchā̃ | vistṛtau |
 | `01.0244` | ucchī̃ | vivāse |
 | `01.0245` | dhrajã | gatau |
 | `01.0246` | dhrajĩ | gatau |
-| `01.0247` | aṭĩ\ | gatau |
 | `01.0248` | rebṛ̃ | plavagatau |
 | `01.0249` | dhṛjã | gatau |
 | `01.0250` | dhṛjĩ | gatau |
-| `01.0252` | dhvajĩ | gatau |
 | `01.0255` | bhṛṣũ | saṅgharṣe |
 | `01.0271` | lajã | bharjane |
 | `01.0273` | lājã | bharjane bhartsane ca |
