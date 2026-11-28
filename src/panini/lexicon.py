@@ -340,6 +340,7 @@ ENGLISH = {
     "01.0209": "to serve, attend or wait upon",
     "01.0210": "to grieve, mourn",
     "01.0211": "to utter a shrill cry, contract",
+    "01.0212": "to bend, curve, shrink",
     "01.0213": "to curve or make crooked, become or be crooked",
     "01.0214": "to pluck, pull out",
     "01.0215": "to bend, go, honour",
