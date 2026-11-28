@@ -7,9 +7,9 @@ and which were reviewed (including via UChicago DSAL Apte/Macdonell) and intenti
 
 | Section | Total | Glossed | Reviewed & left unglossed | Not yet reviewed |
 | --- | ---: | ---: | ---: | ---: |
-| Bhvādi (`01.*`) | 1156 | 1010 | 146 | 0 |
-| Tudādi (`06.*`) | 174 | 147 | 27 | 0 |
-| **Total** | **1330** | **1157** | **173** | **0** |
+| Bhvādi (`01.*`) | 1156 | 1012 | 144 | 0 |
+| Tudādi (`06.*`) | 174 | 150 | 24 | 0 |
+| **Total** | **1330** | **1162** | **168** | **0** |
 
 - All `FEATURED` roots (23) are glossed.
 - Both Bhvādi (`01.0001`–`01.1166`) and Tudādi (`06.0001`–`06.0174`) are fully reviewed.
@@ -39,8 +39,6 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `01.0182` | babhrã | gatau |
 | `01.0185` | majã | śabde |
 | `01.0206` | kāḍṛ̃\ | anādare |
-| `01.0241` | sphurchā̃ | vistṛtau |
-| `01.0244` | ucchī̃ | vivāse |
 | `01.0245` | dhrajã | gatau |
 | `01.0246` | dhrajĩ | gatau |
 | `01.0248` | rebṛ̃ | plavagatau |
@@ -178,8 +176,6 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 
 | Code | Upadeśa | Traditional *artha* |
 | --- | --- | --- |
-| `06.0015` | uchī̃ | vivāse |
-| `06.0017` | michã | utkleśe |
 | `06.0020` | jharjhã | paribhāṣaṇabhartsanayoḥ |
 | `06.0029` | ṛhã | katthanayuddhanindāhiṃsādāneṣu |
 | `06.0030` | tṛphã | tṛptau |
@@ -203,5 +199,4 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `06.0123` | spharã | sañcalane |
 | `06.0124` | sphalã | sañcalane |
 | `06.0129` | bhṛḍã | nimajjane |
-| `06.0159` | vichã | gatau |
 | `06.0174` | phulã | sañcalane |
