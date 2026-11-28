@@ -7,9 +7,9 @@ and which were reviewed (including via UChicago DSAL Apte/Macdonell) and intenti
 
 | Section | Total | Glossed | Reviewed & left unglossed | Not yet reviewed |
 | --- | ---: | ---: | ---: | ---: |
-| Bhvādi (`01.*`) | 1156 | 1056 | 100 | 0 |
+| Bhvādi (`01.*`) | 1156 | 1057 | 99 | 0 |
 | Tudādi (`06.*`) | 174 | 158 | 16 | 0 |
-| **Total** | **1330** | **1214** | **116** | **0** |
+| **Total** | **1330** | **1215** | **115** | **0** |
 
 - All `FEATURED` roots (23) are glossed.
 - Both Bhvādi (`01.0001`–`01.1166`) and Tudādi (`06.0001`–`06.0174`) are fully reviewed.
@@ -41,7 +41,6 @@ These roots are asserted with `meaning_kind == "traditional"` in `tests/test_req
 | `01.0206` | kāḍṛ̃\ | anādare |
 | `01.0255` | bhṛṣũ | saṅgharṣe |
 | `01.0311` | sphuḍĩ\ | vikasane |
-| `01.0317` | khaḍĩ\ | manthe |
 | `01.0356` | hiṭã | ākrośe |
 | `01.0364` | muḍã | mardane |
 | `01.0365` | pruḍã | mardane vimardane |

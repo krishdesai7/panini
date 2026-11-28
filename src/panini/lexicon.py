@@ -443,6 +443,7 @@ ENGLISH = {
     "01.0314": "to beat, strike",
     "01.0315": "to go or move",
     "01.0316": "to be glad or satisfied, be proud",
+    "01.0317": "to break",
     "01.0318": "to surround, attire",
     "01.0319": "to disregard, disrespect",
     "01.0320": "to bathe, emerge",
