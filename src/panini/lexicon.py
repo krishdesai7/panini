@@ -357,6 +357,7 @@ ENGLISH = {
     "01.0226": "to steal",
     "01.0227": "to rob, steal",
     "01.0228": "to rob, go",
+    "01.0229": "to go, move, adhere",
     "01.0230": "to hum, buzz, sound indistinctly",
     "01.0231": "to hum, buzz, sound indistinctly",
     "01.0232": "to worship, honour",
